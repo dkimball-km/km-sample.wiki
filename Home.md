@@ -7,7 +7,7 @@ Still in very early development as of 6/10/26.
 * [Cloud Types and Estates](CloudPhilosophy-TypesAndEstates)
 * [Shared Responsibility Model](CloudPhilosophy-SharedResponsibility)
 * [Consumption-Based Pricing Model](CloudPhilosophy-ConsumptionBasedPricing)
-* [Benefits](Cloud-Philosophy-Benefits)
+* [Benefits](CloudPhilosophy-Benefits)
     * [High Availability and Scalability](CloudPhilosophy-Benefits-HighAvailabilityAndScalability)
     * [Reliability and Predictability](CloudPhilosophy-Benefits-ReliabilityAndPredictability) (including the High Availability / Reliability distinction)
     * [Security and Governance](CloudPhilosophy-Benefits-SecurityAndGovernance)
@@ -38,23 +38,23 @@ Still in very early development as of 6/10/26.
         * [Azure Batch](Azure-Implement-Batch)
 * [Storage Options](Azure-Storage)
     * [Storage service types](Azure-StorageTypes)
-        * [Blobs](Azure-Storage-Types-Blobs)
-            * [Tiers and their Roles](Azure-Storage-Types-Blobs-Tiers)
-            * [Data Lakes](Azure-Storage-Types-Blobs-DataLakes)
-            * [Archival Redundancy Tiers](Azure-Storage-Types-Blobs-RedundancyTiers) (LRS, ZRS, GRS, variations)
-            * [Storage account types](Azure-Storage-Types-AccountTypes)
-        * [Disks](Azure-Storage-Types-Disks)
+        * [Blobs](Azure-StorageTypes-Blobs)
+            * [Tiers and their Roles](Azure-StorageTypes-Blobs-Tiers)
+            * [Data Lakes](Azure-StorageTypes-Blobs-DataLakes)
+            * [Archival Redundancy Tiers](Azure-StorageTypes-Blobs-RedundancyTiers) (LRS, ZRS, GRS, variations)
+            * [Storage account types](Azure-StorageTypes-AccountTypes)
+        * [Disks](Azure-StorageTypes-Disks)
             * Not an emulator, as with VMs
             * Tiers of disk storage: HDD, SSD, high-performance SSD
-        * [Files](Azure-Storage-Types-Files)
-        * [Queues](Azure-Storage-Types-Queues)
-            * [Azure Queue Storage](Azure-Storage-Types-Queues-QueueStorage)
-            * [Azure Messaging Store](Azure-Storage-Types-Queues-MessagingStore)
-        * [Databases](Azure-Storage-Types-Databases)
-            * [CosmosDB](Azure-Storage-Types-CosmosDB)
-            * [Azure SQL](Azure-StorageTypes-AzureSQL)
-            * [Other SQL Options](Azure-Storage-Types-OtherSQL)
-            * [Azure Table Storage](Azure-Storage-Types-ATS)
+        * [Files](Azure-StorageTypes-Files)
+        * [Queues](Azure-StorageTypes-Queues)
+            * [Azure Queue Storage](Azure-StorageTypes-Queues-QueueStorage)
+            * [Azure Messaging Store](Azure-StorageTypes-Queues-MessagingStore)
+        * [Databases](Azure-StorageTypes-Databases)
+            * [CosmosDB](Azure-StorageTypes-Databases-CosmosDB)
+            * [Azure SQL](Azure-StorageTypes-Databases-AzureSQL)
+            * [Other SQL Options](Azure-StorageTypes-Databases-OtherSQL)
+            * [Azure Table Storage](Azure-StorageTypes-Databases-ATS)
     * [Migration](Azure-Storage-Migration)
         * [Direct Transfer](Azure-Storage-Migration-DirectTransfer)
         * [Data Box](Azure-Storage-Migration-DataBox)
@@ -174,10 +174,10 @@ Still in very early development as of 6/10/26.
         * [RBAC](Azure-IAS-IntraNetworkSecurity-RBAC) (Also part of Intra-Network Security)
     * [Details of budgeting compute](Azure-MgmtGov-BudgetingCompute)
     * [Details of budgeting storage](Azure-MgmtGov-BudgetingCompute)
-    * [Structural Organization](Azure-Organization)
+    * [Structural Organization](Azure-MgmtGov-Organization)
         * Hierarchy from Management Group down to Resource
         * Examples of Resources
-        * [Tagging and Tagging Enforcement](Azure-Organization-Tagging)
+        * [Tagging and Tagging Enforcement](Azure-MgmtGov-Organization-Tagging)
     * [Cost Management](Azure-MgmtGov-CostManagement)
         * Philosophy; not nickel-and-diming
         * [Pricing Calculator](Azure-MgmtGov-CostManagement-PricingCalculator) for pre-deployment
@@ -205,10 +205,6 @@ Still in very early development as of 6/10/26.
 * [IoT](Azure-IoT)
     * [Azure IoT Hub](Azure-IoT-Hub)
     * [Azure IoT Edge](Azure-IoT-Edge)
-* [Structural Organization](Azure-Organization)
-    * Hierarchy from Management Group down to Resource
-    * Examples of Resources
-    * [Tagging and Tagging Enforcement](Azure-Organization-Tagging)
 * [Physical Implementation of Azure](Azure-PhysicalImplementation)
 
 TODO: Cross-cutting tagging system. Tags needed: Compute, Storage, Networking, Identity, Security, Governance, Cost, Monitoring, Architecture, Migration
