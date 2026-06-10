@@ -2,119 +2,121 @@ This is my (David Kimball's) sample Knowledge Management portfolio: covering the
 
 Still in very early development as of 6/10/26.
 
-Cloud Philosophy
-* Why and What is the Cloud?
-* Kinds of Cloud
-* Cloud Estate definition
-* Models
-    * Shared Responsibility
-    * Consumption-Based
-* Benefits
-    * High Availability and Scalability
-    * Reliability and Predictability (including the High Availability / Reliability distinction)
-    * Security and Governance
-    * Manageability (including Governance-Manageability distinction)
-* Service Types
-    * IaaS; its uses
-    * PaaS; its uses; its history as initially an ad-hoc solution
-    * SaaS; its uses; some SaaS'es you've heard of; SaaS as not technically making something a hybrid cloud
+[Cloud Philosophy](CloudPhilosophy)
+* [Why and What is the Cloud?](CloudPhilosophy-Overview) 
+* [Cloud Types and Estates](CloudPhilosophy-TypesAndEstates)
+* [Shared Responsibility Model](CloudPhilosophy-SharedResponsibility)
+* [Consumption-Based Pricing Model](CloudPhilosophy-ConsumptionBasedPricing)
+* [Benefits](Cloud-Philosophy-Benefits)
+    * [High Availability and Scalability](CloudPhilosophy-Benefits-HighAvailabilityAndScalability)
+    * [Reliability and Predictability](CloudPhilosophy-Benefits-ReliabilityAndPredictability) (including the High Availability / Reliability distinction)
+    * [Security and Governance](CloudPhilosophy-Benefits-SecurityAndGovernance)
+    * [Manageability](CloudPhilosophy-Benefits-Manageability) (including Governance-Manageability distinction)
+* Cloud Service Types
+    * [IaaS](CloudPhilosophy-ServiceTypes-IaaS); its uses
+    * [PaaS](CloudPhilosophy-ServiceTypes-PaaS); its uses; its history as initially an ad-hoc solution
+    * [SaaS](CloudPhilosophy-ServiceTypes-SaaS); its uses; some SaaS'es you've heard of; SaaS as not technically making something a hybrid cloud
 
-The Azure Cloud
-* How to Implement an Application?
-    * Software Philosophy
-        * Stateless Coding and Parallelism
-        * Microservices (including how "micro" means "two-pizza team")
-    * Definition of "Compute"
-    * Lift-and-Shift
-        * VMs
+[The Azure Cloud](Azure)
+* [How to Implement an Application?](Azure-Implement)
+    * [Recommended Architectures](Azure-Implement-Architectures)
+        * [Stateless Coding and Parallelism](Azure-Implement-Architectures-Stateless)
+        * [Microservices](Azure-Implement-Architectures-Microservices) (including how "micro" means "two-pizza team")
+    * [Definition of "Compute"](Azure-Implement-Compute) (Links to budgeting under Management and Governance)
+    * [Lift-and-Shift](Azure-Implement-LiftShift)
+        * [VMs](Azure-Implement-VMs)
             * Not an emulator; managed access to hardware
-    * Native Azure
-        * Containers
-            * What are Containers?
-            * Azure Container Instances; use cases
-            * Azure Container Apps; use cases
-            * Kubernetes (AKS, Azure Kubernetes Services); use cases
-        * Functions (event-driven code; see also Azure Logic Apps)
-        * Azure Logic Apps (workflow orchestration; see also Azure Functions)
-        * Azure App Services
-        * Azure Batch
-* What is Compute? (Options recap from discussion in How to Implement an Application; links to budgeting under Management and Governance)
-* Storage Options
-    * Storage service types
-        * Blobs
-            * Tiers and their Roles
-            * Data Lakes
-            * Archival Redundancy Tiers (LRS, ZRS, GRS, variations)
-            * Storage account types
-        * Disks
+    * [Native Azure](Azure-Implement-Native)
+        * [Containers](Azure-Implement-Containers)
+            * [What are Containers?](Azure-Implement-Containers-Definition)
+            * [Azure Container Instances](Azure-Implement-Containers-ACI); use cases
+            * [Azure Container Apps](Azure-Implement-Containers-ACA); use cases
+            * [Kubernetes](Azure-Implement-Containers-AKS) (AKS, Azure Kubernetes Services); use cases
+        * [Functions](Azure-Implement-Functions) (event-driven code; see also Azure Logic Apps)
+        * [Azure Logic Apps](Azure-Implement-LogicApps) (workflow orchestration; see also Azure Functions)
+        * [Azure App Services](Azure-Implement-AppServices)
+        * [Azure Batch](Azure-Implement-Batch)
+* [Storage Options](Azure-Storage)
+    * [Storage service types](Azure-StorageTypes)
+        * [Blobs](Azure-Storage-Types-Blobs)
+            * [Tiers and their Roles](Azure-Storage-Types-Blobs-Tiers)
+            * [Data Lakes](Azure-Storage-Types-Blobs-DataLakes)
+            * [Archival Redundancy Tiers](Azure-Storage-Types-Blobs-RedundancyTiers) (LRS, ZRS, GRS, variations)
+            * [Storage account types](Azure-Storage-Types-AccountTypes)
+        * [Disks](Azure-Storage-Types-Disks)
             * Not an emulator, as with VMs
             * Tiers of disk storage: HDD, SSD, high-performance SSD
-        * Files
-        * Queues
-            * Azure Queue Storage
-            * Azure Messaging Store
-        * Databases
-            * CosmosDB
-            * Azure SQL
-            * Azure Table Storage
-    * Migration
-        * Data Box
-    * Accessing Storage
-* Networking
-    * VNets (Virtual Networks)
-        * Public, Service, Private endpoints
-        * Isolation and Segmentation
-        * Connectivity
+        * [Files](Azure-Storage-Types-Files)
+        * [Queues](Azure-Storage-Types-Queues)
+            * [Azure Queue Storage](Azure-Storage-Types-Queues-QueueStorage)
+            * [Azure Messaging Store](Azure-Storage-Types-Queues-MessagingStore)
+        * [Databases](Azure-Storage-Types-Databases)
+            * [CosmosDB](Azure-Storage-Types-CosmosDB)
+            * [Azure SQL](Azure-StorageTypes-AzureSQL)
+            * [Other SQL Options](Azure-Storage-Types-OtherSQL)
+            * [Azure Table Storage](Azure-Storage-Types-ATS)
+    * [Migration](Azure-Storage-Migration)
+        * [Direct Transfer](Azure-Storage-Migration-DirectTransfer)
+        * [Data Box](Azure-Storage-Migration-DataBox)
+    * [Accessing Storage](Azure-Storage-Access)
+* [Networking](Azure-Networking)
+    * [VNets (Virtual Networks)](Azure-Networking-VNets)
+        * [Endpoints](Azure-Networking-Endpoints)
+            * Public
+            * Service
+            * Private
+        * [Isolation and Segmentation](Azure-Networking-IsolationAndSegmentation)
+        * [Connectivity](Azure-Networking-Connectivity)
             * Internet Connectivity
             * On-Prem Connectivity
-                * ExpressRoute
+                * [ExpressRoute](Azure-Networking-ExpressRoute)
             * VNet-VNet Connectivity
             * Intra-Azure Connectivity
-        * Routing Network Traffic
-        * Filtering Network Traffic
+        * [Routing Network Traffic](Azure-Networking-Routing)
+        * [Filtering Network Traffic](Azure-Networking-Filtering)
             * Network Security Groups
             * Network Virtual Appliances
             * Azure Firewall
-    * Networking Performance Tools
-        * Load Balancer (Layer 4)
-        * Application Gateway (CGI Gateway-like; routes to a part of your cloud estate depending on URL received)
-        * Front Door (Global Routing * CDN)
-        * Traffic Manager (DNS-based routing to most performant Region)
-        * API Management (API gateway, throttling, auth, versioning)
-    * DNS resolution
-* Identity, Access, Security
-    * Encryption and Key Management
+    * [Networking Performance Tools](Azure-Networking-Performance)
+        * [Load Balancer](Azure-Networking-Performance-LoadBalancer) (Layer 4)
+        * [Application Gateway](Azure-Networking-Performance-ApplicationGateway) (CGI Gateway-like; routes to a part of your cloud estate depending on URL received)
+        * [Front Door](Azure-Networking-Performance-FrontDoor) (Global Routing * CDN)
+        * [Traffic Manager](Azure-Networking-Performance-TrafficManager) (DNS-based routing to most performant Region)
+        * [API Management](Azure-Networking-Performance-APIManagement) (API gateway, throttling, auth, versioning) (Also part of Identity, Access, Security)
+    * [DNS resolution](Azure-Networking-DNSResolution)
+* [Identity, Access, Security](Azure-IAS)
+    * [Encryption and Key Management](Azure-IAS-Encrypt)
         * Philosophy and Overview
-        * At Rest
+        * [At Rest](Azure-IAS-Encrypt-AtRest)
             * SSE service
             * MMK
             * CMK
             * CPK
-        * In Transit
+        * [In Transit](Azure-IAS-Encrypt-InTransit)
             * Automatic use of TLS/SSL
-        * In Use
+        * [In Use](Azure-IAS-Encrypt-InUse)
             * Tools Azure provides to implement it
-        * Azure Key Vault
-    * Identity Management
-        * EntraID
-        * ActiveDirectory
-        * Entra Domain Services
-        * External Identities for EntraID; Examples
-    * Securing Identity
-        * Authentication Methods
+        * [Azure Key Vault](Azure-IAS-Encrypt-KeyVault)
+    * [Identity Management](Azure-IAS-Identity)
+        * [EntraID](Azure-IAS-Identity-EntraID)
+        * [ActiveDirectory](Azure-IAS-Identity-AD)
+        * [Entra Domain Services](Azure-IAS-Identity-EntraDomainServices)
+        * [External Identities for EntraID](Azure-IAS-Identity-EntraExternalIDs); Examples
+    * [Securing Identity](Azure-IAS-SecuringIDs)
+        * [Authentication Methods](Azure-IAS-SecuringIDs-AuthMethods)
             * SSO
             * MFA
             * Passwordless
-        * Azure Conditional Access
+        * [Azure Conditional Access](Azure-IAS-ConditionalAccess) (Also part of Intra-Network Security)
             * Modes
             * Use cases
-    * Intra-Network Security
-        * Zero Trust Philosophy
+    * [Intra-Network Security](Azure-IAS-IntraNetworkSecurity)
+        * [Zero Trust Philosophy](Azure-IAS-IntraNetworkSecurity-ZeroTrust)
             * Verify Explicitly
             * Least-Privileged Access: JIT, JEA
             * Assume Breach
             * Fortress architecture analogy; secure areas within the network
-        * Defense in Depth Philosophy
+        * [Defense in Depth Philosophy](Azure-IAS-IntraNetworkSecurity-DefenseInDepth)
             * Physical
             * Identity and Access
             * Perimeter
@@ -122,85 +124,91 @@ The Azure Cloud
             * Compute
             * Application
             * Data
-        * Cross-reference to Conditional Access
-        * RBAC
-            * Resource Manager
-                * Resource Locks
+        * [Conditional Access](Azure-IAS-ConditionalAccess)
+        * [RBAC](Azure-IAS-IntraNetworkSecurity-RBAC) (Also part of Management and Governance)
+            * [Resource Manager](Azure-MgmtGov-ResourceManager) (Also part of Management and Governance)
+                * [Resource Locks](Azure-MgmtGov-ResourceManager-ResourceLocks)
                     * CanNotDelete
                     * ReadOnly
-                    * See also Azure Policy
-            * Control Plane and Data Plane
+                    * See also [Azure Policy](Azure-MgmtGov-Policy)
+            * [Control Plane and Data Plane](Azure-IAS-RBAC-ControlAndDataPlanes)
             * Applies to scope; inherited by lower scopes
-            * Management of RBAC permissions themselves (Owner, Contributor, Reader)
-        * Network Segmentation
-        * Identity Protection
-        * Privileged Identity Management
-        * Continuous Access Evaluation
-    * Cross-reference: Azure API Management
-    * Microsoft Defender for Cloud
+            * [Management of RBAC permissions](Azure-IAS-RBAC-ManagingRBAC) (Owner, Contributor, Reader)
+        * [Network Segmentation](Azure-IAS-NetworkSegmentation)
+        * [Identity Protection](Azure-IAS-IdentityProtection)
+        * [Privileged Identity Management](Azure-IAS-PrivilegedIdentityManagement)
+        * [Continuous Access Evaluation](Azure-IAS-ContinuousAccessEvaluation)
+    * [API Management](Azure-Networking-Performance-APIManagement)
+    * [Microsoft Defender for Cloud](Azure-IAS-Defender)
         * Extensibility
             * Agentless access and analysis
         * Cloud Security Posture Management (CSPM); Assess, Secure
         * Cloud Workload Protection Platform (CWPP); Secure, Defend
         * Threat detection and response; active measures; Defend
-    * Microsoft Sentinel (SEIM/SOAR; TODO)
-* Management and Governance
+    * [Microsoft Sentinel (SEIM/SOAR)](Azure-IAS-Sentinel) (TODO)
+* [Azure Management and Governance](Azure-MgmtGov)
     * Design philosophy
         * Cross-cutting access and organization; ToySiemens example where Compliance needs access to German Missiles and American Healthcare but not Industrial Machinery
-    * Management Tools
-        * Azure Portal
-            * Resource Navigation
-            * Resource Blades
-            * Activity Logs
-        * Azure Monitor
+    * [Management Tools](Azure-MgmtGov-Tools)
+        * [Azure Portal](Azure-MgmtGov-Tools-Portal)
+            * [Resource Navigation](Azure-MgmtGov-Tools-Portal-Navigation)
+            * [Resource Blades](Azure-MgmtGov-Tools-Portal-ResourceBlades)
+            * [Activity Logs](Azure-MgmtGov-Tools-Portal-ActivityLogs)
+        * [Azure Monitor](Azure-MgmtGov-Tools-Monitor)
             * Metrics
             * Logs
             * Alerts
-            * Application Insights
-            * Log Analytics
-        * Azure Advisor
-            * Cost Recommendations
-            * Security Recommendations
-            * Reliability Recommendations
-            * Operational Excellence
-        * Service Health
+            * [Application Insights](Azure-MgmtGov-Tools-Monitor-ApplicationInsights)
+            * [Log Analytics](Azure-MgmtGov-Tools-Monitor-LogAnalytics)
+        * [Azure Advisor](Azure-MgmtGov-Tools-Advisor)
+            * [Cost Recommendations](Azure-MgmtGov-Tools-Advisor-Cost)
+            * [Security Recommendations](Azure-MgmtGov-Tools-Advisor-Security)
+            * [Reliability Recommendations](Azure-MgmtGov-Tools-Advisor-Reliability)
+            * [Operational Excellence](Azure-MgmtGov-Tools-Advisor-Operational)
+        * [Service Health](Azure-MgmtGov-Tools-ServiceHealth)
             * What is a Healthy or Unhealthy Service?
-            * Service Issues
-            * Health Advisories
-            * Planned Maintenance
-    * Resource Manager
-        * RBAC
-    * Details of budgeting compute
-    * Details of budgeting storage
-    * Structural Organization
+            * [Service Issues](Azure-MgmtGov-Tools-ServiceHealth-Issues)
+            * [Health Advisories](Azure-MgmtGov-Tools-ServiceHealth-Advisories)
+            * [Planned Maintenance](Azure-MgmtGov-Tools-ServiceHealth-Maintenance)
+    * [Resource Manager](Azure-MgmtGov-ResourceManager) (Also part of Intra-Network Security)
+        * [RBAC](Azure-IAS-IntraNetworkSecurity-RBAC) (Also part of Intra-Network Security)
+    * [Details of budgeting compute](Azure-MgmtGov-BudgetingCompute)
+    * [Details of budgeting storage](Azure-MgmtGov-BudgetingCompute)
+    * [Structural Organization](Azure-Organization)
         * Hierarchy from Management Group down to Resource
         * Examples of Resources
-        * Tagging and Tagging Enforcement
-    * Cost Management
+        * [Tagging and Tagging Enforcement](Azure-Organization-Tagging)
+    * [Cost Management](Azure-MgmtGov-CostManagement)
         * Philosophy; not nickel-and-diming
-        * Pricing Calculator for pre-deployment
+        * [Pricing Calculator](Azure-MgmtGov-CostManagement-PricingCalculator) for pre-deployment
         * Cost Management once deployed
-            * Cost Analysis
-                * Budget, Credit, Department Spending Quota alerts
-            * Budgets
-        * Reservations
-        * Savings Plan
-        * Spot Pricing
-    * Azure Policy
+            * [Cost Analysis](Azure-MgmtGov-CostManagement-Analysis)
+                * Budget alerts
+                * Credit alerts
+                * Department Spending Quota alerts
+            * [Budgets](Azure-MgmtGov-CostManagement-Budgets)
+        * [Reservations](Azure-MgmtGov-CostManagement-Reservations)
+        * [Savings Plan](Azure-MgmtGov-CostManagement-SavingsPlan)
+        * [Spot Pricing](Azure-MgmtGov-CostManagement-SpotPricing)
+    * [Azure Policy](Azure-MgmtGov-Policy)
         * Policy definitions
-        * Initiatives
-        * Compliance view
-        * Deny
-        * DeployIfNotExists
-        * See also Resource Manager
-* AI/ML
-    * Azure AI Services: Vision, Speech, Language, Search
-    * Azure Machine Learning: workspaces, pipelines, compute clusters
-    * Azure Databricks: collaborative analytics
-    * Azure Synapse Analytics: big data, warehousing
-* IoT
-    * Azure IoT Hub
-    * Azure IoT Edge
-* Physical Implementation of Azure
+        * [Initiatives](Azure-MgmtGov-Policy-Initiatives)
+        * [Compliance view](Azure-MgmtGov-Policy-Compliance)
+        * [Deny](Azure-MgmtGov-Policy-Deny)
+        * [DeployIfNotExists](Azure-MgmtGov-Policy-DeployIfNotExists)
+        * See also [Resource Locks](Azure-MgmtGov-ResourceManager-ResourceLocks) in [Resource Manager](Azure-MgmtGov-ResourceManager)
+* [AI/ML](Azure-AIML)
+    * [Azure AI Services](Azure-AIML-AIServices): Vision, Speech, Language, Search
+    * [Azure Machine Learning](Azure-AIML-ML): workspaces, pipelines, compute clusters
+    * [Azure Databricks](Azure-AIML-Databricks): collaborative analytics
+    * [Azure Synapse Analytics](Azure-AIML-SynapseAnalytics): big data, warehousing
+* [IoT](Azure-IoT)
+    * [Azure IoT Hub](Azure-IoT-Hub)
+    * [Azure IoT Edge](Azure-IoT-Edge)
+* [Structural Organization](Azure-Organization)
+    * Hierarchy from Management Group down to Resource
+    * Examples of Resources
+    * [Tagging and Tagging Enforcement](Azure-Organization-Tagging)
+* [Physical Implementation of Azure](Azure-PhysicalImplementation)
 
 TODO: Cross-cutting tagging system. Tags needed: Compute, Storage, Networking, Identity, Security, Governance, Cost, Monitoring, Architecture, Migration
