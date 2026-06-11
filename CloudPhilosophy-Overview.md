@@ -6,10 +6,10 @@ When using cloud services, the computer itself is _almost_ a dumb terminal. But 
 
 Cloud computing allows you to rent computer functionality -- processing power, storage space, databases, networking connections, virtual machines -- through your Internet connection, rather than owning it, and setting up and maintaining it yourself. It's the computerized equivalent of hiring temp workers.
 
-Or rather, there are three modes:
-	IaaS = hiring temp workers
-	PaaS = hiring a whole team at once
-	SaaS = hiring a company to do the job for you; contracting out software like you contract out the cafeteria or the janitors.
+Or rather, there are three modes of cloud computing:
+* [IaaS](CloudPhilosophy-ServiceTypes-IaaS), Infrastructure as a Service, roughly like hiring temp workers
+* [PaaS](CloudPhilosophy-ServiceTypes-PaaS), Platform as a Service, a bit like hiring a whole team of specialists at once
+* [SaaS](CloudPhilosophy-ServiceTypes-SaaS), equivalent to hiring a general contractor; or to contracting out software in the same way that you contract out the cafeteria or the janitors. SaaS is not reliably achievable, but can save an organization a great deal of trouble.
 
 Imagine a company, with its own servers and functionality on-site, that expects a high rate of traffic during a new product launch. Instead of buying more servers, and finding themselves overprovisioned after the rush ends, they can rent server-like functionality from a cloud services provider, and stop renting it once the rush is complete.
 
