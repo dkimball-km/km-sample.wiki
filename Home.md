@@ -4,6 +4,7 @@ Still in very early development as of 6/10/26.
 
 [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
+    * [History of the Cloud](CloudPhilosophy-Overview-History)
 * [Cloud Types and Estates](CloudPhilosophy-TypesAndEstates)
 * [Shared Responsibility Model](CloudPhilosophy-SharedResponsibility)
 * [Consumption-Based Pricing Model](CloudPhilosophy-ConsumptionBasedPricing)
