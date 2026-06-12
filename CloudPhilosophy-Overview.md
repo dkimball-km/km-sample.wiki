@@ -19,4 +19,4 @@ But the cloud offers more benefits than accounting ones alone; a company now has
 
 A large technical company can derive many benefits from using a cloud instead of its own data centers; in particular, clouds are geographically distributed, and so offer safety against both natural disasters and even a certain level of political trouble. These are the High Availability and Reliability pillars of cloud benefits, discussed elsewhere.
 
-The one kind of company that doesn't benefit much from the cloud is small, highly technical organizations... such as all the startups who loudly trumpeted their use of the cloud back in the late 2010s.
+The category of company that benefits least from the cloud is the small and highly technical... like all the startups who loudly trumpeted their use of the cloud back in the late 2010s.
