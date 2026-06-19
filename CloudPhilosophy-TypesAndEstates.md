@@ -83,6 +83,8 @@ When you're in the process of converting from one cloud to another.
 
 When a full conversion from one cloud to another isn't worth it.
 
+When you've bought another company that uses a different cloud.
+
 When risk diversification is so important than it's worth the extra complexity.
 
 ## Azure software for hybrid clouds and multiclouds
