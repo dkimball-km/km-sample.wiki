@@ -5,7 +5,16 @@ Still in very early development as of 6/10/26.
 [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
     * [History of the Cloud](CloudPhilosophy-Overview-History)
-* [Cloud Types and Estates](CloudPhilosophy-TypesAndEstates)
+* [Cloud Deployment Models, Service Models, and Estates](CloudPhilosophy-TypesAndEstates)
+    * Deployment Models
+        * Public
+        * Private
+        * Hybrid
+        * Multicloud
+    * Cloud Service Models
+        * IaaS
+        * PaaS
+        * SaaS
 * [Shared Responsibility Model](CloudPhilosophy-SharedResponsibility)
 * [Consumption-Based Pricing Model](CloudPhilosophy-ConsumptionBasedPricing)
 * [Benefits](CloudPhilosophy-Benefits)
@@ -13,11 +22,6 @@ Still in very early development as of 6/10/26.
     * [Reliability and Predictability](CloudPhilosophy-Benefits-ReliabilityAndPredictability) (including the High Availability / Reliability distinction)
     * [Security and Governance](CloudPhilosophy-Benefits-SecurityAndGovernance)
     * [Manageability](CloudPhilosophy-Benefits-Manageability) (including Governance-Manageability distinction)
-* Cloud Service Types
-    * [IaaS](CloudPhilosophy-ServiceTypes-IaaS); its uses
-    * [PaaS](CloudPhilosophy-ServiceTypes-PaaS); its uses; its history as initially an ad-hoc solution
-    * [SaaS](CloudPhilosophy-ServiceTypes-SaaS); its uses; some SaaS'es you've heard of; SaaS as not technically making something a hybrid cloud
-
 [The Azure Cloud](Azure)
 * [How to Implement an Application?](Azure-Implement)
     * [Recommended Architectures](Azure-Implement-Architectures)
