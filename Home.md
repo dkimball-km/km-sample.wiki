@@ -27,6 +27,11 @@ Still in very early development as of 6/10/26.
     * [Lift-and-Shift](Azure-Implement-LiftShift)
         * [VMs](Azure-Implement-VMs)
             * Not an emulator; managed access to hardware
+        * [Azure VMWare Solution (AVS)](Azure-Implement-AVS)
+            * VMWare stack on IaaS Azure
+            * Use cases: rapid migration, datacenter exit, legacy workloads
+            * Differences from Azure VMs
+            * Integration with ExpressRoute, Arc, Azure networking
     * [Native Azure](Azure-Implement-Native)
         * [Containers](Azure-Implement-Containers)
             * [What are Containers?](Azure-Implement-Containers-Definition)
@@ -171,6 +176,10 @@ Still in very early development as of 6/10/26.
             * [Service Issues](Azure-MgmtGov-Tools-ServiceHealth-Issues)
             * [Health Advisories](Azure-MgmtGov-Tools-ServiceHealth-Advisories)
             * [Planned Maintenance](Azure-MgmtGov-Tools-ServiceHealth-Maintenance)
+        * [Azure Arc](Azure-MgmtGov-Tools-Arc)
+            * Private cloud (on-prem), multicloud, edge
+            * Arc-enabled servers, Kubernetes, SQL
+            * Extending policy, RBAC, tagging, and monitoring across hybrid/multicloud estates
     * [Resource Manager](Azure-MgmtGov-ResourceManager) (Also part of Intra-Network Security)
         * [RBAC](Azure-IAS-IntraNetworkSecurity-RBAC) (Also part of Intra-Network Security)
     * [Details of budgeting compute](Azure-MgmtGov-BudgetingCompute)
