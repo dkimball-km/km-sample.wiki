@@ -95,6 +95,7 @@ Still in very early development as of 6/10/26.
         * [API Management](Azure-Networking-Performance-APIManagement) (API gateway, throttling, auth, versioning) (Also part of Identity, Access, Security)
     * [DNS resolution](Azure-Networking-DNSResolution)
 * [Identity, Access, Security](Azure-IAS)
+    * [Network Controls](Azure-IAS-NetworkControls)
     * [Encryption and Key Management](Azure-IAS-Encrypt)
         * Philosophy and Overview
         * [At Rest](Azure-IAS-Encrypt-AtRest)
