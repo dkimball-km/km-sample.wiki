@@ -37,7 +37,7 @@ Still in very early development as of 6/10/26.
             * Use cases: rapid migration, datacenter exit, legacy workloads
             * Differences from Azure VMs
             * Integration with ExpressRoute, Arc, Azure networking
-    * [Native Azure](Azure-Implement-Native)
+    * [Native Azure Compute](Azure-Implement-Native)
         * [Containers](Azure-Implement-Containers)
             * [What are Containers?](Azure-Implement-Containers-Definition)
             * [Azure Container Instances](Azure-Implement-Containers-ACI); use cases
@@ -222,6 +222,6 @@ Still in very early development as of 6/10/26.
     * [Azure IoT Hub](Azure-IoT-Hub)
     * [Azure IoT Edge](Azure-IoT-Edge)
 * [Logical Organization of Azure](Azure-LogicalOrganization)
-* [Physical Implementation of Azure](Azure-PhysicalImplementation)
+* [Physical Implementation of Azure](Azure-PhysicalImplementation) (Zones, Regions, etc.)
 
 TODO: Cross-cutting tagging system. Tags needed: Compute, Storage, Networking, Identity, Security, Governance, Cost, Monitoring, Architecture, Migration
