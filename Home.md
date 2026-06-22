@@ -2,7 +2,7 @@ This is my (David Kimball's) sample Knowledge Management portfolio: covering the
 
 Still in very early development as of 6/10/26.
 
-[Cloud Philosophy](CloudPhilosophy)
+# [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
     * [History of the Cloud](CloudPhilosophy-Overview-History)
 * [Cloud Deployment Models, Service Models, and Estates](CloudPhilosophy-TypesAndEstates)
@@ -22,7 +22,8 @@ Still in very early development as of 6/10/26.
     * [Reliability and Predictability](CloudPhilosophy-Benefits-ReliabilityAndPredictability) (including the High Availability / Reliability distinction)
     * [Security and Governance](CloudPhilosophy-Benefits-SecurityAndGovernance)
     * [Manageability](CloudPhilosophy-Benefits-Manageability) (including Governance-Manageability distinction)
-[The Azure Cloud](Azure)
+
+# [The Azure Cloud](Azure)
 * [How to Implement an Application?](Azure-Implement)
     * [Recommended Architectures](Azure-Implement-Architectures)
         * [Stateless Coding and Parallelism](Azure-Implement-Architectures-Stateless)
