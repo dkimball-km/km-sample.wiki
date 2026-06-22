@@ -54,7 +54,7 @@ All of these necessary-but-commodity tasks are easier when you have a one-stop s
 Cloud providers will provide templates for these changes, and dashboards to show their status. PaaS and SaaS systems will handle many of these tasks themselves. SaaS does almost all of them; only user access controls, and the business-logic level of auditing, remain with the customer.
 
 ## [Distribution of Responsibilities](CloudPhilosophy-SharedResponsibility)
-[SaaS](CloudPhilosophy-TypesAndEstates) and [PaaS](CloudPhilosophy-TypesAndEstates) put more of these tasks into the cloud provider's hands, while [IaaS](CloudPhilosophy-TypesAndEstates#IaaS) puts most of them in the customer's, even the question of patching and upgrading OSes.
+[SaaS](CloudPhilosophy-TypesAndEstates#SaaS) and [PaaS](CloudPhilosophy-TypesAndEstates#PaaS) put more of these tasks into the cloud provider's hands, while [IaaS](CloudPhilosophy-TypesAndEstates#IaaS) puts most of them in the customer's, even the question of patching and upgrading OSes.
 
 # Further Reading
 For the details of how Azure implements these tasks, see [Identity, Access, Security](Azure-IAS) and [Azure Management and Governance](Azure-MgmtGov).
