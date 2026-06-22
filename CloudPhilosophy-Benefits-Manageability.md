@@ -1,47 +1,72 @@
 # Manageability
-"Manageability" means management, deployment, and scaling of cloud resources, of which [compute](Azure-Implement-Compute) is typically the most expensive. It's distinct from security and governance, which is about managing configurations, security, and the like.
+"Manageability" means utilizing cloud resources efficiently and predictably -- especially [compute](Azure-Implement-Compute), which is typically the most expensive resource.
 
-In the following text, "CM" means "Compute Module." The obvious sort of compute module is a VM, but there are also other types: App Service instances, Kubernetes pods, autonomous functions, Container Apps, and Logic Apps. Occasionally even certain sorts of database.
+Manageability differs from all three of the other pillars, since it doesn't involve design choices or cost-benefit tradeoffs. Rather, manageability is about implementing your decisions from the other three pillars as efficiently as possible. It's the DevOps or sysadmin side of the cloud.
+
+In the following text, a "Compute Instance" is anything that provides [compute](Azure-Implement-Compute). The most familiar sort of Compute Instance is a [VM](Azure-Implement-VMs), but there are other kinds as well, discussed in [Native Azure Compute].
 
 # Subtasks
 ## Autoscaling
-Automatically adding more CMs when needed, and removing it when no longer needed. This is one of the core features of cloud systems.
-## Deploying CMs
-With preconfigured templates.
+Autoscaling is about implementing elasticity: automatically adding more Compute Instances when needed, and removing them when no longer needed. It's one of the core benefits of any cloud.
 
-Azure uses ARM templates, Bicep, Terraform, and Azure Blueprints. These are all forms of Infrastructure as Code (IaC), which deploy various sorts of CMs.
+## Deploying Compute Instances
+Here one uses preconfigured templates, whether turnkey solutions provided by the cloud provider, or custom ones set up by the user. (And saved before they're used! No one's manually entering configuration data as they create new Compute Instances.)
 
-Preconfigured templates are always going to be present if you're using horizontal scaling. No one's sitting there typing in configuration settings for each new CM as it's rolled out.
+Azure provides ARM templates, Bicep, Terraform, and Azure Blueprints. These are all forms of Infrastructure as Code (IaC), which deploy various sorts of Compute Instances. IaC is also used for some [Governance](CloudPhilosophy-Benefits-SecurityAndGovernance#governance) tasks, especially [compliance](CloudPhilosophy-Benefits-SecurityAndGovernance#regulatory-compliance), repeatability, and disaster recovery.
 
-## Monitoring CM Health
-[Azure Service Health](Azure-MgmtGov-Tools-ServiceHealth) can replace failing resources.
+Deploying new Compute Instances is a form of [horizontal scaling](CloudPhilosophy-Benefits-HighAvailabilityAndScalability#horizontal).
 
-A CM can fail in various ways:
+## Monitoring Health of Compute Instances
+A Compute Instance can fail in various ways:
 * The OS freezes
 * The application crashes
-* The CM's disk becomes corrupted
-* Physical hardware issues affect the CM -- the hypervisor will detect these
-* The CM ceases to respond to the cloud's oversight tools
-* The CM becomes too slow, and can't be issued new processing resources to speed it up
+* The Compute Instance's disk becomes corrupted
+* Physical hardware issues affect the Compute Instance -- the hypervisor will detect these
+* The Compute Instance ceases to respond to the cloud's oversight tools
+* The Compute Instance becomes too slow, and can't be issued new processing resources to speed it up
 
 In all of these cases, there are multiple possible actions:
-* Remove the CM as a load-balancing destination until it catches up
+* Remove the Compute Instance as a load-balancing destination until it catches up
 * Restart it
 * Delete it and spin up a new one
-* Create new CM instances as load-balancing destinations
+* Create new Compute Instances as load-balancing destinations
 
-Azure's health-monitoring systems include [Azure Service Health](Azure-MgmtGov-Tools-ServiceHealth), [Load Balancer](Azure-Networking-Performance-LoadBalancer) (which sends out health probes), VM health tracking by [Azure VMWare Solution (AVS)](Azure-Implement-AVS), and the [Azure Monitor](Azure-MgmtGov-Tools-Monitor).
+This can't help but feel a little dystopian, but remember that a Compute Instance isn't a person. Shutting off a failing Compute Instance is like abandoning a distracting train of thought, rather than firing a worker.
 
-This can't help but feel a little dystopian, but remember that a CM isn't a person. Shutting off a failing CM is like abandoning a distracting train of thought, rather than firing a worker.
+A system with robust health monitoring is called self-healing; and self-healing systems are a core cloud design principle.
+
+Azure's tools for health monitoring and Compute Instance replacement include:
+* [Azure Service Health](Azure-MgmtGov-Tools-ServiceHealth), which monitors Compute Instances (and other situations, up to and including Reliability issues with regions), but doesn't directly replace them
+* [Azure Monitor](Azure-MgmtGov-Tools-Monitor)
+    * Monitors platform-level resource utilization by default
+    * Can be configured to monitor Compute Instances or receive alerts from Azure Service Health
+* [VM Scale Sets](Azure-Implement-VMSS)
+* [Azure VMWare Solution (AVS)](Azure-Implement-AVS)
+* [Azure Autoscale](Azure-Implement-Autoscale)
+* [Load Balancer](Azure-Networking-Performance-LoadBalancer) (which sends out health probes)
 
 ## Alerts
-Warnings about CPU or memory utilization, growing or stuck queue lengths, request failures, possible security risks, or CM-resource health. Custom metrics can also be set up and reported on.
+[Azure Monitor](Azure-MgmtGov-Tools-Monitor) provides warnings out of the box for the following:
+* CPU utilization
+* Memory utilization
+* Growing or stuck [queue](Azure-StorageTypes-Queues) lengths
+* Request failures
+* Possible security risks
+* Compute Instance health
+
+Beyond these, custom metrics can be set up and reported on.
 
 ## Kinds of Management Tools
-A visual-management UI, provided through a Web portal.
-A CLI (command-line interface). (In Azure, this is also provided through a Web portal!)
-REST APIs, if you care to write your own management software.
-PowerShell scripting and automation, which is more or less implicit in providing a CLI.
+Azure provides:
+* [Azure Portal](Azure-MgmtGov-Tools-Portal), a visual-management UI, provided through a Web portal.
+* [Azure Cloud Shell](Azure-MgmtGov-Tools-AdminTools), a browser-based terminal in Azure Portal which lets you run Azure CLI or Azure PowerShell. It includes Git, Terraform, and Bicep, among other preinstalled tools.
+* [Azure CLI](Azure-MgmtGov-Tools-AdminTools), a command-line interface (CLI).
+* [Azure PowerShell](Azure-MgmtGov-Tools-AdminTools), which provides PowerShell scripting and automation. It's available through Cloud Shell in the Azure Portal, but it's conceptually different from Azure CLI, reflecting the long-standing split in Windows between the DOS-like CLI and the PowerShell environment.
+* [Azure Resource Manager (ARM)](Azure-MgmtGov-Tools-ResourceManager), which provides REST APIs. Azure Portal, CLI, Powershell, and two other management-adjacent tools -- Terraform and Bicep -- all use ARM REST APIs. A DevOps or SRE team is also likely to use these APIs heavily.
+
+Azure CLI and Azure PowerShell can both be run locally by installing "az" modules for their respective parent shells; or they can be run through Azure Cloud Shell.
+
+Additionally, [Logic Apps](Azure-Implement-LogicApps), [Functions](Azure-Implement-Functions), and Automation Accounts can be set up to monitor your cloud estate, react to events in it, and so automatically make changes that you'd otherwise have to make manually with one of these tools.
 
 # Who Handles Manageability?
-There's generally a dedicated Operations Team responsible for these tasks, who'll often want to build scripts, batchfiles, and simple software using the CLI and API routes.
+There's generally a dedicated team responsible for these tasks, called DevOps or SRE (Site Reliability Engineering). They will often build scripts, batchfiles, and simple software, using CLI and API management tools.
