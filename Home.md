@@ -220,6 +220,7 @@ Still in very early development as of 6/10/26.
 * [IoT](Azure-IoT)
     * [Azure IoT Hub](Azure-IoT-Hub)
     * [Azure IoT Edge](Azure-IoT-Edge)
+* [Logical Organization of Azure](Azure-LogicalOrganization)
 * [Physical Implementation of Azure](Azure-PhysicalImplementation)
 
 TODO: Cross-cutting tagging system. Tags needed: Compute, Storage, Networking, Identity, Security, Governance, Cost, Monitoring, Architecture, Migration
