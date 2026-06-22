@@ -186,6 +186,11 @@ Still in very early development as of 6/10/26.
             * Private cloud (on-prem), multicloud, edge
             * Arc-enabled servers, Kubernetes, SQL
             * Extending policy, RBAC, tagging, and monitoring across hybrid/multicloud estates
+        * [Azure Resource Manager (ARM)](Azure-MgmtGov-Tools-ResourceManager)
+        * [Administrative Tools](Azure-MgmtGov-Tools-AdminTools)
+            * Azure Cloud Shell
+            * Azure CLI
+            * Azure PowerShell
     * [Resource Manager](Azure-MgmtGov-ResourceManager) (Also part of Intra-Network Security)
         * [RBAC](Azure-IAS-IntraNetworkSecurity-RBAC) (Also part of Intra-Network Security)
     * [Details of budgeting compute](Azure-MgmtGov-BudgetingCompute)
