@@ -32,6 +32,8 @@ Still in very early development as of 6/10/26.
     * [Lift-and-Shift](Azure-Implement-LiftShift)
         * [VMs](Azure-Implement-VMs)
             * Not an emulator; managed access to hardware
+            * Definition of hypervisor
+        * [Azure VM Scale Sets (VMSS)](Azure-Implement-VMSS)
         * [Azure VMWare Solution (AVS)](Azure-Implement-AVS)
             * VMWare stack on IaaS Azure
             * Use cases: rapid migration, datacenter exit, legacy workloads
@@ -39,14 +41,15 @@ Still in very early development as of 6/10/26.
             * Integration with ExpressRoute, Arc, Azure networking
     * [Native Azure Compute](Azure-Implement-Native)
         * [Containers](Azure-Implement-Containers)
-            * [What are Containers?](Azure-Implement-Containers-Definition)
-            * [Azure Container Instances](Azure-Implement-Containers-ACI); use cases
-            * [Azure Container Apps](Azure-Implement-Containers-ACA); use cases
-            * [Kubernetes](Azure-Implement-Containers-AKS) (AKS, Azure Kubernetes Services); use cases
-        * [Functions](Azure-Implement-Functions) (event-driven code; see also Azure Logic Apps)
-        * [Azure Logic Apps](Azure-Implement-LogicApps) (workflow orchestration; see also Azure Functions)
-        * [Azure App Services](Azure-Implement-AppServices)
-        * [Azure Batch](Azure-Implement-Batch)
+            * [What are Containers?](Azure-Implement-Native-Containers-Definition)
+            * [Azure Container Instances](Azure-Implement-Native-Containers-ACI); use cases
+            * [Azure Container Apps](Azure-Implement-Native-Containers-ACA); use cases
+            * [Kubernetes](Azure-Implement-Native-Containers-AKS) (AKS, Azure Kubernetes Services); use cases
+        * [Functions](Azure-Implement-Native-Functions) (event-driven code; see also Azure Logic Apps)
+        * [Azure Logic Apps](Azure-Implement-Native-LogicApps) (workflow orchestration; see also Azure Functions)
+        * [Azure App Services](Azure-Implement-Native-AppServices)
+        * [Azure Batch](Azure-Implement-Native-Batch)
+    * [Azure Autoscale](Azure-Implement-Autoscale)
 * [Storage Options](Azure-Storage)
     * [Storage service types](Azure-StorageTypes)
         * [Blobs](Azure-StorageTypes-Blobs)
