@@ -91,8 +91,8 @@ When risk diversification is so important than it's worth the extra complexity.
 Azure provides two pieces of software useful for managing these situations, [Azure Arc](Azure-MgmtGov-Tools-Arc) and [Azure VMWare Solution (AVS)](Azure-Implement-AVS).
 
 # Service Models
-## IaaS -- Infrastructure as a Service
-The cloud provider furnishes the hardware, network connectivity, and the physical side of computing: power, cooling, physical security, and the like.
+## IaaS
+"Infrastructure as a Service." The cloud provider furnishes the hardware, network connectivity, and the physical side of computing: power, cooling, physical security, and the like.
 
 The customer provides and maintains everything else, even the OS, network configuration, and database and storage configuration.
 
@@ -117,8 +117,8 @@ Anything that needs full control over OS or drivers
 
 Specialized workloads, like using cloud VMs to emulate GPUs
 
-## PaaS -- Platform as a Service
-A hybrid solution that evolved over time.
+## PaaS
+"Platform as a Service." A hybrid solution that evolved over time.
 
 In addition to what IaaS provides, the cloud provider furnishes the operating system, software development tools, a software runtime (.NET, Java, Node.js, etc.), cloud-administration middleware, analytics services, and everything else DevOps. This even includes buying licenses for relevant software, as well as applying patches.
 
@@ -151,8 +151,8 @@ The cloud provider's analytics software is likely to be cheaper, more feature-co
 
 Turnkey solutions for routine cloud tasks. Your organization shouldn't write a load balancer unless it's in the load-balancing business.
 
-## SaaS -- Software as a Service
-The cloud provider furnishes a turnkey software solution (including scaling, stateless architecture, parallelization, compute-module parallelization, etc.), which they update over time. The customer just sets up user profiles, provisions devices, and has their people start putting in data.
+## SaaS
+"Software as a Service." The cloud provider furnishes a turnkey software solution (including scaling, stateless architecture, parallelization, compute-module parallelization, etc.), which they update over time. The customer just sets up user profiles, provisions devices, and has their people start putting in data.
 
 The classic example is Salesforce. CRM, customer relations management, is a necessary task for everyone, but a differentiator for no one.
 
