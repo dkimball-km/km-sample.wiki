@@ -49,7 +49,6 @@ Still in very early development as of 6/10/26.
         * [Azure Logic Apps](Azure-Implement-Native-LogicApps) (workflow orchestration; see also Azure Functions)
         * [Azure App Services](Azure-Implement-Native-AppServices)
         * [Azure Batch](Azure-Implement-Native-Batch)
-    * [Azure Autoscale](Azure-Implement-Autoscale)
 * [Storage Options](Azure-Storage)
     * [Storage service types](Azure-StorageTypes)
         * [Blobs](Azure-StorageTypes-Blobs)
@@ -175,6 +174,7 @@ Still in very early development as of 6/10/26.
             * Alerts
             * [Application Insights](Azure-MgmtGov-Tools-Monitor-ApplicationInsights)
             * [Log Analytics](Azure-MgmtGov-Tools-Monitor-LogAnalytics)
+            * [Azure Autoscale](Azure-Implement-Autoscale)
         * [Azure Advisor](Azure-MgmtGov-Tools-Advisor)
             * [Cost Recommendations](Azure-MgmtGov-Tools-Advisor-Cost)
             * [Security Recommendations](Azure-MgmtGov-Tools-Advisor-Security)
