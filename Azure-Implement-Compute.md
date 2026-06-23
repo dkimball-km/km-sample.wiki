@@ -1,23 +1,14 @@
-# How to Implement an Application in Azure
-If you want to use the Azure cloud, you'll need to create an application in it. What will that look like? What will you need?
+# Compute
+"Compute" or "compute resources" means the processing power used to run code. Compute resources include [virtual machines](Azure-Implement-VMs), [containers](Azure-Implement-Containers), [serverless functions](Azure-Implement-Native-Functions), [workflows](Azure-Implement-Native-LogicApps), and anything else that executes code on your behalf.
 
-## Storage
-You'll need somewhere for your application to put its data; that is to say, you'll need storage. This is covered in its own section, [Azure Storage](Azure-Storage).
+Compute requires active CPU or GPU time. This is energy-intensive; and not only that, you can't simply take an amount of electricity and turn it into compute. You also need a CPU or GPU: one of the few kinds of device in the world that are built to tolerances so fine that the positions of individual atoms matter.
 
-## Compute
-But you'll also need the application itself, a way to do things with your data. You'll need what Azure calls [compute resources](Azure-Implement-Compute).
+Because of this, compute is expensive, whether it's purchased from a cloud provider, or generated onsite by a server your organization owns. Storage and networking can be scaled easily, with simpler devices built to looser tolerances. Compute can't be.
 
-### Writing from Scratch
-If you're writing an application from scratch, a greenfield application, there are certain [recommended architectures](Azure-Implement-Architectures) that will make your life easier in the cloud: [statelessness](Azure-Implement-Architectures-Stateless) and [microservices](Azure-Implement-Architectures-Microservices).
+And because of this, cloud architecture focuses on reducing the amount of compute needed to perform a given task. Azure's [Functions](Azure-Implement-Native-Functions), [Azure Logic Apps](Azure-Implement-Native-LogicApps), and [Spot VM pricing](CloudPhilosophy-ConsumptionBasedPricing#spot-vms) are all ways of using compute more efficiently.
 
-Statelessness makes an application easier to scale, parallelize, and heal. Microservices keep an application from becoming a tightly-interwoven monolith, and so make statelessness easier to create and maintain. Both of these help to achieve [high availability and scalability](CloudPhilosophy-Benefits-HighAvailabilityAndScalability).
+# How is Compute Quantified?
+In the Azure cloud, compute is measured, and billed, in vCPU-seconds for CPU workloads, FLOP-seconds for GPU workloads (including machine-learning ones). These measurements record how long your code runs, and how much CPU or GPU power it consumes while running.
 
-### Converting an Existing Application
-If you're converting an existing application, the usual path is to begin with [Lift-and-Shift](Azure-Implement-LiftShift), taking your existing VM-based architecture and moving it from your own data centers to an [IaaS](CloudPhilosophy-TypesAndEstates#iaas) deployment in the Azure Cloud.
-
-After a successful lift-and-shift, many organizations will move on to refactoring and replatforming, converting their application into something cloud-native, replacing VMs with cloud-native compute resouces.
-
-### Once in the Cloud
-Once you're in the cloud, whether because you're writing a new application, or after a successful Lift-and-Shift, you can begin to use [native Azure compute options](Azure-Implement-Native).
-
-These resources let you run applications more efficiently. You'll enjoy both higher performance, since scalability becomes easier, and lower cost, since Azure-native compute resources have lower processing overhead than VMs.
+# Why does Compute Matter?
+No application can exist without compute. Your choice -- or rather, your chosen mix -- of compute resources will determine how efficient, how scalable, and how maintainable your application will be.
