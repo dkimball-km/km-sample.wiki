@@ -27,8 +27,9 @@ Still in development; complete through [Definition of "Compute"](Azure-Implement
 * [How to Implement an Application?](Azure-Implement)
     * [Recommended Architectures](Azure-Implement-Architectures)
         * [Stateless Coding and Parallelism](Azure-Implement-Architectures-Stateless)
-        * [Microservices](Azure-Implement-Architectures-Microservices) (including how "micro" means "two-pizza team")
-    * [Definition of "Compute"](Azure-Implement-Compute) (Links to budgeting under Management and Governance)
+        * [Microservices](Azure-Implement-Architectures-Microservices)
+            * How large is a microservice? 4-10 developers.
+    * [Definition of "Compute"](Azure-Implement-Compute)
     * [Lift-and-Shift](Azure-Implement-LiftShift)
         * [VMs](Azure-Implement-VMs)
             * Not an emulator; managed access to hardware
