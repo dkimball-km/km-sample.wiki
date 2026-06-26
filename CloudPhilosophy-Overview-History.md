@@ -24,10 +24,33 @@ The XenoServers project at Cambridge, in 1999, included a vision of what was cle
 One piece of software to come out of the XenoServers project was the open-source Xen hypervisor, a competitor to an existing commercial hypervisor, VMWare's ESXi.
 
 # 2002-2006: Amazon Web Services
-Amazon Web Services, the first commercial cloud, was founded three years after the XenoServers project, in 2002. It was initially an internal solution for Amazon, helping the company standardize on a single set of non-differentiating software; Amazon soon found that this solution was highly compatible with Merchant.com, their turnkey solution for providing e-commerce as a service. From here it was a very short step to selling processing power on demand (EC2, the Amazon Elastic Compute Cloud), storage as a service (S3), databases as a service (RDS), and various other products; the Amazon cloud was well-established as a business model by 2006.
+Amazon Web Services (AWS), the first commercial cloud, was founded three years after the XenoServers project, in 2002. It was initially an internal solution for Amazon, helping the company standardize on a single set of software for their non-differentiating tasks. (That is to say, tasks that every part of Amazon, and every other Web-facing business, had to do, but that couldn't give any of them a competitive advantage or distinguish them from their peers. Think of tasks like inventory management, serving Web pages and images to customers, tracking user sessions, and providing an online shopping cart.)
+
+Once AWS was in place, Amazon found that it was highly compatible with Merchant.com, their turnkey solution for providing e-commerce as a service.
+
+From here it was a very short step to selling processing power on demand (EC2, the Amazon Elastic Compute Cloud), storage as a service (S3), databases as a service (RDS), and various other products. The Amazon cloud was well-established as a business model by 2006.
 
 # 2006-2012: The Cloud Rush
-The next six years saw a blizzard of activity. Netflix converted from mailing DVDs to cloud-facilitated video streaming in 2007; Google and IBM released an academic cloud in 2008, while Google also released the first form of its commercial cloud in that year. Microsoft announced its cloud, Azure, in 2008 and released it in 2010. NASA released an open-source cloud management suite, Nebula, in 2009; the French government began work on a national cloud in the same year. IBM released a standalone cloud, commercial and independent of Google, in 2011; Oracle announced a cloud in 2012; Docker in 2013. The US government developed cloud accreditation standards, FedRAMP, in 2011.
+The next six years saw a blizzard of activity:
+
+* 2007
+    * Netflix converts from mailing DVDs to cloud-facilitated video streaming
+* 2008
+    * Google and IBM release an academic cloud in 2008
+    * Google releases the first form of its commercial cloud
+    * Microsoft announces its cloud, Azure
+* 2009
+    * NASA releases Nebula, an open-source cloud management suite
+    * French government begins work on a national cloud
+* 2010
+    * Microsoft releases the Azure cloud
+* 2011
+    * IBM releases its own commercial cloud, independent of Google
+    * US government releases cloud accreditation standards, FedRAMP
+* 2012
+    * Oracle announces its own cloud
+* 2013
+    * Docker announces its own cloud
 
 # 2012-present: The Mature Cloud
 As of this writing in 2026, the cloud seems to be the culmination of virtualization, Beowulf clusters, and grid computing. Nothing has evolved yet to displace it.
