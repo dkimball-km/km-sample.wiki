@@ -3,7 +3,7 @@ Cloud marketing presents itself as something totally new: a flexible, responsive
 
 Its ability to quickly provision and de-provision hardware to your network, to allow smooth ramping-up and ramping-down, echoes the actual sense in which the world is ever-changing. The price of oil, the amount of traffic on a highway, the number of court cases on a docket, can change drastically from one time to the next. But there have been no changes on the scale of inventing gasoline, or highways, or courts, for many decades now.
 
-# 1960s-1970s: the First Wisps of Cloud
+# 1960s-1970s: The First Wisps of Cloud
 The first forerunner of the cloud was virtualization, which sought to give each user their own virtual machine, all running on a shared mainframe. IBM experimented with this in the 1960s, and fully deployed this in the 1970s, introducing the hypervisor model which cloud systems still use today.
 
 (A hypervisor is also called a Virtual Machine Monitor; it creates virtual machines on a host machine, and removes them when they're no longer needed. The name comes from how the kernel of an operating system was formerly called its supervisor; a hypervisor is a supervisor of supervisors, a creator and deleter of kernels and the machines associated with them. Unlike an emulator, which simulates hardware in software, a hypervisor runs its virtual machines directly on its host hardware.)
