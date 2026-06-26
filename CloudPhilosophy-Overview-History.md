@@ -52,7 +52,7 @@ The next six years saw a blizzard of activity:
 * 2013
     * Docker announces its own cloud
 
-# 2012-present: The Mature Cloud
+# 2012-Present: The Mature Cloud
 As of this writing in 2026, the cloud seems to be the culmination of virtualization, Beowulf clusters, and grid computing. Nothing has evolved yet to displace it.
 
 Or rather, everything that displaces it is also called the cloud. New cloud services are rolled out, and old ones depreciated. Even new models of providing resources to customers can be devised. Very few of the services introduced in 2006, or in 2013 for that matter, would be called state-of-the-art today.
