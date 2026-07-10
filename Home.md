@@ -1,6 +1,6 @@
 This is my (David Kimball's) sample Knowledge Management portfolio: covering the Azure cloud, and derived from my notes for the AZ-900.
 
-Still in development; complete through [Lift-And-Shift](Azure-Implement-LiftShift), but not yet its child articles.
+Still in development; complete through [Lift-And-Shift](Azure-Implement-LiftShift) and [VMs](Azure-Implement-VMs), but not the other child articles, and I need to write [Parallelism](Azure-Implement-Architectures-Parallelism) as well.
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
