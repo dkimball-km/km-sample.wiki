@@ -26,7 +26,8 @@ Still in development; complete through [Lift-And-Shift](Azure-Implement-LiftShif
 # [The Azure Cloud](Azure)
 * [How to Implement an Application?](Azure-Implement)
     * [Recommended Architectures](Azure-Implement-Architectures)
-        * [Stateless Coding and Parallelism](Azure-Implement-Architectures-Stateless)
+        * [Stateless Coding](Azure-Implement-Architectures-Stateless)
+        * [Parallelism](Azure-Implement-Architectures-Parallelism)
         * [Microservices](Azure-Implement-Architectures-Microservices)
             * How large is a microservice? 4-10 developers.
     * [Definition of "Compute"](Azure-Implement-Compute)
