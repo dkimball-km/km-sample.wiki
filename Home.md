@@ -35,7 +35,15 @@ Still in development; complete through [Lift-And-Shift](Azure-Implement-LiftShif
         * [VMs](Azure-Implement-VMs)
             * Not an emulator; managed access to hardware
             * Definition of hypervisor
-        * [Azure VM Scale Sets (VMSS)](Azure-Implement-VMSS)
+        * [Azure VM deployment options](Azure-Implement-VMs-Deployment)
+            * Single VMs
+            * VM Scale Sets (VMSS)
+            * VM Availability Sets
+            * For Higher Resilience:
+                * Zonal VMs
+                * VMSS with Zonal Distribution
+                * Zone-Redundant Services
+                * Cross-Region Redundancy
         * [Azure VMWare Solution (AVS)](Azure-Implement-AVS)
             * VMWare stack on IaaS Azure
             * Use cases: rapid migration, datacenter exit, legacy workloads
