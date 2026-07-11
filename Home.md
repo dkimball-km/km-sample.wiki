@@ -1,6 +1,6 @@
 This is my (David Kimball's) sample Knowledge Management portfolio: covering the Azure cloud, and derived from my notes for the AZ-900.
 
-Still in development; complete through [Lift-And-Shift](Azure-Implement-LiftShift) and [VMs](Azure-Implement-VMs), but not the other child articles, and I need to write [Parallelism](Azure-Implement-Architectures-Parallelism) as well.
+Still in development; complete through [Lift-And-Shift](Azure-Implement-LiftShift) and [VMs](Azure-Implement-VMs), but not the other child articles.
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
@@ -27,7 +27,7 @@ Still in development; complete through [Lift-And-Shift](Azure-Implement-LiftShif
 * [How to Implement an Application?](Azure-Implement)
     * [Recommended Architectures](Azure-Implement-Architectures)
         * [Stateless Coding](Azure-Implement-Architectures-Stateless)
-        * [Parallelism](Azure-Implement-Architectures-Parallelism)
+        * [Parallelism and Concurrency](Azure-Implement-Architectures-ParallelismConcurrency)
         * [Microservices](Azure-Implement-Architectures-Microservices)
             * How large is a microservice? 4-10 developers.
     * [Definition of "Compute"](Azure-Implement-Compute)
