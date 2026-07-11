@@ -56,7 +56,7 @@ GPUs are used for six families of tasks:
 
 Cryptocurrency mining is forbidden in the Azure cloud, by its TOS; but the other four are all permitted. All of them require GPUs, and therefore all four require VMs.
 
-SETI@Home is an example of an "other big-data analysis" task; Folding@Home is a case of physics simulations. Both are technically a form of [cluster computing](CloudPhilosophy-Overview-History#early-1990s-virtualization-beowulf-cluster-computing), and are worth remembering as a form of [parallelism](Azure-Implement-Architectures-Parallelism). [Azure VM Scale Sets (VMSS)](Azure-Implement-VMSS) perform dispatching in ways similar to these projects.
+SETI@Home is an example of an "other big-data analysis" task; Folding@Home is a case of physics simulations. Both are technically a form of [cluster computing](CloudPhilosophy-Overview-History#early-1990s-virtualization-beowulf-cluster-computing), and are worth remembering as a form of [parallelism](Azure-Implement-Architectures-ParallelismConcurrency). [Azure VM Scale Sets (VMSS)](Azure-Implement-VMSS) perform dispatching in ways similar to these projects.
 
 #### High-performance computing, HPC
 High-performance computing (HPC) is the conceptual descendant of the Cray supercomputers that appeared in _Jurassic Park_, and it really is used in genetics research. It's also used in climate modeling, robotics development, and simulation of very complex physical subjects: wind tunnels, car crashes, and the like. It even has applications in pharmacology, where it simulates molecular interactions, allowing new drugs to be developed quickly.
