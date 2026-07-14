@@ -92,7 +92,7 @@ Still in development; complete through [Lift-And-Shift](Azure-Implement-LiftShif
         * [Connectivity](Azure-Networking-Connectivity)
             * Internet Connectivity
             * On-Prem Connectivity
-                * [ExpressRoute](Azure-Networking-ExpressRoute)
+                * ExpressRoute
             * VNet-VNet Connectivity
             * Intra-Azure Connectivity
         * [Routing Network Traffic](Azure-Networking-Routing)
