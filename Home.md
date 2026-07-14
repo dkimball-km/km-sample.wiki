@@ -102,6 +102,7 @@ Still in development; complete through [Lift-And-Shift](Azure-Implement-LiftShif
             * Azure Firewall
     * [Networking Performance Tools](Azure-Networking-Performance)
         * [Load Balancer](Azure-Networking-Performance-LoadBalancer) (Layer 4)
+            * Load Balancer and VMs
         * [Application Gateway](Azure-Networking-Performance-ApplicationGateway) (CGI Gateway-like; routes to a part of your cloud estate depending on URL received)
         * [Front Door](Azure-Networking-Performance-FrontDoor) (Global Routing * CDN)
         * [Traffic Manager](Azure-Networking-Performance-TrafficManager) (DNS-based routing to most performant Region)
