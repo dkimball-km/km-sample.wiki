@@ -1,6 +1,6 @@
 This is my (David Kimball's) sample Knowledge Management portfolio: covering the Azure cloud, and derived from my notes for the AZ-900.
 
-Still in development; complete through [Lift-And-Shift](Azure-Implement-LiftShift), [VMs](Azure-Implement-VMs), and [Azure VM deployment options](Azure-Implement-VMs-Deployment), but I still need to write the page on [Azure VMWare Solution (AVS)](Azure-Implement-AVS), and everything after this remains unwritten.
+Still in development; complete through [Lift-And-Shift](Azure-Implement-LiftShift), along with its child articles about VMs.
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
