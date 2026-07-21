@@ -16,13 +16,15 @@ Savings plans are an excellent choice when you know your target spend (a [Cost P
 Savings plans give you more flexibility than a Reservation, where you're committing to use a definite amount of compute of a definite type. (You can't buy a Functions reservation and use it on containers, for example.)
 
 # Spot VMs
-For workloads that can tolerate interruption, you can rent Spot Virtual Machines, with an up to 90% discount. These run when compute in their Region is cheap and pause when it gets expensive again. They're a good way to process a large batch overnight.
+For workloads that can tolerate interruption, you can rent Spot Virtual Machines, with an up to 90% discount. These run when compute in their Region is cheap and pause when it gets expensive again; they're a good way to process a large batch overnight.
+
+Spot VMs will normally run [Azure Batch Processing](Azure-Implement-Native#Azure Batch Processing).
 
 # Pros and Cons
-To sum up:
+Of these four pricing options:
 * Consumption-based pricing gives you flexibility, at a relatively high price.
 * Reservations give you [Cost Predictability](CloudPhilosophy-Benefits-ReliabilityAndPredictability#cost-predictability) at a steep discount, but you give up a great deal of flexibility.
 * Savings Plans offer more flexibility than Reservations, and an equal amount of [Cost Predictability](CloudPhilosophy-Benefits-ReliabilityAndPredictability#cost-predictability), but a slightly higher price.
-* Spot pricing gives you a very low cost, but you give up predictability and flexibility alike.
+* Spot VMs give up both predictability and flexibility, but offer the lowest cost.
 
 Most organizations will use a mix of all four.
