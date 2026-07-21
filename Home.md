@@ -1,6 +1,6 @@
 This is my (David Kimball's) sample Knowledge Management portfolio: covering the Azure cloud, and derived from my notes for the AZ-900.
 
-Still in development; complete through [Lift-And-Shift](Azure-Implement-LiftShift), along with its child articles about VMs.
+Still in development; complete through [Native Azure Compute](Azure-Implement-Native), but not yet its child articles.
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
@@ -50,15 +50,15 @@ Still in development; complete through [Lift-And-Shift](Azure-Implement-LiftShif
             * Differences from Azure VMs
             * Integration with ExpressRoute, Arc, Azure networking
     * [Native Azure Compute](Azure-Implement-Native)
-        * [Containers](Azure-Implement-Containers)
-            * [What are Containers?](Azure-Implement-Native-Containers-Definition)
-            * [Azure Container Instances](Azure-Implement-Native-Containers-ACI); use cases
-            * [Azure Container Apps](Azure-Implement-Native-Containers-ACA); use cases
-            * [Kubernetes](Azure-Implement-Native-Containers-AKS) (AKS, Azure Kubernetes Services); use cases
-        * [Functions](Azure-Implement-Native-Functions) (event-driven code; see also Azure Logic Apps)
-        * [Azure Logic Apps](Azure-Implement-Native-LogicApps) (workflow orchestration; see also Azure Functions)
-        * [Azure App Services](Azure-Implement-Native-AppServices)
-        * [Azure Batch](Azure-Implement-Native-Batch)
+        * [Containers](Azure-Implement-Native-Containers)
+            * What are Containers?
+            * Azure Container Instances; use cases
+            * Azure Container Apps; use cases
+            * Kubernetes (AKS, Azure Kubernetes Services); use cases
+        * [Functions](Azure-Implement-Native-Functions) (event-driven code)
+        * Azure Logic Apps
+        * Azure App Services
+        * Azure Batch
 * [Storage Options](Azure-Storage)
     * [Storage service types](Azure-StorageTypes)
         * [Blobs](Azure-StorageTypes-Blobs)
