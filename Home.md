@@ -1,6 +1,6 @@
 This is my (David Kimball's) sample Knowledge Management portfolio: covering the Azure cloud, and derived from my notes for the AZ-900.
 
-Still in development; complete through [Native Azure Compute](Azure-Implement-Native) and [Containers](Azure-Implement-Native-Containers), but not yet Functions.
+Still in development; complete through [How to Implement an Application?](Azure-Implement), and all the articles under it.
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
