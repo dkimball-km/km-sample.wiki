@@ -70,7 +70,7 @@ Still in development; complete through [How to Implement an Application?](Azure-
             * Not an emulator, as with VMs
             * Tiers of disk storage: HDD, SSD, high-performance SSD
         * [Files](Azure-StorageTypes-Files)
-        * [Queues](Azure-StorageTypes-Queues)
+        * [Queues](Azure-StorageTypes-Queues) -- not to be confused with Service Bus queues
             * Azure Queue Storage
             * Azure Messaging Store
         * [Databases](Azure-StorageTypes-Databases)
@@ -111,13 +111,14 @@ Still in development; complete through [How to Implement an Application?](Azure-
 * [Integration](Azure-Integration)
     * Primary toolkit:
         * [Service Bus](Azure-Integration-ServiceBus)
+            * Service Bus queues are not to be confused with [Storage Queues](Azure-StorageTypes-Queues)
         * [Event Grid](Azure-Integration-EventGrid)
         * [Event Hub](Azure-Integration-EventHub)
         * [Logic Apps](Azure-Integration-LogicApps)
         * [Webhooks](Azure-Integration-Webhooks)
     * Closely related services:
-        * [Storage Queues](Azure-StorageTypes-Queues)
         * [Functions](Azure-Implement-Native-Functions)
+        * [Files](Azure-StorageTypes-Files)
 * [Identity, Access, Security](Azure-IAS)
     * [Network Controls](Azure-IAS-NetworkControls)
     * [Encryption and Key Management](Azure-IAS-Encrypt)
