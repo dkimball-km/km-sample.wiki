@@ -64,7 +64,6 @@ Still in development; complete through [How to Implement an Application?](Azure-
         * [Blobs](Azure-StorageTypes-Blobs)
             * [Tiers and their Roles](Azure-StorageTypes-Blobs-Tiers)
             * [Data Lakes](Azure-StorageTypes-Blobs-DataLakes)
-            * [Archival Redundancy Tiers](Azure-StorageTypes-Blobs-RedundancyTiers) (LRS, ZRS, GRS, variations)
             * [Storage account types](Azure-StorageTypes-AccountTypes)
         * [Disks](Azure-StorageTypes-Disks)
             * Not an emulator, as with VMs
@@ -78,6 +77,7 @@ Still in development; complete through [How to Implement an Application?](Azure-
             * [Azure SQL](Azure-StorageTypes-Databases-AzureSQL)
             * [Other SQL Options](Azure-StorageTypes-Databases-OtherSQL)
             * [Azure Table Storage](Azure-StorageTypes-Databases-ATS)
+    * [Archival Redundancy Tiers](Azure-Storage-RedundancyTiers)
     * [Migration](Azure-Storage-Migration)
         * [Direct Transfer](Azure-Storage-Migration-DirectTransfer)
         * [Data Box](Azure-Storage-Migration-DataBox)
