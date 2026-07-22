@@ -20,7 +20,7 @@ If you've used a Web browser, used a conversational AI, or played a turn-based c
 ## Functions and Statelessness
 Azure Functions default to being stateless, but there's an alternative available, Durable Functions.
 
-The difference here is that a Durable Function receives a context object (and so will need rules to comprehend and respond to it), while a stateless Function does not. There are specific situations where a Durable Function is needed, but the default is the stateless kind.
+The difference here is that a Durable Function receives a context object (and so will need rules to comprehend and respond to it), while a stateless Function does not. There are specific situations where a Durable Function is needed; they're good for order processing, for example, where the status of a particular order must be preserved across multiple steps. But the default sort of Function is the stateless kind.
 
 # Functions are Serverless
 Functions are an implementation of serverless computing, a design philosophy that entirely removes the server from the customer's domain of control. This means that:
