@@ -13,6 +13,7 @@ Functions are event-driven. They spend most of their time asleep, consuming none
 
 Functions can't be the whole of a solution, but they can be more of it than you might expect; interactions with the Web are particularly well-suited for event-driven architectures. A greenfield project can benefit from putting a lot of processing in Functions, and they make a promising target when refactoring.
 
+Functions are important to understand, especially for the AZ-900 exam; and they're quite different from most non-cloud compute. Like containers, they have [their own article](Azure-Implement-Native-Functions).
 ## Azure Web Apps (App Services)
 A [PaaS](CloudPhilosophy-TypesAndEstates#paas) tool for quickly deploying simple Web apps. If you have an idea for a startup, App Services can get you from idea to implementation quickly. You'll probably outgrow App Services over time, but you won't go out of business standing up your initial offering.
 
