@@ -40,6 +40,9 @@ Functions pair perfectly with Web apps, as the back-end where a Web app is the f
 
 If you're writing a greenfield solution, there will almost certainly be parts of your system that are best implemented as Azure Functions. If you're refactoring an existing system, Functions are worth remembering as a potential refactoring target.
 
+## Functions and Integration
+Because they're an event-driven architecture -- because they wake up, respond to an event, and then go back to sleep -- Azure Functions are an excellent, efficient way of implementing behaviors for [integration](Azure-Integration).
+
 # Function Triggers
 Azure allows functions to wake up and run in response to the following triggers:
 * HTTP trigger from a REST endpoint: wake up when an HTTP request is received.
