@@ -71,8 +71,8 @@ Still in development; complete through [How to Implement an Application?](Azure-
             * Tiers of disk storage: HDD, SSD, high-performance SSD
         * [Files](Azure-StorageTypes-Files)
         * [Queues](Azure-StorageTypes-Queues)
-            * [Azure Queue Storage](Azure-StorageTypes-Queues-QueueStorage)
-            * [Azure Messaging Store](Azure-StorageTypes-Queues-MessagingStore)
+            * Azure Queue Storage
+            * Azure Messaging Store
         * [Databases](Azure-StorageTypes-Databases)
             * [CosmosDB](Azure-StorageTypes-Databases-CosmosDB)
             * [Azure SQL](Azure-StorageTypes-Databases-AzureSQL)
@@ -108,6 +108,16 @@ Still in development; complete through [How to Implement an Application?](Azure-
         * [Traffic Manager](Azure-Networking-Performance-TrafficManager) (DNS-based routing to most performant Region)
         * [API Management](Azure-Networking-Performance-APIManagement) (API gateway, throttling, auth, versioning) (Also part of Identity, Access, Security)
     * [DNS resolution](Azure-Networking-DNSResolution)
+* [Integration](Azure-Integration)
+    * Primary toolkit:
+        * [Service Bus](Azure-Integration-ServiceBus)
+        * [Event Grid](Azure-Integration-EventGrid)
+        * [Event Hub](Azure-Integration-EventHub)
+        * [Logic Apps](Azure-Integration-LogicApps)
+        * [Webhooks](Azure-Integration-Webhooks)
+    * Closely related services:
+        * [Storage Queues](Azure-StorageTypes-Queues)
+        * [Functions](Azure-Implement-Native-Functions)
 * [Identity, Access, Security](Azure-IAS)
     * [Network Controls](Azure-IAS-NetworkControls)
     * [Encryption and Key Management](Azure-IAS-Encrypt)
