@@ -1,6 +1,6 @@
 This is my (David Kimball's) sample Knowledge Management portfolio: covering the Azure cloud, and derived from my notes for the AZ-900.
 
-Still in development; complete through [Files](Azure-StorageTypes-Files).
+Still in development; complete through [Queues and Queue Storage](Azure-StorageTypes-Queues).
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
@@ -71,7 +71,7 @@ Still in development; complete through [Files](Azure-StorageTypes-Files).
             * Tiers of disk storage: standard HDD, standard SSD, premium SSD, premium SSD v2, Ultra Disk
         * [Files](Azure-StorageTypes-Files)
             * Moving Files
-        * [Queue Storage](Azure-StorageTypes-Queues)
+        * [Queues and Queue Storage](Azure-StorageTypes-Queues)
             * Lighter-weight and more performant than [Service Bus](Azure-Integration-ServiceBus) queues
             * Not suitable for retention, barring extra effort
             * Not fully FIFO
