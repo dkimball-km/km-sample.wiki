@@ -62,9 +62,9 @@ Still in development; complete through [Storage service types](Azure-StorageType
 * [Storage Options](Azure-Storage)
     * [Storage service types](Azure-StorageTypes)
         * [Blobs](Azure-StorageTypes-Blobs)
-            * [Tiers and their Roles](Azure-StorageTypes-Blobs-Tiers)
-            * [Data Lakes](Azure-StorageTypes-Blobs-DataLakes)
-            * [Storage account types](Azure-StorageTypes-AccountTypes)
+            * Types of Blob
+            * Data Lakes
+            * Storage account types
         * [Disks](Azure-StorageTypes-Disks)
             * Not an emulator, as with VMs
             * Tiers of disk storage: HDD, SSD, high-performance SSD
@@ -78,6 +78,8 @@ Still in development; complete through [Storage service types](Azure-StorageType
             * [Other SQL Options](Azure-StorageTypes-Databases-OtherSQL)
             * [Azure Table Storage](Azure-StorageTypes-Databases-ATS)
     * [Archival Redundancy Tiers](Azure-Storage-RedundancyTiers)
+        * Tier types, names, use cases
+        * Role in providing High Availability and Reliability
     * [Migration](Azure-Storage-Migration)
         * [Direct Transfer](Azure-Storage-Migration-DirectTransfer)
         * [Data Box](Azure-Storage-Migration-DataBox)
