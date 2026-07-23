@@ -71,9 +71,10 @@ Still in development; complete through [Files](Azure-StorageTypes-Files).
             * Tiers of disk storage: standard HDD, standard SSD, premium SSD, premium SSD v2, Ultra Disk
         * [Files](Azure-StorageTypes-Files)
             * Moving Files
-        * [Queues](Azure-StorageTypes-Queues) -- not to be confused with Service Bus queues
-            * Azure Queue Storage
-            * Azure Messaging Store
+        * [Queue Storage](Azure-StorageTypes-Queues)
+            * Lighter-weight and more performant than [Service Bus](Azure-Integration-ServiceBus) queues
+            * Not suitable for retention, barring extra effort
+            * Not fully FIFO
         * [Databases](Azure-StorageTypes-Databases)
             * [CosmosDB](Azure-StorageTypes-Databases-CosmosDB)
             * [Azure SQL](Azure-StorageTypes-Databases-AzureSQL)
@@ -115,7 +116,10 @@ Still in development; complete through [Files](Azure-StorageTypes-Files).
 * [Integration](Azure-Integration)
     * Primary toolkit:
         * [Service Bus](Azure-Integration-ServiceBus)
-            * Service Bus queues are not to be confused with [Storage Queues](Azure-StorageTypes-Queues)
+            * Heavyweight compared to [Storage Queues](Azure-StorageTypes-Queues)
+            * Feature-rich
+            * Good for retention
+            * FIFO guarantee
         * [Event Grid](Azure-Integration-EventGrid)
         * [Event Hub](Azure-Integration-EventHub)
         * [Logic Apps](Azure-Integration-LogicApps)
