@@ -67,7 +67,7 @@ Still in development; complete through [Blobs](Azure-StorageTypes-Blobs).
             * Storage account types
         * [Disks](Azure-StorageTypes-Disks)
             * Not an emulator, as with VMs
-            * Tiers of disk storage: HDD, SSD, high-performance SSD
+            * Tiers of disk storage: standard HDD, standard SSD, premium SSD, premium SSD v2, Ultra Disk
         * [Files](Azure-StorageTypes-Files)
         * [Queues](Azure-StorageTypes-Queues) -- not to be confused with Service Bus queues
             * Azure Queue Storage
