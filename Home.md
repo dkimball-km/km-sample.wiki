@@ -1,6 +1,6 @@
 This is my (David Kimball's) sample Knowledge Management portfolio: covering the Azure cloud, and derived from my notes for the AZ-900.
 
-Still in development; complete through [Files](Azure-StorageTypes-Files), but I need to go back and write [Azure Virtual Desktop](Azure-Implement-VirtualDesktop)
+Still in development; complete through [Files](Azure-StorageTypes-Files).
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
