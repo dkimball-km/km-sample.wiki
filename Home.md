@@ -1,6 +1,6 @@
 This is my (David Kimball's) sample Knowledge Management portfolio: covering the Azure cloud, and derived from my notes for the AZ-900.
 
-Still in development; complete through [Blobs](Azure-StorageTypes-Blobs).
+Still in development; complete through [Files](Azure-StorageTypes-Files), but I need to go back and write [Azure Virtual Desktop](Azure-Implement-VirtualDesktop)
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
@@ -59,6 +59,7 @@ Still in development; complete through [Blobs](Azure-StorageTypes-Blobs).
         * Azure Logic Apps
         * Azure App Services
         * Azure Batch
+    * [Azure Virtual Desktop](Azure-Implement-VirtualDesktop)
 * [Storage Options](Azure-Storage)
     * [Storage service types](Azure-StorageTypes)
         * [Blobs](Azure-StorageTypes-Blobs)
@@ -69,6 +70,7 @@ Still in development; complete through [Blobs](Azure-StorageTypes-Blobs).
             * Not an emulator, as with VMs
             * Tiers of disk storage: standard HDD, standard SSD, premium SSD, premium SSD v2, Ultra Disk
         * [Files](Azure-StorageTypes-Files)
+            * Moving Files
         * [Queues](Azure-StorageTypes-Queues) -- not to be confused with Service Bus queues
             * Azure Queue Storage
             * Azure Messaging Store
