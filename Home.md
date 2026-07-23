@@ -1,6 +1,6 @@
 This is my (David Kimball's) sample Knowledge Management portfolio: covering the Azure cloud, and derived from my notes for the AZ-900.
 
-Still in development; complete through [Storage service types](Azure-StorageTypes) but not yet its child articles.
+Still in development; complete through [Blobs](Azure-StorageTypes-Blobs).
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
