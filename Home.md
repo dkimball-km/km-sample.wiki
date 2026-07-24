@@ -76,10 +76,11 @@ Still in development; complete through [Queues and Queue Storage](Azure-StorageT
             * Not suitable for retention, barring extra effort
             * Not fully FIFO
         * [Databases](Azure-StorageTypes-Databases)
-            * [CosmosDB](Azure-StorageTypes-Databases-CosmosDB)
-            * [Azure SQL](Azure-StorageTypes-Databases-AzureSQL)
-            * [Other SQL Options](Azure-StorageTypes-Databases-OtherSQL)
             * [Azure Table Storage](Azure-StorageTypes-Databases-ATS)
+            * [SQL](Azure-StorageTypes-Databases-SQL)
+                * Azure SQL
+                * Other SQL Options
+            * [CosmosDB](Azure-StorageTypes-Databases-CosmosDB)
     * [Archival Redundancy Tiers](Azure-Storage-RedundancyTiers)
         * Tier types, names, use cases
         * Role in providing High Availability and Reliability
