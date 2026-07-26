@@ -1,6 +1,6 @@
 This is my (David Kimball's) sample Knowledge Management portfolio: covering the Azure cloud, and derived from my notes for the AZ-900.
 
-Still in development; complete through [Queues and Queue Storage](Azure-StorageTypes-Queues).
+Still in development; complete through [Databases](Azure-StorageTypes-Databases) and [Azure Table Storage (ATS)](Azure-StorageTypes-Databases-ATS), but not yet the other two database types.
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
@@ -76,7 +76,7 @@ Still in development; complete through [Queues and Queue Storage](Azure-StorageT
             * Not suitable for retention, barring extra effort
             * Not fully FIFO
         * [Databases](Azure-StorageTypes-Databases)
-            * [Azure Table Storage](Azure-StorageTypes-Databases-ATS)
+            * [Azure Table Storage (ATS)](Azure-StorageTypes-Databases-ATS)
             * [SQL](Azure-StorageTypes-Databases-SQL)
                 * Azure SQL
                 * Other SQL Options
