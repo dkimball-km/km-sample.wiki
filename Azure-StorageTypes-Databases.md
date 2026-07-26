@@ -3,7 +3,7 @@ Databases provide structured storage, which might be as simple as "everything is
 
 Azure provides many kinds of databases, but the AZ-900 focuses on three kinds, which between them can handle most situations. Arranged from simplest to most complex, these are:
 
-## [Azure Table Storage](Azure-StorageTypes-Databases-TableStorage)
+## [Azure Table Storage](Azure-StorageTypes-Databases-ATS)
 A lightweight NoSQL store, holding large numbers of key-value pairs. Not suitable for complex, structured data, but cheap and responsive. Often used to hold configuration data.
 
 ## [SQL](Azure-StorageTypes-Databases-SQL)
