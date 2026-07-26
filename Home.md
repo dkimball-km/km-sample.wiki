@@ -1,6 +1,6 @@
 This is my (David Kimball's) sample Knowledge Management portfolio: covering the Azure cloud, and derived from my notes for the AZ-900.
 
-Still in development; complete through [Databases](Azure-StorageTypes-Databases) and [Azure Table Storage (ATS)](Azure-StorageTypes-Databases-ATS), but not yet the other two database types.
+Still in development; complete through [Databases](Azure-StorageTypes-Databases), [Azure Table Storage (ATS)](Azure-StorageTypes-Databases-ATS), and [SQL](Azure-StorageTypes-Databases-SQL), but not yet CosmosDB.
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
