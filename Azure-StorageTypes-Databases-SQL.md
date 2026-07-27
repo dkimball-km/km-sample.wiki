@@ -17,6 +17,10 @@ But databases rarely need as much customization as applications do. A greenfield
 # Usage Scenarios
 When individual records are meaningful, but aggregates of records are meaningless -- when storing configuration files, logs, and the like in a database -- you're better off with [Azure Table Storage](Azure-StorageTypes-Databases-ATS).
 
-When your database needs to hold a wide variety of data types, or when it needs to hold large amounts of variable-length text, or when record lengths are highly variable in general, you should use [CosmosDB](Azure-StorageTypes-Databases-CosmosDB). You should also use [CosmosDB](Azure-StorageTypes-Databases-CosmosDB) when latency is an extremely serious concern -- especially when you'll be working in multiple Azure [Regions](Azure-PhysicalImplementation#Regions) around the globe.
+SQL handles variable-length text by assigning fixed-width fields. If you have the sort of field where one record has 13 characters in the field and the next has 20,000 -- like free-response clinician's notes in a medical database -- you should use [CosmosDB](Azure-StorageTypes-Databases-CosmosDB). SQL has only a few options in this context, all of them bad.
 
-But in all other circumstances, you'll have cleaner data, better performance, and more efficient queries by sticking to SQL.
+And this is true even when it's not text being stored. Whenever your record lengths are highly variable, you should use [CosmosDB](Azure-StorageTypes-Databases-CosmosDB) instead of SQL.
+
+Likewise, you should use [CosmosDB](Azure-StorageTypes-Databases-CosmosDB) when your database needs to hold a wide variety of data types. And you should use it when latency is an extremely serious concern -- especially when you'll be working in multiple Azure [Regions](Azure-PhysicalImplementation#Regions) around the globe.
+
+But in most circumstances, for most tasks, you'll have cleaner data, better performance, and more efficient queries by sticking to SQL.
