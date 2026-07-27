@@ -1,4 +1,7 @@
-There are four cloud deployment models, and three service models that the cloud can provide. Your entire deployment -- your deployment model and your mix of service models within it -- is called your "cloud estate."
+There are four cloud deployment models, and three service models that the cloud can provide.
+
+# Cloud Estates
+Your entire deployment -- your deployment model and your mix of service models within it -- is called your "cloud estate."
 
 # Deployment Models
 ## Public cloud
