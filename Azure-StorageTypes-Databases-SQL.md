@@ -21,4 +21,4 @@ When you need extremely high performance, especially at a global scale, with man
 
 Pure SQL handles variable-length text poorly, by assigning fixed-width fields, and likewise can't really handle binaries with varying sizes. But there's a simple solution for this problem: add [JSON](https://en.wikipedia.org/wiki/JSON) columns to represent the variable-length elements, and keep the rest of the database in SQL. This is outside the scope of the AZ-900.
 
-Whether incorporating JSON extensions or not, most tasks, in most databases, can get clean data, good performance, and efficient queries by sticking to SQL.
+Whether incorporating JSON extensions or not, you can normally enjoy clean data, good performance, and efficient queries by sticking to SQL.
