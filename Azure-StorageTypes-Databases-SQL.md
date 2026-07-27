@@ -17,10 +17,8 @@ But databases rarely need as much customization as applications do. A greenfield
 # Usage Scenarios
 When individual records are meaningful, but aggregates of records are meaningless -- when storing configuration files, logs, and the like in a database -- you're better off with [Azure Table Storage](Azure-StorageTypes-Databases-ATS).
 
-SQL handles variable-length text by assigning fixed-width fields. If you have the sort of field where one record has 13 characters in the field and the next has 20,000 -- like free-response clinician's notes in a medical database -- you should use [CosmosDB](Azure-StorageTypes-Databases-CosmosDB). SQL has only a few options in this context, all of them bad.
+When you need extremely high performance, especially at a global scale, with many users reading and writing at once, use [CosmosDB](Azure-StorageTypes-Databases-CosmosDB). But don't adopt CosmosDB too quickly; it's designed for AI-LLM deployments, live-service games, [IoT](Azure-IoT) factory automation, and other extremely-high-performance tasks, and priced to match.
 
-And this is true even when it's not text being stored. Whenever your record lengths are highly variable, you should use [CosmosDB](Azure-StorageTypes-Databases-CosmosDB) instead of SQL.
+Pure SQL handles variable-length text poorly, by assigning fixed-width fields, and likewise can't really handle binaries with varying sizes. But there's a simple solution for this problem: add [JSON](https://en.wikipedia.org/wiki/JSON) columns to represent the variable-length elements, and keep the rest of the database in SQL. This is outside the scope of the AZ-900.
 
-Likewise, you should use [CosmosDB](Azure-StorageTypes-Databases-CosmosDB) when your database needs to hold a wide variety of data types. And you should use it when latency is an extremely serious concern -- especially when you'll be working in multiple Azure [Regions](Azure-PhysicalImplementation#Regions) around the globe.
-
-But in most circumstances, for most tasks, you'll have cleaner data, better performance, and more efficient queries by sticking to SQL.
+Whether incorporating JSON extensions or not, most tasks, in most databases, can get clean data, good performance, and efficient queries by sticking to SQL.
