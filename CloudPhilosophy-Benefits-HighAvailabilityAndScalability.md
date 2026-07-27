@@ -3,6 +3,7 @@ This guarantee is the quality of SLA (Service Level Agreement) a given cloud ser
 
 (A system going down for planned maintenance does not count as downtime in SLA terms. But Azure staggers its planned maintenance, so that it never produces downtime for customers.)
 
+## What are Nines?
 High availability is traditionally expressed in "nines."
 * Two nines, 99% availability, means that the service will experience not more than 3 days and 16 hours of unscheduled downtime per year. For a hospital or a bank, this is not nearly good enough.
 * Three nines mean 8 hours 46 minutes of unscheduled downtime per year. Many hospitals and banks are still on three nines, but are trying to move to four.
@@ -16,7 +17,7 @@ In more purely commercial lines of work, low reliability or breaches of SLA don'
 
 But more nines come at a price -- whether greater expenses for internal IT, or a higher fee from a cloud services provider -- and normally require more complexity in one's software.
 
-The nines of your organization are the fewest nines that any of your products provide.  In Azure, this is called your compisite SLA.
+The nines of your organization are the fewest nines that any of your products provide.  In Azure, this is called your composite SLA.
 
 ## Azure and Nines
 Azure's various products come with an SLA as one of their features. Not all of them offer the same number of nines; some only offer three, meaning that they require some supporting software infrastructure before they're suitable for a high-uptime application.
