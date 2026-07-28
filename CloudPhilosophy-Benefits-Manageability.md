@@ -3,7 +3,7 @@
 
 Manageability differs from all three of the other pillars, since it doesn't involve design choices or cost-benefit tradeoffs. Rather, manageability is about implementing your decisions from the other three pillars as efficiently as possible. It's the DevOps or sysadmin side of the cloud.
 
-In the following text, a "Compute Instance" is anything that provides [compute](Azure-Implement-Compute). The most familiar sort of Compute Instance is a [VM](Azure-Implement-VMs), but there are other kinds as well, discussed in [Native Azure Compute].
+In the following text, a "Compute Instance" is anything that provides [compute](Azure-Implement-Compute). The most familiar sort of Compute Instance is a [VM](Azure-Implement-VMs), but there are other kinds as well, discussed in [Native Azure Compute](Azure-Implement-Native).
 
 # Subtasks
 ## Autoscaling
@@ -12,7 +12,7 @@ Autoscaling is about implementing elasticity: automatically adding more Compute 
 ## Deploying Compute Instances
 Here one uses preconfigured templates, whether turnkey solutions provided by the cloud provider, or custom ones set up by the user. (And saved before they're used! No one's manually entering configuration data as they create new Compute Instances.)
 
-Azure provides ARM templates, Bicep, Terraform, and Azure Blueprints. These are all forms of Infrastructure as Code (IaC), which deploy various sorts of Compute Instances. IaC is also used for some [Governance](CloudPhilosophy-Benefits-SecurityAndGovernance#governance) tasks, especially [compliance](CloudPhilosophy-Benefits-SecurityAndGovernance#regulatory-compliance), repeatability, and disaster recovery.
+Azure provides [ARM templates](Azure-MgmtGov-Tools-ResourceManager), Bicep, Terraform, and Azure Blueprints. These are all forms of Infrastructure as Code (IaC), which deploy various sorts of Compute Instances. IaC is also used for some [Governance](CloudPhilosophy-Benefits-SecurityAndGovernance#governance) tasks, especially [compliance](CloudPhilosophy-Benefits-SecurityAndGovernance#regulatory-compliance), repeatability, and disaster recovery.
 
 Deploying new Compute Instances is a form of [horizontal scaling](CloudPhilosophy-Benefits-HighAvailabilityAndScalability#horizontal).
 
@@ -21,9 +21,8 @@ A Compute Instance can fail in various ways:
 * The OS freezes
 * The application crashes
 * The Compute Instance's disk becomes corrupted
-* Physical hardware issues affect the Compute Instance -- the hypervisor will detect these
-* The Compute Instance ceases to respond to the cloud's oversight tools
-* The Compute Instance becomes too slow, and can't be issued new processing resources to speed it up
+* Physical hardware issues affect the Compute Instance
+* The Compute Instance ceases to respond to the cloud's oversight tools -- whether by becoming too slow, or for any other reason
 
 In all of these cases, there are multiple possible actions:
 * Remove the Compute Instance as a load-balancing destination until it catches up
@@ -62,7 +61,7 @@ Azure provides:
 * [Azure Cloud Shell](Azure-MgmtGov-Tools-AdminTools), a browser-based terminal in Azure Portal which lets you run Azure CLI or Azure PowerShell. It includes Git, Terraform, and Bicep, among other preinstalled tools.
 * [Azure CLI](Azure-MgmtGov-Tools-AdminTools), a command-line interface (CLI).
 * [Azure PowerShell](Azure-MgmtGov-Tools-AdminTools), which provides PowerShell scripting and automation. It's available through Cloud Shell in the Azure Portal, but it's conceptually different from Azure CLI, reflecting the long-standing split in Windows between the DOS-like CLI and the PowerShell environment.
-* [Azure Resource Manager (ARM)](Azure-MgmtGov-Tools-ResourceManager), which provides REST APIs. Azure Portal, CLI, Powershell, and two other management-adjacent tools -- Terraform and Bicep -- all use ARM REST APIs. A DevOps or SRE team is also likely to use these APIs heavily.
+* [Azure Resource Manager (ARM)](Azure-MgmtGov-Tools-ResourceManager), which provides REST APIs. Azure Portal, CLI, Powershell, and two other management-adjacent tools -- Terraform and Bicep -- all using ARM REST APIs. A DevOps or SRE team is also likely to use these APIs heavily.
 
 Azure CLI and Azure PowerShell can both be run locally by installing "az" modules for their respective parent shells; or they can be run through Azure Cloud Shell.
 
