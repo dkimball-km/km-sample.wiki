@@ -18,7 +18,7 @@ This is especially true if hardware lifecycle management isn't part of your core
 If you're writing greenfield software -- if you're developing your software from scratch -- then you won't be able to do a lift-and-shift conversion, and it's unlikely that you'll want VMs as your software architecture. [Native compute options](Azure-Implement-Native), paired with [native storage options](Azure-StorageTypes), should be your default instead.
 
 ## The Conversion Itself
-Microsoft provides a free service, [Azure Migrate](https://azure.microsoft.com/en-us/products/azure-migrate/), to create a streamlined conversion experience for any system currently using VMs. It's not entirely turn-key, but it's as close as they can get it, and it's been refined through many successful conversions. It can handle most situations straightforwardly, and will save you a lot of time and trouble even in the most unusual ones.
+Microsoft provides a free service, [Azure Migrate](Azure-Implement-LiftShift-Migrate), to create a streamlined conversion experience for any system currently using VMs. It's not entirely turn-key, but it's as close as they can get it, and it's been refined through many successful conversions. It can handle most situations straightforwardly, and will save you a lot of time and trouble even in the most unusual ones.
 
 They also provide a variety of [data migration options](Azure-Storage-Migration), to further streamline the conversion.
 
