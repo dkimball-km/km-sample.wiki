@@ -88,7 +88,7 @@ Still in development; complete through [Migration](Azure-Storage-Migration).
     * [Migration](Azure-Storage-Migration)
         * Direct Transfer
         * Data Box
-    * [Accessing Storage](Azure-Storage-Access)
+    * [Storage Account Endpoints](Azure-Storage-Endpoints)
 * [Networking](Azure-Networking)
     * [VNets (Virtual Networks)](Azure-Networking-VNets)
         * [Endpoints](Azure-Networking-Endpoints)
