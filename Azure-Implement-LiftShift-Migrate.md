@@ -7,7 +7,7 @@ It's not entirely turn-key, but it's as close as they can get it, and it's been 
 
 Azure Migrate is also not aggressive. If you decide that the right solution is a [hybrid estate](CloudPhilosophy-TypesAndEstates#hybrid-cloud), with parts of your estate moving into the Azure cloud and others staying out, it will help you achieve that goal. And its powerful discovery tools will benefit you even if you decide not to migrate into the Azure cloud at all.
 
-This reflects Microsoft's philosophy with the Azure cloud in general: to be generous; to avoid nickle-and-diming; to get organizations to move into the Azure cloud and stay there because they want to, not because it's too much trouble to get back out. As a latecomer to the cloud world, this is the only strategy Microsoft has available; but as an organization with deep technical mastery, it's a strategy they can pull off.
+This reflects Microsoft's philosophy with the Azure cloud in general: to be generous; to avoid nickel-and-diming; to get organizations to move into the Azure cloud and stay there because they want to, not because it's too much trouble to get back out. As a latecomer to the cloud world, this is the only strategy Microsoft has available; but as an organization with deep technical mastery, it's a strategy they can pull off.
 
 ## Operations
 ### Discovery
@@ -41,4 +41,4 @@ It can also help you plan the development of [hybrid estates](CloudPhilosophy-Ty
 Azure Migrate then automatically handles tasks like moving [fileshares](Azure-StorageTypes-Files), [general data](Azure-Storage-Migration), and [VMs](Azure-Implement-LiftShift) into the Azure cloud.
 
 ### Post-Migration Guidance
-And once in the cloud, Azure Migrate steers you towards Azure's robust [cost management tools](Azure-MgmtGov-CostManagement), and towards the rest of the [management tools](Azure-MgmtGov-Tools) available for your newly-Azure cloud estate -- including [Azure Arc](Azure-MgmtGov-Tools-Arc), if you opted for a [hybrid cloud](CloudPhilosophy-TypesAndEstates#hybrid-cloud).
+Once in the cloud, Azure Migrate steers you towards Azure's robust [cost management tools](Azure-MgmtGov-CostManagement), and towards the rest of the [management tools](Azure-MgmtGov-Tools) available for your newly-Azure cloud estate -- including [Azure Arc](Azure-MgmtGov-Tools-Arc), if you opted for a [hybrid cloud](CloudPhilosophy-TypesAndEstates#hybrid-cloud).
