@@ -18,7 +18,7 @@ CosmosDB also provides automatic scaling, in a way that resembles a [VM Scale Se
 # Use Cases
 AI/LLM support. CosmosDB is used to support both Microsoft's Copilot and OpenAI's ChatGPT. The language models themselves aren't stored in CosmosDB, but it holds the supporting information that they need: metadata, session data, user context, embedded media, and the like.
 
-[IoT tasks](Azure-IoT), which are more likely to be factory control than home automation. Here CosmosDB's [Load Balancer](Azure-Networking-Performance-LoadBalancer)-like behavior is particularly important.
+[IoT tasks](Azure-IoT), which are more likely to be factory control than home automation. Here CosmosDB's [Front Door](Azure-Networking-Performance-FrontDoor)-like behavior is particularly important.
 
 Retail and marketing; e-commerce in general. Microsoft uses CosmosDB for Windows Store and Xbox Live; many other companies have also found CosmosDB useful for this task.
 
