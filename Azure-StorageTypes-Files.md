@@ -10,7 +10,11 @@ Azure Files support both of the standard fileshare protocols, SMB and NFS. SMB i
 
 An Azure fileshare can be swapped in to a local network overnight, as part of a cloud migration.
 
-Azure provides a number of tools to manage files: the [Azure CLI](Azure-MgmtGov-Tools-AdminTools#Azure CLI), [Azure PowerShell](Azure-MgmtGov-Tools-AdminTools#Azure PowerShell), the [Azure Portal](Azure-MgmtGov-Tools-Portal), and [Storage Explorer](Azure-StorageTypes-Files#Storage Explorer).
+Azure provides a number of tools to manage files:
+* [Azure CLI](Azure-MgmtGov-Tools-AdminTools#Azure-CLI)
+* [Azure PowerShell](Azure-MgmtGov-Tools-AdminTools#Azure-PowerShell)
+* The [Azure Portal](Azure-MgmtGov-Tools-Portal)
+* [Storage Explorer](Azure-StorageTypes-Files#Storage-Explorer)
 
 # Use Cases
 Azure Files can directly replace Windows file serves, departmental shared drives, and NASes (Network-Attached Storage devices). This is probably their most important use case.
