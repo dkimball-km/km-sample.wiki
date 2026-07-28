@@ -1,6 +1,6 @@
 This is my (David Kimball's) sample Knowledge Management portfolio: covering the Azure cloud, and derived from the notes that let me pass the AZ-900 without prior experience in Azure.
 
-Still in development; complete through [Archival Redundancy Tiers](Azure-Storage-RedundancyTiers).
+Still in development; complete through [Migration](Azure-Storage-Migration), but [Azure Migrate](Azure-Implement-LiftShift-Migrate) isn't yet written.
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
@@ -32,6 +32,7 @@ Still in development; complete through [Archival Redundancy Tiers](Azure-Storage
             * How large is a microservice? 4-10 developers.
     * [Definition of "Compute"](Azure-Implement-Compute)
     * [Lift-and-Shift](Azure-Implement-LiftShift)
+        * [Azure Migrate](Azure-Implement-LiftShift-Migrate)
         * [VMs](Azure-Implement-VMs)
             * Not an emulator; managed access to hardware
             * Definition of hypervisor
@@ -85,8 +86,8 @@ Still in development; complete through [Archival Redundancy Tiers](Azure-Storage
         * Tier types, names, use cases
         * Role in providing High Availability and Reliability
     * [Migration](Azure-Storage-Migration)
-        * [Direct Transfer](Azure-Storage-Migration-DirectTransfer)
-        * [Data Box](Azure-Storage-Migration-DataBox)
+        * Direct Transfer
+        * Data Box
     * [Accessing Storage](Azure-Storage-Access)
 * [Networking](Azure-Networking)
     * [VNets (Virtual Networks)](Azure-Networking-VNets)
