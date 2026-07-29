@@ -156,7 +156,7 @@ Still in development; complete through [Migration](Azure-Storage-Migration).
             * OAuth
             * Token-based Auth
             * SAS
-            * AD Identity -- see also [ActiveDirectory](Azure-IAS-Identity-AD) under [Identity Management](Azure-IAS-Identity)
+            * AD for Storage
         * [Azure Conditional Access](Azure-IAS-ConditionalAccess) (Also part of Intra-Network Security)
             * Modes
             * Use cases
