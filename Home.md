@@ -266,6 +266,9 @@ Still in development, but everything through [Storage Options](Azure-Storage), a
     * [Azure IoT Hub](Azure-IoT-Hub)
     * [Azure IoT Edge](Azure-IoT-Edge)
 * [Logical Organization of Azure](Azure-LogicalOrganization)
-* [Physical Implementation of Azure](Azure-PhysicalImplementation) (Zones, Regions, etc.)
+* [Physical Implementation of Azure](Azure-PhysicalImplementation)
+    * Availability Zones
+    * Regions
+    * Network Backbone
 
 TODO: Cross-cutting tagging system. Tags needed: Compute, Storage, Networking, Identity, Security, Governance, Cost, Monitoring, Architecture, Migration
