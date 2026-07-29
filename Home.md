@@ -153,6 +153,10 @@ Still in development; complete through [Migration](Azure-Storage-Migration).
             * SSO
             * MFA
             * Passwordless
+            * OAuth
+            * Token-based Auth
+            * SAS
+            * AD Identity -- see also [ActiveDirectory](Azure-IAS-Identity-AD) under [Identity Management](Azure-IAS-Identity)
         * [Azure Conditional Access](Azure-IAS-ConditionalAccess) (Also part of Intra-Network Security)
             * Modes
             * Use cases
