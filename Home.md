@@ -101,9 +101,11 @@ Still in development, but everything through [Endpoints](Azure-Networking-Endpoi
     * [Connectivity](Azure-Networking-Connectivity)
         * Internet Connectivity
         * On-Prem Connectivity
-            * [ExpressRoute](Azure-Networking-ExpressRoute)
         * VNet-VNet Connectivity
         * Intra-Azure Connectivity
+        * Specific technologies:
+            * [ExpressRoute](Azure-Networking-Connectivity-ExpressRoute)
+            * [Azure VPNs](Azure-Networking-Connectivity-VPNs)
     * [Routing Network Traffic](Azure-Networking-Routing)
     * [Filtering Network Traffic](Azure-Networking-Filtering)
         * Network Security Groups
