@@ -97,7 +97,7 @@ Still in development, but everything through [Endpoints](Azure-Networking-Endpoi
         * Service
         * Private
     * [Isolation and Segmentation](Azure-Networking-IsolationAndSegmentation)
-        * Subnets
+    * [Subnets](Azure-Networking-Subnets)
     * [Connectivity](Azure-Networking-Connectivity)
         * Internet Connectivity
         * On-Prem Connectivity
