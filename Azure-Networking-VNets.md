@@ -21,6 +21,9 @@ But they also create the risks that a physical network would create:
 
 The risk of hacking is slight, once Azure's powerful [security policies](Azure-IAS) are taken into account; but if a cloud resource doesn't need to be in a particular VNet, it should be kept out. No user and no service should be given access to what they don't need; this is an aspect of [Zero Trust philosophy](Azure-IAS-IntraNetworkSecurity-ZeroTrust) that can be implemented without any particular software or any extra security protocols.
 
+## VNets and Regions
+A VNet exists within a single [Region](Azure-PhysicalImplementation#Regions). To support failover, you'll want a duplicate VNet in the Region you plan to fail over to.
+
 ## Not Everything Needs a VNet
 Some Azure components can communicate directly with each other, through [integration tools](Azure-Integration), without a virtual network. So not all Azure components -- and not all of your own microservices, most likely -- will need to be provisioned into a VNet at all.
 
