@@ -101,7 +101,7 @@ Still in development, but everything through [Endpoints](Azure-Networking-Endpoi
     * [Connectivity](Azure-Networking-Connectivity)
         * Internet Connectivity
         * On-Prem Connectivity
-            * ExpressRoute
+            * [ExpressRoute](Azure-Networking-ExpressRoute)
         * VNet-VNet Connectivity
         * Intra-Azure Connectivity
     * [Routing Network Traffic](Azure-Networking-Routing)
