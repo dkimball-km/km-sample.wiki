@@ -53,7 +53,7 @@ They also provide a reference network topology: a private cloud as a service, de
 ## Preserving Performance
 The main potential issue here is network bandwidth, since AVS nodes are physically separate from Azure-native compute. To maximize performance, deploy your AVS and any Azure resources you want to use with them into the same [Availability Zone](Azure-PhysicalImplementation), and certainly the same Region.
 
-[Azure ExpressRoute](Azure-Networking-Connectivity#ExpressRoute) can connect your data center or private cloud to AVS at very high speeds.
+[Azure ExpressRoute](Azure-Networking-ExpressRoute) can connect your data center or private cloud to AVS at very high speeds.
 
 ## Differences from Azure VMs
 [Azure VMs](Azure-Implement-VMs) use Azure's native VM implementation, including its Hyper-V hypervisor. These VMs are managed through the [Azure Portal](Azure-MgmtGov-Tools-Portal), the [Azure Resource Manager](Azure-MgmtGov-Tools-ResourceManager) (ARM), and other tooling compatible with them. Converting from VMWare to Azure VMs generally requires some code changes, and certainly changes to software configuration.
