@@ -24,8 +24,8 @@ Network traffic among peered Azure VNets travels purely on the Azure [network ba
 
 VNets in different [Subscription](Azure-LogicalOrganization#Subscriptions) can be peered, if they share an [ActiveDirectory](Azure-IAS-Identity-AD) tenant. (A "tenant" is roughly an account; it contains an organization's users, groups, roles, subscriptions, policies, and the rest.)
 
-## VPN-to-VPN and Routing
-Peered VNets handle [routing](Azure-Networking-Routing) under the hood. The calculations still have to be done, but Azure's software handles the task without further intervention on your part. This contrasts with [hybrid connectivity](Azure-Networking-Connectivity#Hybrid-Connectivity), which requires you to configure routing.
+## VPN-to-VPN and [Routing](Azure-Networking-Routing)
+Peered VNets handle [routing](Azure-Networking-Routing) under the hood. The calculations still have to be done, but Azure's software handles the task without further intervention on your part. This contrasts with [hybrid connectivity](Azure-Networking-Connectivity#Hybrid-Connectivity), which requires you to configure [routing](Azure-Networking-Routing).
 
 ## Global VNet Peering
 [VNets](Azure-Networking-VNets) in different [Regions](Azure-PhysicalImplementation#Regions) can be peered, allowing a globally interconnected network entirely within Azure. This is called Global VNet Peering.
@@ -43,7 +43,7 @@ Hybrid connectivity requires you to configure [routing](Azure-Networking-Routing
 ## Hybrid Connectivity and [Subscription](Azure-LogicalOrganization#Subscriptions)
 Each Azure VNet belongs to one and only one [Subscription](Azure-LogicalOrganization#Subscriptions).
 
-It's common to configure hybrid connectivity purely within Azure, so that the VNets of different Subscriptions can talk to each other. If suitable routing is configured, the connection is transparent; it's as if all of the VNets are integrated into a single network.
+It's common to configure hybrid connectivity purely within Azure, so that the [VNets](Azure-Networking-VNets) of different [Subscriptions](Azure-LogicalOrganization#Subscriptions) can talk to each other. If suitable [routing](Azure-Networking-Routing) is configured, the connection is transparent; it's as if all of the VNets are integrated into a single network.
 
 This said, if two VNets in different [Subscriptions](Azure-LogicalOrganization#Subscriptions) share an [ActiveDirectory](Azure-IAS-Identity-AD) tenant, they can use [VNet Peering](Azure-Networking-Connectivity#VNet-Peering) instead. (A "tenant" is roughly an account; it contains an organization's users, groups, roles, subscriptions, policies, and the rest.)
 
