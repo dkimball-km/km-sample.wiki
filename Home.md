@@ -1,6 +1,6 @@
 This is my (David Kimball's) sample Knowledge Management portfolio: covering the Azure cloud, and derived from the notes that let me pass the AZ-900 without prior experience in Azure.
 
-Still in development, but everything through [Endpoints](Azure-Networking-Endpoints) is complete.
+Still in development. Complete through [Connectivity](Azure-Networking-Connectivity), but not yet its child articles.
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
