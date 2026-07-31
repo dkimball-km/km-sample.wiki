@@ -15,6 +15,8 @@ All Azure [PaaS](CloudPhilosophy-TypesAndEstates#paas) resources have public end
 
 And while the word "public" can sound alarming, public endpoints are still guarded by Azure's [security policies](Azure-IAS).
 
+Azure public endpoints default to allowing outbound traffic but denying inbound.
+
 ## Restricted Endpoint
 A Restricted endpoint is a subset of a public endpoint, with firewall rules applied. You provide an allowlist or whitelist -- a list of IP address ranges and/or VNet subnets that can access this endpoint -- and Azure blocks all other traffic coming into the endpoint.
 
