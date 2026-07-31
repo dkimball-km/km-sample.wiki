@@ -1,6 +1,6 @@
 This is my (David Kimball's) sample Knowledge Management portfolio: covering the Azure cloud, and derived from the notes that let me pass the AZ-900 without prior experience in Azure.
 
-Still in development, but everything through [Storage Options](Azure-Storage), and all articles beneath, is complete.
+Still in development, but everything through [Endpoints](Azure-Networking-Endpoints) is complete.
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
@@ -91,22 +91,24 @@ Still in development, but everything through [Storage Options](Azure-Storage), a
     * [Storage Account Endpoints](Azure-Storage-Endpoints)
 * [Networking](Azure-Networking)
     * [VNets (Virtual Networks)](Azure-Networking-VNets)
-        * [Endpoints](Azure-Networking-Endpoints)
-            * Public
-            * Service
-            * Private
-        * [Isolation and Segmentation](Azure-Networking-IsolationAndSegmentation)
-        * [Connectivity](Azure-Networking-Connectivity)
-            * Internet Connectivity
-            * On-Prem Connectivity
-                * ExpressRoute
-            * VNet-VNet Connectivity
-            * Intra-Azure Connectivity
-        * [Routing Network Traffic](Azure-Networking-Routing)
-        * [Filtering Network Traffic](Azure-Networking-Filtering)
-            * Network Security Groups
-            * Network Virtual Appliances
-            * Azure Firewall
+    * [Endpoints](Azure-Networking-Endpoints)
+        * Public
+        * Restricted
+        * Service
+        * Private
+    * [Isolation and Segmentation](Azure-Networking-IsolationAndSegmentation)
+        * Subnets
+    * [Connectivity](Azure-Networking-Connectivity)
+        * Internet Connectivity
+        * On-Prem Connectivity
+            * ExpressRoute
+        * VNet-VNet Connectivity
+        * Intra-Azure Connectivity
+    * [Routing Network Traffic](Azure-Networking-Routing)
+    * [Filtering Network Traffic](Azure-Networking-Filtering)
+        * Network Security Groups
+        * Network Virtual Appliances
+        * Azure Firewall
     * [Networking Performance Tools](Azure-Networking-Performance)
         * [Load Balancer](Azure-Networking-Performance-LoadBalancer) (Layer 4)
             * Load Balancer and VMs
