@@ -43,9 +43,5 @@ These resources can be added to a VNet but don't have to be; they can communicat
 ## Scale and Duration
 Some parts of your Azure cloud estate are small and fleeting; VNets are large, long-lived, and permanent, a key part of your estate architecture. They're [Region-scale](Azure-PhysicalImplementation#Regions), and will remain in place for years or decades. Only corporate acquisitions, spinoffs, and reorganizations are likely to require VNets being created or destroyed.
 
-## Subnets
-Vnets can be further divided into [subnets](Azure-Networking-IsolationAndSegmentation#Subnets), which are discussed in their own article.
-
-Subnets allow better security, keeping services from being able to see others that they don't need to be able to see, so that [even if part of the VNet is compromised, other parts can remain secure](Azure-IAS-IntraNetworkSecurity-DefenseInDepth).
-
-Division into subnets also supports [load balancing](Azure-Networking-Performance-LoadBalancer) and [traffic routing](Azure-Networking-Performance-TrafficManager), important considerations for [networking performance](Azure-Networking-Performance)).
+## [Subnets](Azure-Networking-Subnets)
+VNets can be further divided into [subnets](Azure-Networking-Subnets), which are discussed in their own article.
