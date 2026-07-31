@@ -1,4 +1,4 @@
-# [Endpoints](Azure-Networking-Endpoints)
+# Endpoints
 When they communicate through networks, Azure services -- whether ones you wrote, or ones Azure provides as a turnkey [PaaS](CloudPhilosophy-TypesAndEstates#paas) service -- communicate through endpoints.
 
 This might mean communication within a [VNet](Azure-Networking-VNets) or one of its subnets; or communicating with an outside cloud; or with the wider world.
