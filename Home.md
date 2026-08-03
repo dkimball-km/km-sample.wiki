@@ -273,6 +273,7 @@ Still in development. Complete through [Connectivity](Azure-Networking-Connectiv
 * [Physical Implementation of Azure](Azure-PhysicalImplementation)
     * Availability Zones
     * Regions
+    * Geopolitical Regions
     * Network Backbone
 
 TODO: Cross-cutting tagging system. Tags needed: Compute, Storage, Networking, Identity, Security, Governance, Cost, Monitoring, Architecture, Migration
