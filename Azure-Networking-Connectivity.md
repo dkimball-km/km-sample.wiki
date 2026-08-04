@@ -56,7 +56,7 @@ Point-to-site [VPNs](Azure-Networking-Connectivity-VPNs), from a computer outsid
 This approach is excellent for remote workers, test environments, and other small-scale connections, but not for connecting two networks to each other.
 
 ## Site-to-Site [VPNs](Azure-Networking-Connectivity-VPNs)
-Site-to-site [VPNs](Azure-Networking-Connectivity-VPNs) connect your on-premises VPN device or gateway to your Azure service's VPN gateway, in a virtual network. This allows your local network to reach and address Azure devices, and vice-versa. The connection is over the public Internet, but, like all Azure connections, is encrypted.
+Site-to-site [VPNs](Azure-Networking-Connectivity-VPNs) connect your on-premises VPN device or gateway to your Azure service's [VPN gateway](Azure-Networking-Connectivity-VPNs#deploying-azure-vpn-gateways), in a [virtual network](Azure-Networking-VNets). This allows your local network to reach and address Azure devices, and vice-versa. The connection is over the public Internet, but, like all Azure connections, is encrypted.
 
 [Azure VPNs](Azure-Networking-Connectivity-VPNs) are discussed at more length in [their own article](Azure-Networking-Connectivity-VPNs).
 
