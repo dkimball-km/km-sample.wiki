@@ -22,7 +22,7 @@ The answers will vary from one estate to the next.
 Add it to your [cloud estate](CloudPhilosophy-TypesAndEstates#cloud-estates) as a service.
 
 ## Networking Layer
-Layer 7, Application.
+[Layer 7](https://en.wikipedia.org/wiki/OSI_model#Layer_7:_Application_layer), Application.
 
 Application Gateway doesn't work in terms of packets at all, but in terms of fully assembled incoming and outgoing requests.
 
