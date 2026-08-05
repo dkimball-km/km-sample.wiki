@@ -57,5 +57,7 @@ AKS gives you a [Kubernetes](https://kubernetes.io/) instance running in the clo
 You choose which templates to create containers from, and set the limits for each of these template types. You have access to the full range of Kubernetes deployment options.
 
 If you're deploying a complex fleet of containers -- several that want to run as a single instance apiece, along with one or more templates that you'll want to deploy parallel copies of in response to demand -- then you'll want the fine-grained control that AKS provides, and the complexity will be an acceptable tradeoff.
+### Kubernetes Pods
+Kubernetes Pods are a parallel set of containers which Kubernetes creates, destroys, and [balances work among](Azure-Networking-Performance-LoadBalancer), much like a [VM Scale Set](Azure-Implement-VMs-Deployment#vm-scale-sets).
 # Standardization
 Modern containers use an integrated standard called OCI, the Open Container Initiative. This allows Docker to run containerized-software templates originally created for Kubernetes, and vice-versa. The Azure cloud only uses Kubernetes for its containerization, but because of OCI, this doesn't create a risk of lock-in.
