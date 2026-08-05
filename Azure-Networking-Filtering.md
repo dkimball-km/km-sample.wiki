@@ -24,7 +24,7 @@ Networks will normally use both NSGs and NVAs. If you know that a packet shouldn
 NVAs are often the hub in hub-and-spoke [routing](Azure-Networking-Routing), which requires [user-defined routes](Azure-Networking-Routing#user-defined-routes).
 
 ## Azure Firewall
-A purpose-built firewall maintained and expanded by Microsoft, tightly integrated with other Azure monitoring tools, capable of carrying out standard firewall tasks as well as some tasks unique to itself.
+A purpose-built [firewall](https://en.wikipedia.org/wiki/Firewall_(computing)) maintained and expanded by Microsoft, tightly integrated with other Azure monitoring tools, capable of carrying out standard firewall tasks as well as some tasks unique to itself.
 
 An NVA can also be set up as a firewall, but with that choice, you lose the integration with other [security features](Azure-IAS), especially [intra-network security](Azure-IAS-IntraNetworkSecurity), that the Azure Firewall provides.
 
