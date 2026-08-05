@@ -35,7 +35,7 @@ But operating at scale without a load balancer is more or less impossible.
 
 [Front Door](Azure-Networking-Performance-FrontDoor) caches outgoing content in the [Region](Azure-PhysicalImplementation#Regions) nearest the user, to deliver it more quickly with less use of bandwidth.
 
-[Traffic Manager](Azure-Networking-Performance-TrafficManager) sends incoming network traffic to the [Region](Azure-PhysicalImplementation#Regions) under the least load. Of the four core compute resources, it's the most similar to Load Balancer.
+[Traffic Manager](Azure-Networking-Performance-TrafficManager) sends incoming network traffic to the [Region](Azure-PhysicalImplementation#Regions) under the least load. Of the four core performance tools, it's the most similar to Load Balancer.
 
 ## Scale
 [Regional](Azure-PhysicalImplementation#Regions). It can allocate resources across [VMs](Azure-Implement-VMs) in multiple [Availability Zones](Azure-PhysicalImplementation#AvailabilityZones).
