@@ -9,8 +9,8 @@ It can help to think of the Application Gateway as comparable to the CGI Gateway
 
 Application Gateway is barely mentioned in Microsoft's training materials for the AZ-900, but it's absolutely on the test.
 
-## Per-Region Deployment
-Application Gateway is typically deployed in each [Region](Azure-PhysicalImplementation#Regions) of large cloud [estates](CloudPhilosophy-TypesAndEstates#Estates).
+## Per-Region Deployment?
+Application Gateway is typically deployed in each [Region](Azure-PhysicalImplementation#Regions) of large cloud [estates](CloudPhilosophy-TypesAndEstates#Estates). But it's sometimes deployed at the [Estate](CloudPhilosophy-TypesAndEstates#Estates) level instead.
 
 In a large cloud estate, an incoming request will be examined and processed by a number of services, and Application Gateway will be one of them. It will always come before [Load Balancer](Azure-Networking-Performance-LoadBalancer), and it will _probably_ come after the highest-level [traffic filtering](https://github.com/dkimball-km/km-sample/wiki/Azure-Networking-Filtering), but nothing else is guaranteed.
 
