@@ -8,25 +8,23 @@ Nor will everything in your cloud estate will go into a single VNet. Resources i
 And a small, simple cloud estate might not need a VNet at all.
 
 ## NICs
-Lest it be buried in the text above:
-
 When you add/provision a resource in a VNet -- whether it's a [VM](Azure-Implement-VMs), a [storage service](Azure-Implement-StorageTypes), a [virtual appliance](Azure-Networking-Filtering#Network-Virtual-Appliances), an [endpoint](Azure-Networking-Endpoints), or anything else -- it's given a NIC, a Network Interface Controller. In older-style networking, this would have been [a physical card](https://en.wikipedia.org/wiki/Network_interface_controller) with a unique address. In the Azure cloud, it's just a unique address.
 
 But without the NIC, the resource can't be part of the network.
 
-The Azure documentation sometimes refers to "resource in a VNet" and "NIC" interchangeably. This wiki will sometimes follow that convention, but when it does, it will always link to this description.
+The Azure documentation sometimes refers to "resource in a VNet" and "NIC" interchangeably. This wiki will sometimes do the same, but when it does, it will link back to this description.
 
 ## Benefits and Dangers
 VNets provide the benefits that a physical network would provide:
 * Internet connectivity
-* allowing Azure resources within this VNet to communicate -- with each other, with on-premises resources, and with other VNets
-* The ability to route and filter network traffic
-* The ability to deploy an internal firewall, covering the VNet
+* Allowing Azure resources within this VNet to communicate -- with each other, with on-premises resources, and with other VNets
+* [Routing](Azure-Networking-Routing) and [filtering](Azure-Networking-Filtering) network traffic
+* The ability to deploy [an internal firewall](Azure-Networking-Filtering#azure-firewall), covering the VNet
 
 But they also create the risks that a physical network would create:
-* The danger of being hacked
-* The danger of an insider accessing or changing data inappropriately
-* The danger of a software problem in one microservice creating garbage or causing harm elsewhere in the VNet
+* Being hacked
+* An insider accessing or changing data inappropriately
+* A software problem in one microservice creating garbage or causing harm elsewhere in the VNet
 
 The risk of hacking is slight, once Azure's powerful [security policies](Azure-IAS) are taken into account; but if a cloud resource doesn't need to be in a particular VNet, it should be kept out. No user and no service should be given access to what they don't need; this is an aspect of [Zero Trust philosophy](Azure-IAS-IntraNetworkSecurity-ZeroTrust) that can be implemented without any particular software or any extra security protocols.
 
@@ -39,18 +37,18 @@ Some Azure components can communicate directly with each other, through [integra
 And this is an advantage. If something doesn't have an [endpoint](Azure-Networking-Endpoints), it can't be hacked. At least not directly.
 
 ### Some Resources that Need a VNet
-[VMs](Azure-Implement-VMs)
-[VM Scale Sets](Azure-Implement-VMs-Deployment#vm-scale-sets)
-[Kubernetes (AKS)](Azure-Implement-Native-Containers#azure-kubernetes-services-aks)
+* [VMs](Azure-Implement-VMs)
+* [VM Scale Sets](Azure-Implement-VMs-Deployment#vm-scale-sets)
+* [Kubernetes (AKS)](Azure-Implement-Native-Containers#azure-kubernetes-services-aks)
 
 ### Some Resources that Can Join a VNet
 These resources can be added to a VNet but don't have to be; they can communicate with other resources without a VNet connection:
 
-[App Services](Azure-Implement-Native#azure-web-apps-app-services)
-[Functions](Azure-Implement-Native#functions)
-[Azure Table Storage (ATS)](Azure-StorageTypes-Databases-ATS)
-[Azure SQL](Azure-StorageTypes-Databases-SQL)
-[CosmosDB](Azure-StorageTypes-Databases-CosmosDB)
+* [App Services](Azure-Implement-Native#azure-web-apps-app-services)
+* [Functions](Azure-Implement-Native#functions)
+* [Azure Table Storage (ATS)](Azure-StorageTypes-Databases-ATS)
+* [Azure SQL](Azure-StorageTypes-Databases-SQL)
+* [CosmosDB](Azure-StorageTypes-Databases-CosmosDB)
 
 ## Scale and Duration
 Some parts of your Azure cloud estate are small and fleeting; VNets are large, long-lived, and permanent, a key part of your estate architecture. They're [Region-scale](Azure-PhysicalImplementation#Regions), and will remain in place for years or decades. Only corporate acquisitions, spinoffs, and reorganizations are likely to require VNets being created or destroyed.
