@@ -39,8 +39,10 @@ Software development, and especially software testing, has a way of leaving a co
 
 Azure offers a VM size family, Burstable, which is particularly well suited for software development and testing work.
 
-### Virtual Appliances for Networks
-This is the narrowest VM use case, but it's one present in just about every cloud estate: if you need a dedicated network appliance for an Azure-internal network, you need a VM in which to run it. Because of this, even the newest greenfield cloud estate will always have a few VMs.
+### Network Virtual Appliances
+Network Virtual Appliances (NVAs) are the narrowest VM use case, but they're present in just about every cloud estate: if you need a dedicated network appliance for an Azure-internal network, you need a VM in which to run it. Because of this, even the newest greenfield cloud estate will always have a few VMs.
+
+NVAs are discussed in more detail in [Filtering Network Traffic](Azure-Networking-Filtering#Network-Virtual-Appliances)
 
 ### Specialized Workloads
 Certain tasks require specialized hardware, which you can't get in the form of cloud-native compute:
