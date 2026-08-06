@@ -1,6 +1,6 @@
 This is my (David Kimball's) sample Knowledge Management portfolio: covering the Azure cloud, and derived from the notes that let me pass the AZ-900 without prior experience in Azure.
 
-Still in development. Complete through [Networking Performance Tools](Azure-Networking-Performance) and the four core performance tools: [Load Balancer](Azure-Networking-Performance-LoadBalancer), [Application Gateway](Azure-Networking-Performance-ApplicationGateway), [Front Door](Azure-Networking-Performance-FrontDoor), and [Traffic Manager](Azure-Networking-Performance-TrafficManager). [API Management](Azure-Networking-Performance-APIManagement) is not yet done.
+Still in development. Complete through [Networking Performance Tools](Azure-Networking-Performance) and all the performance tools beneath.
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
