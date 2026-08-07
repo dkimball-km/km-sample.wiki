@@ -2,7 +2,7 @@
 Storage accounts are accessed through HTTPS endpoints, in a [REST](https://en.wikipedia.org/wiki/REST) software architecture: [stateless](Azure-Implement-Architectures-Stateless), scalable, and familiar for the Web. This approach provides cross-platform compatibility, as well as easy compatibility among internal Azure components.
 
 ## Naming an Endpoint
-A storage account must have a globally unique name within Azure -- because this name becomes part of the storage account's [DNS](https://en.wikipedia.org/wiki/Domain_Name_System) record. Azure gives 3-24 characters; you're limited to numbers and lowercase ASCII.
+A storage account must have a globally unique name within Azure -- because this name becomes part of the storage account's [DNS](Azure-Networking-DNS) record. Azure gives 3-24 characters; you're limited to numbers and lowercase ASCII.
 
 The resulting endpoints will have names like:
 
@@ -25,6 +25,6 @@ Endpoints, whether storage or other, can be exposed globally, or made private (a
 ## Advantages
 Use of HTTPS for endpoints makes storage easier to scale, while preserving high performance.
 
-HTTPS endpoints also make it possible to use global DNS routing for failover, and facilitates cross-platform compatibility. This is a REST architecture, and so anything that can speak REST, can see the endpoint, and can present the right credentials, can access a given storage endpoint.
+HTTPS endpoints also make it possible to use estate-wide [DNS](Azure-Networking-DNS) [routing](Azure-Networking-Routing) for failover, and facilitates cross-platform compatibility. This is a REST architecture, and so anything that can speak REST, can see the endpoint, and can present the right credentials, can access a given storage endpoint.
 
 And they make it easy to make internal changes to these services, while the user experience remains the same.
