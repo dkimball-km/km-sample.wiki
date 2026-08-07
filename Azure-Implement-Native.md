@@ -18,7 +18,7 @@ Functions are important to understand, especially for the AZ-900 exam; and they'
 A [PaaS](CloudPhilosophy-TypesAndEstates#paas) tool for quickly deploying simple Web apps. If you have an idea for a startup, App Services can get you from idea to implementation quickly. You'll probably outgrow App Services over time, but you won't go out of business standing up your initial offering.
 
 ## Azure Batch Processing
-A native way to run batch jobs, lightweight and easy on compute consumption. These are normally run on [spot VMs](CloudPhilosophy-ConsumptionBasedPricing#spot-vms), mentioned earlier in the question of [Consumption-Based Pricing].
+A native way to run batch jobs, lightweight and easy on compute consumption. These are normally run on [spot VMs](CloudPhilosophy-ConsumptionBasedPricing#spot-vms), mentioned earlier in the question of [Consumption-Based Pricing](CloudPhilosophy-ConsumptionBasedPricing).
 
 When you set them up, you'll need to break your batch jobs into chunks and checkpoint them, so that work can be saved as the spot VM runs.
 
