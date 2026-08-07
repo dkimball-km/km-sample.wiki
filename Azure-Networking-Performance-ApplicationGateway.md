@@ -36,6 +36,8 @@ A small cloud estate doesn't need an Application Gateway, but there are no estat
 
 [Traffic Manager](Azure-Networking-Performance-TrafficManager) sends incoming network traffic to the [Region](Azure-PhysicalImplementation#Regions) under the least load. Of the four core performance tools, it's the most similar to Load Balancer.
 
+[API Gateway](Azure-Networking-Performance-APIManagement#api-gateway) inspects and directs [software activity](Azure-Networking-Performance-APIManagement#what-are-apis) in the same way that Application Gateway inspects and directs network traffic.
+
 ## Scale
 [Region](Azure-PhysicalImplementation#Regions) or [Estate](CloudPhilosophy-TypesAndEstates#Estates).
 
