@@ -1,17 +1,17 @@
 # Archival Redundancy Tiers
 All Azure storage solutions have a choice of redundancy tiers. Microsoft's training materials engage with redundancy tiers as a subset of [Blobs](Azure-StorageTypes-Blobs), because the choice of redundancy tier might be wildly different between one Blob Storage and the next; but they're relevant and available for all storage services.
 
-Even the lowest Archival Redundancy Tiers provide an enormousn number of [nines](CloudPhilosophy-Benefits-HighAvailabilityAndScalability#what-are-nines). This is very much by design; an application targeting four or five nines of universal uptime might have difficulties elsewhere, but data storage, at least, will not hold it back.
+Even the lowest Archival Redundancy Tiers provide an enormous number of [nines](CloudPhilosophy-Benefits-HighAvailabilityAndScalability#what-are-nines). This is very much by design; an application targeting four or five nines of universal uptime might have difficulties elsewhere, but data storage, at least, will not hold it back.
 
 # Specific Tiers
-These arranged from least complex to most -- and also from cheapest to most expensive. As redundancy increases, cost increases as well.
+These arranged from least complex to most -- and from cheapest to most expensive. As redundancy increases, cost increases as well.
 
 ## LRS, Locally Redundant Storage
 11 [nines](CloudPhilosophy-Benefits-HighAvailabilityAndScalability#what-are-nines)
 
 3 copies of your data, in one data center. Protects against drive/rack failure, but not against datacenter loss. The cheapest, simplest tier; available in every Azure plan, from the most basic to the most premium (and high-performance).
 
-Data replication within a [Region](Azure-PhysicalImplementation#Regions) -- both in LRS and ZRS -- is synchronous, providing strong consistency.
+Data is only replicated within a [Region](Azure-PhysicalImplementation#Regions) LRS and ZRS, but it's replicated synchronously: when Azure sends data to the main hard disk, it sends the same data to the backup hard disks at the same time. This grants strong consistency.
 
 ## ZRS, Zone-Redundant Storage
 12 nines
@@ -22,7 +22,7 @@ Data replication within a region -- both in LRS and ZRS -- is synchronous, provi
 
 Data remains available for IO operations when one zone goes down, but it might not if two go down -- if both replicas are lost, and now there's only one copy of the data.
 
-DNS repointing occurs during recovery.
+[DNS](Azure-Networking-DNS) [repointing](Azure-Networking-DNS#alias-record-sets) occurs during recovery.
 
 ## GRS, Geo-Redundant Storage
 16 nines
@@ -89,7 +89,7 @@ Use GZRS instead of RA-GZRS in situations where stale reads would be harmful if 
 
 A monotonic read means that once you have seen a newer version of a piece of data, you will never again see an older version of that data, no matter where you read from. This is a weaker guarantee than strong consistency, but a stronger one than eventual consistency.
 
-Systems that require monotonic reads include financial ledgers, inventory systems, user profile/user settings systems, workflow engines/workflow state machines, distributed session management, real-time bidding an dauction systems.
+Systems that require monotonic reads include financial ledgers, inventory systems, user profile and settings systems, workflow [state machines](https://en.wikipedia.org/wiki/Finite-state_machine), distributed session management, and real-time auction systems -- which aren't just eBay and the like, but are also used under the hood to serve advertising online.
 
 #### Meta-tasks
 GZRS is better than RA-GZRS for meta-tasks, for things inside your organization that a customer is unlikely to know about:
