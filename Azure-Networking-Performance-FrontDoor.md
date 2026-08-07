@@ -32,6 +32,8 @@ It also isn't necessary if you're using [CosmosDB](Azure-StorageTypes-Databases-
 
 [Traffic Manager](Azure-Networking-Performance-TrafficManager) sends incoming network traffic to the [Region](Azure-PhysicalImplementation#Regions) under the least load. Of the four core performance tools, it's the most similar to Load Balancer.
 
+[API Gateway](Azure-Networking-Performance-APIManagement#api-gateway) inspects and directs [software activity](Azure-Networking-Performance-APIManagement#what-are-apis) in the same way that [Application Gateway](Azure-Networking-Performance-ApplicationGateway) inspects and directs network traffic.
+
 ## Scale
 [Estate](CloudPhilosophy-TypesAndEstates#Estates).
 
