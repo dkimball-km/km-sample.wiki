@@ -28,11 +28,11 @@ Task scheduling and background processing. A Web app receiving a request that tr
 
 Decoupling. A front-end has a request; a back-end receives and processes it; and the request itself isn't something that needs to be archived.
 
-Dealing with unreliability. If a connection is unreliable, or if your system is one that tends to produce "transient errors" that go away on their own (most don't!), Queue Storage's [automatic retries](Azure-Storage-Queues#Quality Control) will keep the request going until it's properly received and acknowledged.
+Dealing with unreliability. If a connection is unreliable, or if your system is one that tends to produce "transient errors" that go away on their own (most don't!), Queue Storage's [automatic retries](Azure-StorageTypes-Queues#Quality-Control) will keep the request going until it's properly received and acknowledged.
 
 Communicating with external systems, especially with [IoT](Azure-IoT) devices and legacy programs.
 
-[Queue-Blob](Azure-Storage-Queues#Message-Size-and-Structure) workflows, which are particularly good when your workflow involves users sending substantial files (like scanned legal forms).
+[Queue-Blob](Azure-StorageTypes-Queues#Message-Size-and-Structure) workflows, which are particularly good when your workflow involves users sending substantial files (like scanned legal forms).
 
 Anything with low complexity, high volume, and limited need for long-term retention. Queue Storage can handle millions of messages cheaply.
 
@@ -41,7 +41,7 @@ Use the [Service Bus](Azure-Integration-ServiceBus) instead of Queue Storage whe
 * One-to-Many messaging -- the ability to send a message from one source to many recipients
 * Transactions
 * Duplicate detection
-* [Dead-letter queues](Azure-Storage-Queues#What-Is-a-Dead-Letter-Queue?)
+* [Dead-letter queues](Azure-StorageTypes-Queues#What-Is-a-Dead-Letter-Queue?)
 * A firm FIFO guarantee. Queue Storage is not fully FIFO when under heavy enough load; when dealing with large enough volumes of messages.
 
 # Sending Messages
