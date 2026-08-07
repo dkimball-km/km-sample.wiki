@@ -120,6 +120,9 @@ Still in development. Complete through [Networking](Azure-Networking) and everyt
         * [API Management](Azure-Networking-Performance-APIManagement) (API gateway, throttling, auth, versioning) (Also part of Identity, Access, Security)
     * [Azure DNS](Azure-Networking-DNS)
 * [Integration](Azure-Integration)
+    * Concepts:
+        * [Pub-Sub pattern](Azure-Integration-PubSub)
+        * [Push and Pull Messaging](Azure-Integration-PushPull)
     * Primary toolkit:
         * [Service Bus](Azure-Integration-ServiceBus)
             * Heavyweight compared to [Storage Queues](Azure-StorageTypes-Queues)
