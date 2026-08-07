@@ -1,7 +1,7 @@
 # Subnets
 Beyond creating a [VNet](Azure-Networking-VNets), you may create subnets of that VNet, giving each its own private IP sub-range. You can choose, for each subnet, which other subnets within the VNet it can see.
 
-Each virtual NIC, and its attached service, exists within one and only one subnet of a virtual network.
+Each [virtual NIC](Azure-Networking-VNets#nics), and its attached service, exists within one and only one subnet of a virtual network.
 
 When you create a VNet, Azure creates a Default Subnet, which spans the whole VNet. You can create more subnets, or stick to this default.
 
@@ -39,10 +39,10 @@ As such, a public endpoint from any subnet is accessible to all subnets. So is a
 Azure's [Network Security Groups (NSGs)](Azure-Network-Filtering#Network-Security-Groups) operate at the level of subnets.
 
 ## Subnets and Routing
-As touched on above, [routing network traffic](Azure-Networking-Routing) is done at the Subnet level. Each subnet can be given a custom route table, directing traffic to specific NICs within it, to outside destinations with [public](Azure-Networking-Endpoints#public-endpoint) or [restricted](Azure-Networking-Endpoints#restricted-endpoint) endpoints that it can address, to on-prem servers in a [hybrid cloud](CloudPhilosophy-TypesAndEstates#hybrid-cloud), or to other clouds in a [multicloud](CloudPhilosophy-TypesAndEstates#multi-cloud) estate.
+As touched on above, [routing network traffic](Azure-Networking-Routing) is done at the Subnet level. Each subnet can be given a custom route table, directing traffic to specific [NICs](Azure-Networking-VNets#nics) within it, to outside destinations with [public](Azure-Networking-Endpoints#public-endpoint) or [restricted](Azure-Networking-Endpoints#restricted-endpoint) endpoints that it can address, to on-prem servers in a [hybrid cloud](CloudPhilosophy-TypesAndEstates#hybrid-cloud), or to other clouds in a [multi-cloud](CloudPhilosophy-TypesAndEstates#multi-cloud) estate.
 
-## Subnets and [Name Resolution](Azure-Networking-DNSResolution)
-Subnets require DNS resolution -- translating names to IPs -- but the rest of Azure networking requires it too. This is discussed in [its own article](Azure-Networking-DNSResolution).
+## Subnets and [Name Resolution](Azure-Networking-DNS)
+Subnets require DNS resolution -- translating names to IPs -- but the rest of Azure networking requires it too. This is discussed in [its own article](Azure-Networking-DNS).
 
 ## Subnets and Running Out of IP Addresses
 When a subnet is created, its IP address range is fixed -- and when a [VM Scale Set](Azure-Implement-VMs-Deployment#vm-scale-sets), a [Container App](Azure-Implement-Native-Containers#azure-container-apps-aca) or a [Kubernetes pod](Azure-Implement-Native-Containers#azure-kubernetes-services-aks) adds another member, it claims another IP address. Therefore, your subnet can never host more of these scalable compute resources than it has IP addresses!
