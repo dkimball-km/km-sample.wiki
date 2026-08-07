@@ -1,16 +1,7 @@
 # Service Bus
 The Azure Service Bus is a [PaaS](CloudPhilosophy-TypesAndEstates#paas) "message broker," which receives messages from one service (whether your own [microservice](Azure-Implement-Architectures-Microservices) or an Azure [PaaS](CloudPhilosophy-TypesAndEstates#paas) service) and transmits them to one or more other services (again whether your own or Azure's).
 
-# Pub-Sub
-The Service Bus uses the [Publish-Subscribe, or Pub-Sub, design pattern](https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern).
-
-A service declares to the Service Bus that there are certain messages that it will send out, and that these have such-and-such an encoding and will contain such-and-such metadata. This is "Publishing."
-
-Then, one or more other services might declare to the Service Bus that they want to be informed when these messages are created. This is "Subscribing."
-
-The Service Bus sets up one message queue for each pair of publishing and subscribing services. When a message of a published type is generated, a copy of it goes into each of those message queues. Each subscriber sees that the message has arrived, processes it -- at its own pace, not waiting for other subscribers -- and removes the message from the queue when it's done processing it. The subscriber then goes back into a waiting state, or does other things, until the next message arrives.
-
-A service can be both a publisher and a subscriber, and most services -- especially your [microservice](Azure-Implement-Architectures-Microservices) -- will be both.
+The Service Bus uses the [Publish-Subscribe, or Pub-Sub, design pattern](Azure-Integration-PubSub).
 
 # Other Useful Features
 The Service Bus allows [transactions](https://en.wikipedia.org/wiki/Transaction_processing), allowing you to group multiple messages into one operation, so that either they'll all be processed and carried out, or else they'll all be rolled back.
