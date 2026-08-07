@@ -7,7 +7,7 @@ Microsoft connects an Azure Cloud datacenter to a [peering location](Azure-Netwo
 
 Each of your locations needs its own dedicated connection to the Azure cloud; ExpressRoute is conceptually "your Azure cloud plus the sites ExpressRouted into it." It's a little bit like [Azure Virtual Desktop](Azure-Implement-VirtualDesktop), but for data centers.
 
-A small amount of metadata still travels over the public internet: DNS queries, certificate verification, and Azure CDN (Content Delivery Network) requests.
+A small amount of metadata still travels over the public internet: [DNS queries](Azure-Networking-DNS), certificate verification, and [Azure CDN](Azure-Networking-Performance-FrontDoor) (Content Delivery Network) requests.
 
 ExpressRoute is particularly good for situations with strict compliance or data-transfer requirements, a consistent need for high bandwidth and low latency, and a need for privacy, keeping traffic and data off the public Internet.
 
