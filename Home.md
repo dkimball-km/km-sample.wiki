@@ -239,7 +239,7 @@ Still in development. Complete through [Networking](Azure-Networking) and everyt
         * [RBAC](Azure-IAS-IntraNetworkSecurity-RBAC) (Also part of Intra-Network Security)
     * [Details of budgeting compute](Azure-MgmtGov-BudgetingCompute)
     * [Details of budgeting storage](Azure-MgmtGov-BudgetingCompute)
-    * [Structural Organization](Azure-MgmtGov-Organization)
+    * [Structural Organization](Azure-MgmtGov-Organization) -- TODO, reconcile with [Logical Organization of Azure](Azure-LogicalOrganization) at the top level
         * Hierarchy from Management Group down to Resource
         * Examples of Resources
         * [Tagging and Tagging Enforcement](Azure-MgmtGov-Organization-Tagging)
@@ -270,7 +270,7 @@ Still in development. Complete through [Networking](Azure-Networking) and everyt
 * [IoT](Azure-IoT)
     * Azure IoT Hub
     * Azure IoT Edge
-* [Logical Organization of Azure](Azure-LogicalOrganization)
+* [Logical Organization of Azure](Azure-LogicalOrganization) -- TODO, reconcile or merge with [Structural Organization](Azure-MgmtGov-Organization) in Management and Governance
 * [Physical Implementation of Azure](Azure-PhysicalImplementation)
     * Availability Zones
     * Regions
