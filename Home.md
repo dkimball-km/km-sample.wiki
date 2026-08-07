@@ -182,7 +182,7 @@ Still in development. Complete through [Networking Performance Tools](Azure-Netw
         * [Conditional Access](Azure-IAS-ConditionalAccess)
         * [RBAC](Azure-IAS-IntraNetworkSecurity-RBAC) (Also part of Management and Governance)
             * [Resource Manager](Azure-MgmtGov-ResourceManager) (Also part of Management and Governance)
-                * [Resource Locks](Azure-MgmtGov-ResourceManager-ResourceLocks)
+                * Resource Locks
                     * CanNotDelete
                     * ReadOnly
                     * See also [Azure Policy](Azure-MgmtGov-Policy)
@@ -261,7 +261,7 @@ Still in development. Complete through [Networking Performance Tools](Azure-Netw
         * [Compliance view](Azure-MgmtGov-Policy-Compliance)
         * [Deny](Azure-MgmtGov-Policy-Deny)
         * [DeployIfNotExists](Azure-MgmtGov-Policy-DeployIfNotExists)
-        * See also [Resource Locks](Azure-MgmtGov-ResourceManager-ResourceLocks) in [Resource Manager](Azure-MgmtGov-ResourceManager)
+        * See also [Resource Locks](Azure-MgmtGov-ResourceManager#Resource-Locks) in [Resource Manager](Azure-MgmtGov-ResourceManager)
 * [AI/ML](Azure-AIML)
     * [Azure AI Services](Azure-AIML-AIServices): Vision, Speech, Language, Search
     * [Azure Machine Learning](Azure-AIML-ML): workspaces, pipelines, compute clusters
