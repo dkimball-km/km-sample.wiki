@@ -38,6 +38,8 @@ There's no [PaaS](CloudPhilosophy-TypesAndEstates#paas) alternative to it provid
 
 [API Gateway](Azure-Networking-Performance-APIManagement#api-gateway) inspects and directs [software activity](Azure-Networking-Performance-APIManagement#what-are-apis) in the same way that [Application Gateway](Azure-Networking-Performance-ApplicationGateway) inspects and directs network traffic.
 
+[API Gateway](Azure-Networking-Performance-APIManagement#api-gateway) inspects and directs [software activity](Azure-Networking-Performance-APIManagement#what-are-apis) in the same way that [Application Gateway](Azure-Networking-Performance-ApplicationGateway) inspects and directs network traffic.
+
 ## Scale
 [Estate](CloudPhilosophy-TypesAndEstates#Estates).
 
