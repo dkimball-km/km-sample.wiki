@@ -118,7 +118,7 @@ Still in development. Complete through [Networking Performance Tools](Azure-Netw
         * [Front Door](Azure-Networking-Performance-FrontDoor) (Global Routing * CDN)
         * [Traffic Manager](Azure-Networking-Performance-TrafficManager) (DNS-based routing to most performant Region)
         * [API Management](Azure-Networking-Performance-APIManagement) (API gateway, throttling, auth, versioning) (Also part of Identity, Access, Security)
-    * [DNS resolution](Azure-Networking-DNSResolution)
+    * [Azure DNS](Azure-Networking-DNS)
 * [Integration](Azure-Integration)
     * Primary toolkit:
         * [Service Bus](Azure-Integration-ServiceBus)
