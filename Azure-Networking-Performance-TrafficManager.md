@@ -22,7 +22,7 @@ Add it to your [cloud estate](CloudPhilosophy-TypesAndEstates#cloud-estates) as 
 ## Networking Layer
 Not applicable.
 
-Traffic Manager does [DNS-based](Azure-Networking-DNSResolution) packet routing. This changes the ways in which packets move within the [OSI model](https://en.wikipedia.org/wiki/OSI_model), but it isn't part of that model itself.
+Traffic Manager does [DNS-based](Azure-Networking-DNS) [packet routing](Azure-Networking-Routing). This changes the ways in which packets move within the [OSI model](https://en.wikipedia.org/wiki/OSI_model), but it isn't part of that model itself.
 
 ## Alternatives
 Traffic Manager is unnecessary for smaller estates, and there's a bit of overlap between its work and [Application Gateway](Azure-Networking-Performance-ApplicationGateway)'s.
@@ -35,6 +35,8 @@ There's no [PaaS](CloudPhilosophy-TypesAndEstates#paas) alternative to it provid
 [Application Gateway](Azure-Networking-Performance-ApplicationGateway) sorts incoming packets based on the URL they're directed to, sending them to the right part of your cloud estate.
 
 [Front Door](Azure-Networking-Performance-FrontDoor) caches outgoing content in the [Region](Azure-PhysicalImplementation#Regions) nearest the user, to deliver it more quickly with less use of bandwidth.
+
+[API Gateway](Azure-Networking-Performance-APIManagement#api-gateway) inspects and directs [software activity](Azure-Networking-Performance-APIManagement#what-are-apis) in the same way that [Application Gateway](Azure-Networking-Performance-ApplicationGateway) inspects and directs network traffic.
 
 ## Scale
 [Estate](CloudPhilosophy-TypesAndEstates#Estates).
