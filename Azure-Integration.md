@@ -5,6 +5,11 @@ And if you've read through this wiki in order, you've probably already spotted s
 
 The task of getting your modules talking to each other, of integrating your cloud estate into a single application, is called Integration. The Microsoft Learn training materials for the AZ-900 don't discuss Integration in its own section, but it's one of the six pillars of the Azure cloud, and it's discussed extensively elsewhere. It's also on the test, sometimes quite prominently. It's a small but vital subject.
 
+# Key Concepts
+Integration has certain cross-cutting ideas that it's important to understand. Consult these articles:
+* [Pub-Sub pattern](Azure-Integration-PubSub)
+* [Push and Pull Messaging](Azure-Integration-PushPull)
+
 # Achieving Integration
 Azure offers the following integration solutions:
 * [Service Bus](Azure-Integration-ServiceBus), which brokers messages among your [microservices](Azure-Implement-Architectures-Microservices) and Azure's services. It's robust and enterprise-grade, where [Queue Storage](Azure-StorageTypes-Queues) accepts weak guarantees and little logging in exchange for efficiency and speed
