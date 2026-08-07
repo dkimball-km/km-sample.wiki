@@ -37,5 +37,7 @@ But operating at scale without a load balancer is more or less impossible.
 
 [Traffic Manager](Azure-Networking-Performance-TrafficManager) sends incoming network traffic to the [Region](Azure-PhysicalImplementation#Regions) under the least load. Of the four core performance tools, it's the most similar to Load Balancer.
 
+[API Gateway](Azure-Networking-Performance-APIManagement#api-gateway) inspects and directs [software activity](Azure-Networking-Performance-APIManagement#what-are-apis) in the same way that [Application Gateway](Azure-Networking-Performance-ApplicationGateway) inspects and directs network traffic.
+
 ## Scale
 [Regional](Azure-PhysicalImplementation#Regions). It can allocate resources across [VMs](Azure-Implement-VMs) in multiple [Availability Zones](Azure-PhysicalImplementation#AvailabilityZones).
