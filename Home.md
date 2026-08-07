@@ -217,10 +217,10 @@ Still in development. Complete through [Networking](Azure-Networking) and everyt
             * [Log Analytics](Azure-MgmtGov-Tools-Monitor-LogAnalytics)
             * [Azure Autoscale](Azure-Implement-Autoscale)
         * [Azure Advisor](Azure-MgmtGov-Tools-Advisor)
-            * [Cost Recommendations](Azure-MgmtGov-Tools-Advisor-Cost)
-            * [Security Recommendations](Azure-MgmtGov-Tools-Advisor-Security)
-            * [Reliability Recommendations](Azure-MgmtGov-Tools-Advisor-Reliability)
-            * [Operational Excellence](Azure-MgmtGov-Tools-Advisor-Operational)
+            * Cost Recommendations
+            * Security Recommendations
+            * Reliability Recommendations
+            * Operational Excellence
         * [Service Health](Azure-MgmtGov-Tools-ServiceHealth)
             * What is a Healthy or Unhealthy Service?
             * [Service Issues](Azure-MgmtGov-Tools-ServiceHealth-Issues)
@@ -257,19 +257,19 @@ Still in development. Complete through [Networking](Azure-Networking) and everyt
         * [Spot Pricing](Azure-MgmtGov-CostManagement-SpotPricing)
     * [Azure Policy](Azure-MgmtGov-Policy)
         * Policy definitions
-        * [Initiatives](Azure-MgmtGov-Policy-Initiatives)
-        * [Compliance view](Azure-MgmtGov-Policy-Compliance)
-        * [Deny](Azure-MgmtGov-Policy-Deny)
-        * [DeployIfNotExists](Azure-MgmtGov-Policy-DeployIfNotExists)
+        * Initiatives
+        * Compliance view
+        * Deny
+        * DeployIfNotExists
         * See also [Resource Locks](Azure-MgmtGov-ResourceManager#Resource-Locks) in [Resource Manager](Azure-MgmtGov-ResourceManager)
 * [AI/ML](Azure-AIML)
-    * [Azure AI Services](Azure-AIML-AIServices): Vision, Speech, Language, Search
-    * [Azure Machine Learning](Azure-AIML-ML): workspaces, pipelines, compute clusters
-    * [Azure Databricks](Azure-AIML-Databricks): collaborative analytics
-    * [Azure Synapse Analytics](Azure-AIML-SynapseAnalytics): big data, warehousing
+    * Azure AI Services: Vision, Speech, Language, Search
+    * Azure Machine Learning: workspaces, pipelines, compute clusters
+    * Azure Databricks: collaborative analytics
+    * Azure Synapse Analytics: big data, warehousing
 * [IoT](Azure-IoT)
-    * [Azure IoT Hub](Azure-IoT-Hub)
-    * [Azure IoT Edge](Azure-IoT-Edge)
+    * Azure IoT Hub
+    * Azure IoT Edge
 * [Logical Organization of Azure](Azure-LogicalOrganization)
 * [Physical Implementation of Azure](Azure-PhysicalImplementation)
     * Availability Zones
