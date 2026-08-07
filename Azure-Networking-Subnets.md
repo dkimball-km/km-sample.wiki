@@ -7,7 +7,7 @@ When you create a VNet, Azure creates a Default Subnet, which spans the whole VN
 
 [Subnets](Azure-Networking-Subnets) are a key part of how you implement [Isolation and Segmentation](Azure-Networking-IsolationAndSegmentation). But they're also important to many other aspects of Azure [networking](Azure-Networking) and [security](Azure-IAS), enough that they're discussed in [their own article](Azure-Networking-Subnets).
 
-All of this requires [DNS resolution](Azure-Networking-DNSResolution), discussed in its own article.
+All of this requires [DNS resolution](Azure-Networking-DNS), discussed in its own article.
 
 # Why Subnets?
 ## Security
