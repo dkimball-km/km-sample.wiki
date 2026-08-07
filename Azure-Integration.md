@@ -1,20 +1,20 @@
 # Integration Services
-These are the glue layer of Azure, which allow your cloud estate's services -- both user-written microservices and Azure's turnkey, PaaS services -- to talk among themselves.
+Integration is the final piece of the puzzle that begins with [compute](Azure-Implement-Compute). You have [running code](Azure-Implement). You have [storage for its data](Azure-Storage). You have [networking](Azure-Networking), so the modules of your application can see each other.
 
-"Talk among themselves" is a clumsy phrase, but this communication isn't limited to your microservices talking to other microservices you wrote, nor to Azure services talking to other Azure services. If it was, you'd never be able to write data to an Azure disk, or read data back from it!
+And if you've read through this wiki in order, you've probably already spotted some of the ways in which your modules can communicate.
 
-And this gives a sense of how important integration services are. Without them, your microservices couldn't talk to each other.
+The task of getting your modules talking to each other, of integrating your cloud estate into a single application, is called Integration. The Microsoft Learn training materials for the AZ-900 don't discuss Integration in its own section, but it's one of the six pillars of the Azure cloud, and it's discussed extensively elsewhere. It's also on the test, sometimes quite prominently. It's a small but vital subject.
 
-## The Core Integration Services
-The core Azure Integration Services are:
-* The [Service Bus](Azure-Integration-ServiceBus), not to be confused with the 2000s Enterprise Service Bus
-* [Event Grid](Azure-Integration-EventGrid)
-* [Event Hub](Azure-Integration-EventHub)
-* [Logic Apps](Azure-Integration-LogicApps)
-* [API Management](Azure-Integration-APIManagement)
-* [Webhooks](Azure-Integration-Webhooks)
+# Achieving Integration
+Azure offers the following integration solutions:
+* [Service Bus](Azure-Integration-ServiceBus), which brokers messages among your [microservices](Azure-Implement-Architectures-Microservices) and Azure's services. It's robust and enterprise-grade, where [Queue Storage](Azure-StorageTypes-Queues) accepts weak guarantees and little logging in exchange for efficiency and speed
+* [Event Grid](Azure-Integration-EventGrid), lightweight messaging for [event-driven programming](https://en.wikipedia.org/wiki/Event-driven_programming), used all over the Azure cloud's internals
+* [Event Hub](Azure-Integration-EventHub), which specializes in big-data streams; a natural fit if you're using [CosmosDB](Azure-StorageTypes-Databases-CosmosDB)
+* [Logic Apps](Azure-Integration-LogicApps), a very recent feature as of 2026, which use pre-built connectors to give a plug-and-play element to your existing [microservices](Azure-Implement-Architectures-Microservices) and Azure's services
+* [Webhooks](Azure-Integration-Webhooks), the cross-system HTTP equivalent of the [Event Grid](Azure-Integration-EventGrid); used whenever your cloud estate is notifying or being notified by something outside itself, as with [DevOps](https://en.wikipedia.org/wiki/DevOps) or [APIs](Azure-Networking-Performance-APIManagement#what-are-apis)
 
-## Closely Related Services
-There are two other services that are highly relevant to Integration Services, even as they fall under different primary roles:
-* [Storage Queues](Azure-StorageTypes-Queues)
-* [Functions](Azure-Implement-Native-Functions)
+# Defending Integration
+The negative, protective side of integration is [API Management](Azure-Networking-Performance-APIManagement). You don't want to integrate with some shady bitcoin miner who'll put your hardware to work and keep the profits for himself, or with someone who requests the SSNs and billing information of all of your customers to be sent to his server overseas. API Management protects you this way, removing risks while keeping your [estate](CloudPhilosophy-TypesAndEstates#cloud-estates) functioning.
+
+# Highly Relevant Tools
+[Functions](Azure-Implement-Native-Functions) within your [compute](Azure-Implement-Compute) options, and [Files or Fileshares](Azure-StorageTypes-Files) within [storage](Azure-StorageTypes), are particularly useful for integration.
