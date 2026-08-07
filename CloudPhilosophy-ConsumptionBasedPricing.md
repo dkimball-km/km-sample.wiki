@@ -18,7 +18,7 @@ Savings plans give you more flexibility than a Reservation, where you're committ
 # Spot VMs
 For workloads that can tolerate interruption, you can rent Spot Virtual Machines, with an up to 90% discount. These run when compute in their Region is cheap and pause when it gets expensive again; they're a good way to process a large batch overnight.
 
-Spot VMs will normally run [Azure Batch Processing](Azure-Implement-Native#Azure Batch Processing).
+Spot VMs will normally run [Azure Batch Processing](Azure-Implement-Native#Azure-Batch-Processing).
 
 # Pros and Cons
 Of these four pricing options:
