@@ -30,7 +30,7 @@ Service endpoints don't mean that the public endpoint ceases to exist, or even t
 ## Private Endpoint
 An endpoint entirely within your VNet, invisible from outside. Both your own resources and Azure's [PaaS](CloudPhilosophy-TypesAndEstates#paas) resources can be given private endpoints; you could create one private endpoint per VNet or subnet for each Azure resource, if you wanted to.
 
-Private endpoints automatically integrate with private DNS zones, which are outside the scope of the AZ-900, but are often used in large cloud estates.
+Private endpoints automatically integrate with private [DNS](Azure-Networking-DNS) zones, which are outside the scope of the AZ-900, but are often used in large cloud estates.
 
 # Service or Private Endpoints?
 Creating a private endpoint creates a bit of management overhead, creating one more thing that can go wrong in your cloud estate. But using a service endpoint means that you're sending traffic out of your VNet. Only along the Azure [network backbone](Azure-PhysicalImplementation#Network-Backbone), not out into the public Internet; and it's encrypted traffic, not unencrypted -- but the traffic is still moving; it's still there.
