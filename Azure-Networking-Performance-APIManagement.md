@@ -45,6 +45,15 @@ API Gateway manages APIs in the same way that [Application Gateway](Azure-Networ
 ## Alternatives
 Only the API Gateway-equivalents of other clouds: AWS API Gateway, GCS Apigee.
 
+## Other Core Performance Tools
+[Load Balancer](Azure-Networking-Performance-LoadBalancer) distributes vetted traffic among [healthy](Azure-MgmtGov-Tools-ServiceHealth), parallelizable [compute resources](Azure-Implement-Compute).
+
+[Application Gateway](Azure-Networking-Performance-ApplicationGateway) sorts incoming packets based on the URL they're directed to, sending them to the right part of your cloud estate.
+
+[Front Door](Azure-Networking-Performance-FrontDoor) caches outgoing content in the [Region](Azure-PhysicalImplementation#Regions) nearest the user, to deliver it more quickly with less use of bandwidth.
+
+[Traffic Manager](Azure-Networking-Performance-TrafficManager) sends incoming network traffic to the [Region](Azure-PhysicalImplementation#Regions) under the least load. Of the four core performance tools, it's the most similar to Load Balancer.
+
 ## Scale
 [Estate](CloudPhilosophy-TypesAndEstates#Estates) or [Region](Azure-PhysicalImplementation#Regions).
 
