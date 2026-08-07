@@ -1,6 +1,6 @@
 This is my (David Kimball's) sample Knowledge Management portfolio: covering the Azure cloud, and derived from the notes that let me pass the AZ-900 without prior experience in Azure.
 
-Still in development. Complete through [Networking Performance Tools](Azure-Networking-Performance) and all the performance tools beneath.
+Still in development. Complete through [Networking](Azure-Networking) and everything beneath!
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
