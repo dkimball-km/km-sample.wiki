@@ -41,7 +41,7 @@ Use the [Service Bus](Azure-Integration-ServiceBus) instead of Queue Storage whe
 * One-to-Many messaging -- the ability to send a message from one source to many recipients
 * Transactions
 * Duplicate detection
-* [Dead-letter queues](Azure-StorageTypes-Queues#What-Is-a-Dead-Letter-Queue?)
+* [Dead-letter queues](Azure-StorageTypes-Queues#What-Is-a-Dead-Letter-Queue)
 * A firm FIFO guarantee. Queue Storage is not fully FIFO when under heavy enough load; when dealing with large enough volumes of messages.
 
 # Sending Messages
