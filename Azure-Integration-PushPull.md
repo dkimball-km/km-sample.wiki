@@ -34,8 +34,12 @@ The following brokers use Pull notification:
 * [Event Hub](Azure-Integration-EventHub), where the expectation is that the pull events will be handled quickly.
 
 ### Event Grid and Pull
-[Event Grid](Azure-Integration-EventGrid) is natively Push, but it includes namespaces that allow it to implement a limited sort of Pull. This version of Pull messaging is not queue-based; it has no FIFO guarantee at all, and non-persistent messages.
+[Event Grid](Azure-Integration-EventGrid) is natively Push, but through its namespaces, it implements a unique "Stream Pull mode."
 
-_A subscriber might miss a message on a topic entirely,_ when using Event Grid in Pull mode!
+Stream Pull mode is not comparable to the Pull behavior offered by [Service Bus](Azure-Integration-ServiceBus), [Storage Queues](Azure-StorageTypes-Queues), and the [Event Hub](Azure-Integration-EventHub). Instead, the vision of Stream Pull is that the publisher continually sends out messages, and the subscriber processes only the messages it can find the time to respond to.
 
-This lines up with its nature as a near-real-time system; Event Grid's Pull mode is not a substitute for [Service Bus](Azure-Integration-ServiceBus). See the [Event Grid article](Azure-Integration-EventGrid) for more details.
+_A subscriber can miss a message on a topic entirely,_ when using Event Grid in Stream Pull mode!
+
+There's no FIFO guarantee in Stream Pull mode; and messages do not persist.
+
+This lines up with Event Grid's nature as a near-real-time system, more about control of entities (software or hardware) than about transferring data. See the [Event Grid article](Azure-Integration-EventGrid) for more details.
