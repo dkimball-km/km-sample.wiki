@@ -1,5 +1,5 @@
 # Service Bus
-The Azure Service Bus is a [PaaS](CloudPhilosophy-TypesAndEstates#paas) "message broker," which receives messages from one service (whether your own [microservice](Azure-Implement-Architectures-Microservices) or an Azure [PaaS](CloudPhilosophy-TypesAndEstates#paas) service) and transmits them to one or more other services (again whether your own or Azure's).
+The Azure Service Bus is a [Pull-notification](Azure-Integration-PushPull#pull-only) [PaaS](CloudPhilosophy-TypesAndEstates#paas) [message broker](Azure-Integration-PubSub#publisher-subscriber-broker-topic), which receives messages from one service (whether your own [microservice](Azure-Implement-Architectures-Microservices) or an Azure [PaaS](CloudPhilosophy-TypesAndEstates#paas) service) and transmits them to one or more other services (again whether your own or Azure's).
 
 The Service Bus uses the [Publish-Subscribe, or Pub-Sub, design pattern](Azure-Integration-PubSub).
 
