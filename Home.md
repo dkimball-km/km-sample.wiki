@@ -1,6 +1,6 @@
 This is my (David Kimball's) sample Knowledge Management portfolio: covering the Azure cloud, and derived from the notes that let me pass the AZ-900 without prior experience in Azure.
 
-Still in development. Complete through [Networking](Azure-Networking) and everything beneath! [Integration](Azure-Integration) is written, along with the [Service Bus](Azure-Integration-ServiceBus) article beneath it.
+Still in development. Complete through [Networking](Azure-Networking) and everything beneath! [Integration](Azure-Integration) is written, along with the         [Pub-Sub](Azure-Integration-PubSub), [Push and Pull](Azure-Integration-PushPull), and [Service Bus](Azure-Integration-ServiceBus) articles below.
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
@@ -121,7 +121,7 @@ Still in development. Complete through [Networking](Azure-Networking) and everyt
     * [Azure DNS](Azure-Networking-DNS)
 * [Integration](Azure-Integration)
     * Concepts:
-        * [Pub-Sub pattern](Azure-Integration-PubSub)
+        * [Pub-Sub Pattern](Azure-Integration-PubSub)
         * [Push and Pull Messaging](Azure-Integration-PushPull)
     * Primary toolkit:
         * [Service Bus](Azure-Integration-ServiceBus)
@@ -133,8 +133,9 @@ Still in development. Complete through [Networking](Azure-Networking) and everyt
         * [Event Hub](Azure-Integration-EventHub)
         * [Logic Apps](Azure-Integration-LogicApps)
         * [Webhooks](Azure-Integration-Webhooks)
+    * Defending Integration:
         * [API Management](Azure-Networking-Performance-APIManagement)
-    * Closely related services:
+    * Closely Related Services:
         * [Functions](Azure-Implement-Native-Functions)
         * [Files](Azure-StorageTypes-Files)
 * [Identity, Access, Security](Azure-IAS)
