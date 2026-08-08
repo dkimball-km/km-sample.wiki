@@ -17,9 +17,10 @@ Azure offers the following integration solutions:
 * [Event Hub](Azure-Integration-EventHub), which specializes in big-data streams; a natural fit if you're using [CosmosDB](Azure-StorageTypes-Databases-CosmosDB)
 * [Logic Apps](Azure-Integration-LogicApps), a very recent feature as of 2026, which use pre-built connectors to give a plug-and-play element to your existing [microservices](Azure-Implement-Architectures-Microservices) and Azure's services
 * [Webhooks](Azure-Integration-Webhooks), the cross-system HTTP equivalent of the [Event Grid](Azure-Integration-EventGrid); used whenever your cloud estate is notifying or being notified by something outside itself, as with [DevOps](https://en.wikipedia.org/wiki/DevOps) or [APIs](Azure-Networking-Performance-APIManagement#what-are-apis)
+* [Queue Storage](Azure-StorageTypes-Queues) is not normally suitable for integration -- it's a little too minimalistic, a little too fast and lightweight -- but it has its moments.
 
 # Defending Integration
 The negative, protective side of integration is [API Management](Azure-Networking-Performance-APIManagement). You don't want to integrate with some shady bitcoin miner who'll put your hardware to work and keep the profits for himself, or with someone who requests the SSNs and billing information of all of your customers to be sent to his server overseas. API Management protects you this way, removing risks while keeping your [estate](CloudPhilosophy-TypesAndEstates#cloud-estates) functioning.
 
 # Highly Relevant Tools
-[Functions](Azure-Implement-Native-Functions) within your [compute](Azure-Implement-Compute) options, and [Files or Fileshares](Azure-StorageTypes-Files) within [storage](Azure-StorageTypes), are particularly useful for integration.
+[Functions](Azure-Implement-Native-Functions) within your [compute](Azure-Implement-Compute) options, and [Files or Fileshares](Azure-StorageTypes-Files) and [Queues](Azure-StorageTypes-Queues) within [storage](Azure-StorageTypes), are particularly useful for integration.
