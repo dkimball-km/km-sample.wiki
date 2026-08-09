@@ -1,5 +1,5 @@
 # Pub-Sub
-All Azure Integration options -- the [Service Bus](Azure-Integration-ServiceBus), [Event Grid](Azure-Integration-EventGrid), [Event Hub](Azure-Integration-EventHub), [Logic Apps](Azure-Integration-LogicApps), [Webhooks](Azure-Integration-Webhooks), and [Queue Storage](Azure-StorageTypes-Queues) -- use variations of the Publish-Subscribe, or Pub-Sub, design pattern.
+All Azure Integration options -- the [Service Bus](Azure-Integration-ServiceBus), [Event Grid](Azure-Integration-EventGrid), [Event Hub](Azure-Integration-EventHub), [Logic Apps](Azure-Integration-LogicApps), [Webhooks](Azure-Integration-Webhooks), and [Queue Storage](Azure-StorageTypes-Queues) -- use variations of the Publish-Subscribe, or Pub-Sub, design pattern. Some of these variants are a bit more variant than others, of course.
 
 ## Publisher, Subscriber, Broker, Topic
 In Pub-Sub, a service declares to the message broker -- whether the [Service Bus](Azure-Integration-ServiceBus) or the [Event Hub](Azure-Integration-EventHub) or anything else -- that it intends to publish messages of a certain sort. This new category of messages is called a "Topic." The broker records that this topic now exists. This is "Publishing," and the service is now called the publisher.
@@ -25,3 +25,6 @@ Then, whenever a message of a published type is generated, a copy of it goes int
 Each subscriber sees that the message has arrived, and processes it at the pace it deems best, not affected by how other subscribers process it. It could be that one subscriber to a topic processes the message as soon as it sees it; that another has other messages or other tasks that have higher priority; and that a third waits for the evening, to process them all at once [when compute is cheap](Azure-Implement-Native#Azure-Batch-Processing).
 
 And different subscribers can process a message in very different ways.
+
+### Event Hub
+There's Push, there's Pull, and there's Event Hub. Unlike Azure's other brokers, Event Hub uses many-to-one messaging, with a single subscriber for a huge number of publishers. Technically it's a form of Pull broker, but starting from the assumption that it's a conventional Pull broker will lead you astray. See the [Event Hub](Azure-Integration-EventHub) article for details.
