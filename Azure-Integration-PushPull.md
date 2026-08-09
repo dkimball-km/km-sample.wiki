@@ -31,7 +31,7 @@ The following brokers use Push notification:
 The following brokers use Pull notification:
 * [Service Bus](Azure-Integration-ServiceBus)
 * [Queue Storage](Azure-StorageTypes-Queues) when used for integration
-* [Event Hub](Azure-Integration-EventHub), where the expectation is that the pull events will be handled quickly.
+* [Event Hub](Azure-Integration-EventHub), a noncentral example of a Pull broker, using a many-to-one variant of [pub-sub](Azure-Integration-PubSub).
 
 ### Event Grid and Pull
 [Event Grid](Azure-Integration-EventGrid) is natively Push, but through its namespaces, it implements a unique "Stream Pull mode."
