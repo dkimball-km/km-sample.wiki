@@ -12,13 +12,15 @@ Once in a while, a large cloud estate encounters a situation where they have a l
 
 Weather monitoring networks are a clear example of this: tens of thousands of monitors, millions of readings per second, and all of it goes to a single place. ATM networks, payment processors, and live-service games are also use cases for Event Hub.
 
-Notice the overlap with [CosmosDB](Azure-StorageTypes-Databases-CosmosDB)! This is a structural hint. If CosmosDB is in use, Event Hub is likely to be in use as well. While if you're using Event Hub, you almost certainly need CosmosDB to store the data it receives.
+Most of these use cases are part of the [Internet of Things (IoT)](Azure-IoT), which, while not very important in the consumer-facing world, is a key part of modern industrial robotics.
+
+And most of these use cases overlap with [CosmosDB](Azure-StorageTypes-Databases-CosmosDB). If CosmosDB is in use, Event Hub is likely to be in use as well. While if you're using Event Hub, you almost certainly need CosmosDB to store the data it receives.
 
 ## Use Non-Cases
 Event Hub has no role in small cloud estates, and only a narrow role even in the biggest of them. It will never be your only [integration service](Azure-Integration), and will rarely be used in situations where both the publishers and the subscriber are part of your cloud estate.
 
 ## Event Hub and Event Grid are Complementary
-Event Hub is often used in tandem with Event Grid. Imagine a highly robotized, highly automated car factory. Event Grid allows the robots to talk to each other, signaling the kind of car chassis that's coming down the production line, and what operations need to be done on it. Event Hub passively monitors the health of the robots, sending data to a central monitoring service to report when a gear is getting sticky or an electrical fault occurs.
+Event Hub is often used in tandem with Event Grid, especially in [Internet of Things (IoT)](Azure-IoT) contexts. Imagine a highly robotized, highly automated car factory. Event Grid allows the robots to talk to each other, signaling the kind of car chassis that's coming down the production line, and what operations need to be done on it. Event Hub passively monitors the health of the robots, sending data to a central monitoring service to report when a gear is getting sticky or an electrical fault occurs.
 
 ## Stream Ingestion and Stream Pull
 Event Hub's stream ingestion superficially resembles [Event Grid's Stream Pull mode](Azure-Integration-EventGrid#stream-pull-mode), but they serve very different purposes; there's almost no overlap between their use cases.
