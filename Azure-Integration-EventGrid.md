@@ -46,9 +46,11 @@ As discussed [in that article](Azure-IoT), the Internet of Things fizzled out am
 As such, Event Grid is routinely used as an industrial control component, managing factories with heavy automation. And it can be useful in other situations similar to managing a factory: any situation where you need direct control and immediate response.
 
 ### Implementing Azure in Azure
-Event Grid is also used extensively under the hood, in Azure's internal implementation. When some property of a cloud estate changes -- [a VM is created or destroyed](Azure-Implement-VMs-Deployment#vm-scale-sets), a [blob](Azure-StorageTypes-Blobs) is uploaded, a [Key Vault](Azure-IAS-Encrypt-KeyVault) secret changes, when any of countless other things happen -- Azure's internal Event Grid sends out updates to many other Azure services in your estate, and to parts of the Azure cloud taken as a  whole.
+Event Grid is used extensively under the hood, in Azure's internal implementation.
 
-This is Event Grid's primary use case. It was created for Microsoft's internal use first; then, it was made available to customers, and turned out to have other applications.
+When some property of a cloud estate changes -- [a VM is created or destroyed](Azure-Implement-VMs-Deployment#vm-scale-sets), a [blob](Azure-StorageTypes-Blobs) is uploaded, a [Key Vault](Azure-IAS-Encrypt-KeyVault) secret changes, when any of countless other things happen -- Azure's internal Event Grid sends out updates to many other Azure services in your estate, and to parts of the Azure cloud taken as a whole.
+
+This is Event Grid's original use case. It was created for Microsoft's internal use first; then, it was made available to customers, and turned out to have other applications.
 
 ### DevOps and process automation
 Event Grid can be used to automate CI/CD (Continuous Integration / Continuous Deployment) pipelines, and to propagate administrative changes in your cloud estate, making the lives of your DevOps personnel much easier.
