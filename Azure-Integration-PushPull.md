@@ -27,5 +27,5 @@ The following use Pull notification:
 * [Event Hub](Azure-Integration-EventHub), although it generally pulls information from outside your estate
 
 ### Both
-Logic Apps can be set up in ways that resemble both Push and Pull notification, so they belong in their own category:
+Logic Apps can be set up in ways that resemble both Push and Pull notification; and they can both respond to Push messages, and trigger Pull operations from a queue. So they belong in their own category:
 * [Logic Apps](Azure-Integration-LogicApps)
