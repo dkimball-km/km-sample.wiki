@@ -1,45 +1,31 @@
 # Push and Pull Messaging
-One foundational concept for Azure integration is push versus pull messaging.
-
-Push and Pull are both forms of [pub-sub](Azure-Integration-PubSub) messaging. There's a publisher, a message, a topic, a subscriber, and a broker. These are discussed at more detail in [Pub-Sub](Azure-Integration-PubSub).
+Azure integration tools use Push or Pull messaging, even those which aren't [messsage brokers](Azure-Integration-PubSub#publisher-subscriber-broker-topic) and don't implement the [Pub-Sub design pattern](Azure-Integration-PubSub).
 
 ## Push Delivery
-In push delivery, the subscriber responds immediately when the message arrives, interrupting whatever they're currently doing.
-
-Or at least they should; "immediately" is a strong word. There will be HTTP latency delays, and a little delay for processing the message. But the subscriber will respond as soon as possible, and will put aside all other work to respond to the push message.
+In push delivery, the recipient responds as soon as it receives the message, setting aside all other work to respond to it.
 
 ## Pull Delivery
-In pull delivery, the subscriber checks the queue for another message once it's finished processing the previous one.
-
-It might even deliberately leave messages in the queue: accumulating low-priority requests during the day, for example, to process them as a batch job at night, [when compute is cheaper](Azure-Implement-Native#azure-batch-processing).
+In pull delivery, the recipient checks the queue for messages when it can. It might even deliberately leave messages in the queue: accumulating low-priority requests during the day, for example, to process them as a batch job at night, [when compute is cheaper](Azure-Implement-Native#azure-batch-processing).
 
 ## You Can Use Both
-A service isn't limited to subscribing by push delivery or by pull delivery, and will normally subscribe to some events as pull and others as push. "The system is going down for reboot in 30 seconds" requires a very different kind of response from "there's another record to be processed in a batch job tonight."
+A service can receive messages through both Push and Pull delivery, and will often want to use both. "The system is going down for reboot in 30 seconds" requires a very different kind of response from "there's another record to be processed in a batch job tonight."
 
-## Push or Pull is Fixed (Sort Of)
-Azure has two families of broker: those that always send [push](Azure-Integration-PushPull#push-delivery) messages about the topic in question; and those that always send [pull](Azure-Integration-PushPull#pull-delivery) ones.
+## Push or Pull is Fixed
+Most Azure integration services communicate in either [push](Azure-Integration-PushPull#push-delivery) or [pull](Azure-Integration-PushPull#pull-delivery) mode; the one exception is [Logic Apps](Azure-Integration-LogicApps), which are as much a programming language as anything else.
 
-Under the hood, Push notifications are implemented as HTTP messages, while Pull notifications are implemented as messages added to queues. This is why a broker has to be either Push or Pull, rather than allowing both. Most cloud estates will use at least one Push broker and at least one Pull one.
+Push notifications are generally implemented as HTTP messages, while Pull notifications are generally messages added to queues. Most cloud estates will use at least one Push integration tool and at least one Pull one; a large cloud estate might use all six of the integration services described on the AZ-900, and more besides.
 
 ### Push-Only
-The following brokers use Push notification:
-* [Event Grid](Azure-Integration-EventGrid) -- sort of, [see below](Azure-Integration-PushPull#Event-Grid-and-Pull)
-* [Logic Apps](Azure-Integration-LogicApps)
+Of the integration services in the AZ-900, the following use Push notification:
+* [Event Grid](Azure-Integration-EventGrid) -- but see also its unique [Stream Pull mode](Azure-Integration-EventGrid#stream-pull-mode)
 * [Webhooks](Azure-Integration-Webhooks)
 
 ### Pull-Only
-The following brokers use Pull notification:
+The following use Pull notification:
 * [Service Bus](Azure-Integration-ServiceBus)
-* [Queue Storage](Azure-StorageTypes-Queues) when used for integration
-* [Event Hub](Azure-Integration-EventHub), technically not a broker, but certainly an integration tool; uses a many-to-one data transmission model that resembles Pull
+* [Queue Storage](Azure-StorageTypes-Queues)
+* [Event Hub](Azure-Integration-EventHub), although it generally pulls information from outside your estate
 
-### Event Grid and Pull
-[Event Grid](Azure-Integration-EventGrid) is natively Push, but through its namespaces, it implements a unique "Stream Pull mode."
-
-Stream Pull mode is not comparable to the Pull behavior offered by [Service Bus](Azure-Integration-ServiceBus), [Storage Queues](Azure-StorageTypes-Queues), and the [Event Hub](Azure-Integration-EventHub). Instead, the vision of Stream Pull is that the publisher continually sends out messages, and the subscriber processes only the messages it can find the time to respond to.
-
-_A subscriber can miss a message on a topic entirely,_ when using Event Grid in Stream Pull mode!
-
-There's no FIFO guarantee in Stream Pull mode; and messages do not persist.
-
-This lines up with Event Grid's nature as a near-real-time system, more about control of entities (software or hardware) than about transferring data. See the [Event Grid article](Azure-Integration-EventGrid) for more details.
+### Both
+Logic Apps can be set up in ways that resemble both Push and Pull notification, so they belong in their own category:
+* [Logic Apps](Azure-Integration-LogicApps)
