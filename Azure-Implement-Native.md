@@ -25,4 +25,4 @@ When you set them up, you'll need to break your batch jobs into chunks and check
 Batch jobs in Azure Batch Processing can be parallelized across multiple nodes, making them efficient for large workloads. (Remember that each task in a batch job must be independent of all others, so that the batch records can be processed in any order. When processing is complete, you'll go back to linear, or at least more-linear, logic.)
 
 # [Azure Logic Apps](Azure-Integration-LogicApps)
-Azure Logic Apps are technically a part of [integration], and are discussed [in their own article](Azure-Integration-LogicApps), but are worth remembering here. Once you have [microservices](Azure-Implement-Architectures-Microservices), Logic Apps are one of the ways of connecting them.
+Azure Logic Apps are a part of [integration](Azure-Integration), and are discussed [in their own article](Azure-Integration-LogicApps), but are worth remembering here. Once you have [microservices](Azure-Implement-Architectures-Microservices), Logic Apps are one of the ways of connecting them.
