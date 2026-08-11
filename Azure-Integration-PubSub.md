@@ -9,7 +9,7 @@ Then, any number of services may tell the broker that they'd like to be informed
 A service can be both a publisher and a subscriber, publishing messages on one topic while subscribing to messages on other topics. Most services -- especially your [microservices](Azure-Implement-Architectures-Microservices) -- will be both. Any number of services can also subscribe to any particular topic.
 
 ## Push or Pull is Fixed
-This is discussed in detail in the [Push and Pull Messaging article](Azure-Integration-PushPull#push-or-pull-is-fixed-sort-of).
+This is discussed in detail in the [Push and Pull Messaging article](Azure-Integration-PushPull#push-or-pull-is-fixed).
 
 ## Under the Hood
 ### Push
