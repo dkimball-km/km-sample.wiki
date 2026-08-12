@@ -204,10 +204,8 @@ Still in development. Complete through [Integration](Azure-Integration) and all 
         * Cloud Security Posture Management (CSPM); Assess, Secure
         * Cloud Workload Protection Platform (CWPP); Secure, Defend
         * Threat detection and response; active measures; Defend
-    * [Microsoft Sentinel (SEIM/SOAR)](Azure-IAS-Sentinel) (TODO)
 * [Azure Management and Governance](Azure-MgmtGov)
     * Design philosophy
-        * Cross-cutting access and organization; ToySiemens example where Compliance needs access to German Missiles and American Healthcare but not Industrial Machinery
     * [Management Tools](Azure-MgmtGov-Tools)
         * [Azure Portal](Azure-MgmtGov-Tools-Portal)
             * [Resource Navigation](Azure-MgmtGov-Tools-Portal-Navigation)
