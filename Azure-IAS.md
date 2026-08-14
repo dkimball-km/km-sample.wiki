@@ -9,7 +9,7 @@ Security is how the estate keeps bad actors from gaining access with the wrong i
 
 IAS ensures that only the people and services that should be able to interact with your cloud estate, can interact with it; and that they can only interact with it in the ways that they're meant to. (Someone might have multiple forms of access at once; if you're running an online store, your employees will interact with it as customers too.)
 
-## What does It Consist Of?
+## What Does It Consist Of?
 IAS calls for the following tasks:
 
 ### [Securing your Network Perimeter](Azure-IAS-NetworkControls)
@@ -64,7 +64,7 @@ Note that the philosophy of [Isolation and Segmentation](Azure-Networking-Isolat
 ### [Microsoft Defender for Cloud](Azure-IAS-Defender)
 This standalone service is much more powerful than the desktop Windows Defender; it can even detect active intruders and expel them from the system. Its abilities and configuration options are discussed -- to the limited extent appropriate for the AZ-900 -- in [its article](Azure-IAS-Defender).
 
-## Why is it Complex?
+## Why is It Complex?
 While simple in theory, IAS is very complex in practice, because this is the only adversarial part of the Azure cloud.
 
 In compute and storage, networking and integration, and in management and governance, the objective is to go from nothing to something. To take what previously existed and refine it, creating new possibilities. More access, more functionality, more possibilities, are always better. Once a solution is found, it tends to be stable, acting as a foundation for new ideas rather than something to be challenged and replaced. Stanford demonstrated mice, windowing, and hypertext [in 1968](https://en.wikipedia.org/wiki/The_Mother_of_All_Demos). IP, the most foundational part of Internet communications, hasn't changed since 1975, except to add more addresses in IPv6. TCP/IP has been a standard since 1982.
