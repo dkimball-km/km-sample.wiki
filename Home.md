@@ -153,22 +153,23 @@ Still in development. Complete through [Integration](Azure-Integration) and all 
             * Tools Azure provides to implement it
         * [Azure Key Vault](Azure-IAS-Encrypt-KeyVault)
     * [Identity Management](Azure-IAS-Identity)
-        * [EntraID](Azure-IAS-Identity-EntraID)
-        * [ActiveDirectory](Azure-IAS-Identity-AD)
-        * [Entra Domain Services](Azure-IAS-Identity-EntraDomainServices)
-        * [External Identities for EntraID](Azure-IAS-Identity-EntraExternalIDs); Examples
-    * [Securing Identity](Azure-IAS-SecuringIDs)
-        * [Authentication Methods](Azure-IAS-SecuringIDs-AuthMethods)
-            * SSO
-            * MFA
-            * Passwordless
-            * OAuth
-            * Token-based Auth
-            * SAS
-            * AD for Storage
-        * [Azure Conditional Access](Azure-IAS-ConditionalAccess) (Also part of Intra-Network Security)
-            * Modes
-            * Use cases
+        * [Identity Management Tools](Azure-IAS-IdentityTools)
+            * [EntraID](Azure-IAS-IdentityTools-EntraID)
+            * [ActiveDirectory](Azure-IAS-IdentityTools-AD)
+            * [Entra Domain Services](Azure-IAS-IdentityTools-EntraDomainServices)
+            * [External Identities for EntraID](Azure-IAS-IdentityTools-EntraExternalIDs); Examples
+        * [Securing Identity](Azure-IAS-SecuringIDs)
+            * [Authentication Methods](Azure-IAS-SecuringIDs-AuthMethods)
+                * SSO
+                * MFA
+                * Passwordless
+                * OAuth
+                * Token-based Auth
+                * SAS
+                * AD for Storage
+            * [Azure Conditional Access](Azure-IAS-ConditionalAccess) (Also part of Intra-Network Security)
+                * Modes
+                * Use cases
     * [Intra-Network Security](Azure-IAS-IntraNetworkSecurity)
         * [Zero Trust Philosophy](Azure-IAS-IntraNetworkSecurity-ZeroTrust)
             * Verify Explicitly
@@ -197,7 +198,6 @@ Still in development. Complete through [Integration](Azure-Integration) and all 
         * [Identity Protection](Azure-IAS-IdentityProtection)
         * [Privileged Identity Management](Azure-IAS-PrivilegedIdentityManagement)
         * [Continuous Access Evaluation](Azure-IAS-ContinuousAccessEvaluation)
-    * [API Management](Azure-Networking-Performance-APIManagement)
     * [Microsoft Defender for Cloud](Azure-IAS-Defender)
         * Extensibility
             * Agentless access and analysis
