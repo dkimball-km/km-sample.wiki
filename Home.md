@@ -1,6 +1,6 @@
-This is my (David Kimball's) sample Knowledge Management portfolio: covering the Azure cloud, and derived from the notes that let me pass the AZ-900 without prior experience in Azure.
+This is my (David Kimball's) sample portfolio for technical writing and knowledge management. It describes the Azure cloud at the level of the AZ-900, and is based on the notes that let me pass the AZ-900 through independent self-study, without prior experience in Azure.
 
-Still in development. Complete through [Integration](Azure-Integration) and all subjects within it.
+Still in development. Complete through [Integration](Azure-Integration) and all subjects within it. The top-level [IAS](Azure-IAS) article is in place, but not yet the articles beneath.
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
