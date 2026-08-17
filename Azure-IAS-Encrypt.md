@@ -8,7 +8,7 @@ Encryption is an important part of the AZ-900, because it's a vital part of ever
 # Keys
 To encrypt data, you need a piece of information to encrypt it with; this is called your key. Keys are one of several kinds of secrets, all of which are only useful for security if they're kept confidential.
 
-Azure provides the [Key Vault](Azure-IAS-Encrypt-KeyVault) for storing keys, and Microsoft strongly recommends storing keys there.
+Azure provides the [Key Vault](Azure-IAS-Encrypt-KeyManagement#Key-Vault) for storing keys, and Microsoft strongly recommends storing keys there.
 
 You may have heard of "public keys," which are used to verify that a certain piece of information came from a certain organization. Those are used in [public-key cryptography](https://en.wikipedia.org/wiki/Public-key_cryptography), also called asymmetric cryptography, which uses one key that's published to the world and another that's kept private. Public-key cryptography can allow an organization to sign messages, proving that they did in fact send the message; or it can allow anyone to send a message that only one organization can read. But it's outside the scope of the AZ-900.
 
