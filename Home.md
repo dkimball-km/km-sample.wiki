@@ -1,6 +1,6 @@
 This is my (David Kimball's) sample portfolio for technical writing and knowledge management. It describes the Azure cloud at the level of the AZ-900, and is based on the notes that let me pass the AZ-900 through independent self-study, without prior experience in Azure.
 
-Still in development. Complete through [Integration](Azure-Integration) and all subjects within it. The top-level [IAS](Azure-IAS) article is in place, but not yet the articles beneath.
+Still in development. Complete through [Encryption](Azure-IAS-Encrypt) but not yet [Key Management](Azure-IAS-Encrypt-KeyManagement).
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
@@ -140,18 +140,18 @@ Still in development. Complete through [Integration](Azure-Integration) and all 
         * [Files](Azure-StorageTypes-Files)
 * [Identity, Access, Security](Azure-IAS)
     * [Network Controls](Azure-IAS-NetworkControls)
-    * [Encryption and Key Management](Azure-IAS-Encrypt)
-        * Philosophy and Overview
-        * [At Rest](Azure-IAS-Encrypt-AtRest)
-            * SSE service
+    * [Encryption](Azure-IAS-Encrypt)
+        * Philosophy
+        * Keys
+        * At Rest
+        * In Transit
+            * Tradeoffs
+        * In Use
+        * [Key Management](Azure-Encrypt-KeyManagement)
             * MMK
             * CMK
             * CPK
-        * [In Transit](Azure-IAS-Encrypt-InTransit)
-            * Automatic use of TLS/SSL
-        * [In Use](Azure-IAS-Encrypt-InUse)
-            * Tools Azure provides to implement it
-        * [Azure Key Vault](Azure-IAS-Encrypt-KeyVault)
+            * Azure Key Vault
     * [Identity Management](Azure-IAS-Identity)
         * [Identity Management Tools](Azure-IAS-IdentityTools)
             * [EntraID](Azure-IAS-IdentityTools-EntraID)
