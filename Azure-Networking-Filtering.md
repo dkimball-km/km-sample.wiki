@@ -2,17 +2,26 @@
 For filtering traffic between and among [subnets](Azure-Networking-Subnets), and between any [subnet](Azure-Networking-Subnets) and the wider Internet, Azure offers three types of tool: Network Security Groups, Network Virtual Appliances, and the Azure Firewall. You'll normally want all three.
 
 ## Network Security Groups
-Network Security Groups (NSGs) are stateless packet filters.
+Network Security Groups (NSGs) are [stateful](Azure-Networking-Filtering#Statefulness-on-a-Small-Scale) packet filters, designed to halt communications between assets that shouldn't be talking to each other. While listing another resource guarantees that this resource can exchange packets with it, [not listing it doesn't quite guarantee that it can't](Azure-Networking-Filtering#Symmetry). Azure training material often describes them incorrectly, saying that they're fully stateless, and implying that they're simpler than they look.
 
-They can be attached to specific resources in your network (meaning specific [NICs](Azure-Networking-VNets#nics)); or to [subnets](Azure-Networking-Subnets) of a [VNet](Azure-Networking-VNets). Remember that a [VNet](Azure-Networking-VNets) might only have one [subnet](Azure-Networking-Subnets), in which case the NSG is filtering all traffic entering and leaving that [VNet](Azure-Networking-VNets).
+NSGs can be attached to specific resources in your network (meaning specific [NICs](Azure-Networking-VNets#nics)); or to [subnets](Azure-Networking-Subnets) of a [VNet](Azure-Networking-VNets). Remember that a [VNet](Azure-Networking-VNets) might only have one [subnet](Azure-Networking-Subnets), in which case the NSG is filtering all traffic entering and leaving that [VNet](Azure-Networking-VNets).
 
-They're a coarse-grained sieve, a first pass when analyzing a packet. Given the properties of this packet, should it be allowed or dropped? They're given a list of rules, ordered by priority (100 to 4096, first one executed first); all of them must be true for a packet to be allowed to pass.
-
-Azure provides a list of default rules, and you can add more or even remove the default ones; but whatever rules you adopt, they must be simple. Unlike NVAs and the Azure Firewall, NSGs are stateless.
+### Conceptualizing NSGs
+NSGs are a coarse-grained sieve, a first pass when analyzing a packet. Given the properties of this packet, should it be allowed or dropped? They're given a list of rules, ordered by priority (100 to 4096, first one executed first); all of them must be true for a packet to be allowed to pass.
 
 You can use a Network Security Group to open or close a port (for this [subnet](Azure-Networking-Subnets) or [NIC](Azure-Networking-VNets#nics), not globally), allow or reject a protocol, and accept or reject traffic based on its source and destination IP addresses.
 
 When an NSG rejects a packet, the packet is discarded, sparing work for whatever else would otherwise look at it. But when an NSG accepts a packet, the packet isn't yet in the clear; it will be inspected by further security.
+
+Azure provides a list of default rules, and you can add more or even remove the default ones; but whatever rules you adopt, they must be simple.
+
+### Symmetry
+The rules you set up might be a bit more generous than you expect. Whenever an NSG allows inbound traffic to a port, it also allows outbound traffic from that port; whenever it allows outbound traffic, it allows matching inbound traffic. This is true of everything that NSGs govern, [subnets](Azure-Networking-Subnets) and individual [NICs](Azure-Networking-VNets#nics) alike.
+
+### Statefulness on a Small Scale
+Azure documentation traditionally describes NSGs as stateless, in contrast with NVAs and the Azure Firewall, but this isn't quite right. The rule that [all connections are symmetrical](Azure-Networking-Filtering#Symmetry) means that NSGs do maintain state.
+
+If the AZ-900 asks which network-traffic filter is stateless, it's really asking which filter is simplest; which one is closest to statelessness. It's asking for NSGs.
 
 ## Network Virtual Appliances
 Network Virtual Appliances (NVAs) are [virtual machines (VMs)](Azure-Implement-VMs#network-virtual-appliances) that do the work of a hardened network appliance, carrying out one or more specialized tasks. These can be virtualized versions of firewalls, routers, [load balancers](Azure-Networking-Performance-LoadBalancer), or a wide variety of other useful things.
