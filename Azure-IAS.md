@@ -12,8 +12,8 @@ IAS ensures that only the people and services that should be able to interact wi
 ## What Does It Consist Of?
 IAS calls for the following tasks:
 
-### [Securing your Network Perimeter](Azure-IAS-NetworkControls)
-The first step of IAS is restricting how much an unknown, outside actor can do in your network. For that, you use [Network Controls](Azure-IAS-NetworkControls).
+### [Network Controls: Securing your Network Perimeter](Azure-IAS-NetworkControls)
+The first step of IAS is restricting how much an unknown, outside actor can do in your network. For that, you use [Network Controls](Azure-IAS-NetworkControls). But Network Controls (also called Network Access Controls and Access Controls) aren't just about communications between your cloud estate and things outside of it; they're also about restrictions within your estate. If two services never need to talk to each other directly, they can be placed in different [subnets](Azure-Networking-Subnets), and you no longer need to worry about a hack of one of these two services compromising the other.
 
 Correct [API Management](Azure-Networking-Performance-APIManagement) is very important here, because a poorly-secured API, or one that can do more than it should within the system, is a very common attack vector.
 
