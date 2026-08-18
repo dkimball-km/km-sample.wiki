@@ -3,47 +3,57 @@ EntraID is Microsoft's cloud-based identity and access service. It can be used b
 
 EntraID is so strongly [PaaS](CloudPhilosophy-TypesAndEstates#paas) that it's almost [SaaS](CloudPhilosophy-TypesAndEstates#saas) itself. You control the accounts, while Microsoft provides the software and keeps it running.
 
-Microsoft's online services -- Microsoft 365, Office 365, Azure itself, Microsoft Dynamics CRM Online -- already use EntraID.
+Microsoft's online services -- Microsoft 365, Azure itself, Microsoft Dynamics CRM Online -- already use EntraID.
 
-## Services Provided
-EntraID provides:
+## Tenants
+An EntraID tenant is a given instance of EntraID. It's generally coterminous with the Azure part of your cloud estate, but it might be smaller.
 
-### [Authentication](Azure-IAS-SecuringIDs-AuthMethods)
-This includes:
+Regulatory compliance or the need for data isolation might cause you to set up multiple tenants. Or you might have acquired another company or been acquired by one, and decided that keeping multiple tenants was the better choice: maybe just for now, while you work on integration; or maybe permanently, for data isolation or regulatory compliance reasons.
 
-[Two-Factor Authentication](Azure-IAS-SecuringIDs-AuthMethods#MFA)
+## [Authentication](Azure-IAS-SecuringIDs-AuthMethods)
+EntraID's authentication features include:
+* [Two-Factor Authentication](Azure-IAS-SecuringIDs-AuthMethods#MFA)
+* [Password protection](Azure-IAS-SecuringIDs-AuthMethods#Passwords): self-service password reset; banned passwords; smart lockout
+* [SSO](Azure-IAS-SecuringIDs-AuthMethods#SSO)
+* [Passwordless Authentication](Azure-IAS-SecuringIDs-AuthMethods#Passwordless) -- three forms of it, discussed in the [Authentication Methods article](Azure-IAS-SecuringIDs-AuthMethods#Passwordless)
 
-[Password protection](Azure-IAS-SecuringIDs-AuthMethods#Passwords): self-service password reset; banned passwords; smart lockout
-
-### [SSO](Azure-IAS-SecuringIDs-AuthMethods#SSO)
-
-### [Conditional Access](Azure-IAS-ConditionalAccess)
-[Conditional Access](Azure-IAS-ConditionalAccess) looks at a wide variety of factors when an account tries to log in: not just username and password or other credentials, but also the device the login is coming from, the physical location of that device, the time of day, and other factors. This might result in Entra ID refusing a login attempt that appears to be perfect -- and so preventing a hacking attempt.
-
-[Conditional Access](Azure-IAS-ConditionalAccess) is very much its own subject, discussed in [its own article](Azure-IAS-ConditionalAccess).
+## Identity Management
+An identity created in EntraID, or managed by it (when external identities and/or Entra Connect are in use), is called an Entra ID Identity.
 
 ### Managed Identities
-An identity created in EntraID, or managed by it (when external identities and/or Entra Connect are in use), is called a Managed Identity.
+A Managed Identity isn't "an identity that's managed by EntraID." Rather, it's a way that a workload -- something running on an Azure compute resource, whether a [VM](Azure-Implement-VMs) or [native compute](Azure-Implement-Native) -- can authenticate itself to another asset in your cloud estate, without having to present a password or other credentials.
+
+This is a powerful tool, since it makes it much harder for an attacker to pretend to be this compute resource. But it's only possible if both the compute and the other resource it's communicating with are part of the same EntraID tenant.
+
+Don't make the mistake of thinking that "a Managed Identity" is "any entity EntraID manages"! This will be on the AZ-900.
 
 ### [External Identities](Azure-IAS-IdentityTools-EntraExternalIDs)
 These are discussed in [their own article](Azure-IAS-IdentityTools-EntraExternalIDs).
 
 ### Identity Governance
-Identity governance is how you review and update existing identities. EntraID provides tools for this, especially for access reviews and entitlement management.
+Identity governance is how you review and update existing Managed Identities. EntraID provides tools for this, especially for access reviews and entitlement management.
 
-Access reviews let you discover accounts with too many privileges for their task ("excess privilege"), or with outdated privileges.
+Access reviews let you discover accounts with too many privileges for their task ("excess privilege"), or with outdated privileges. These are particularly important for [external identities](Azure-IAS-IdentityTools-EntraExternalIDs), and for "guest users," meaning other accounts not part of your organization.
 
 Entitlement management makes it easier to grant and revoke privileges for large numbers of accounts at once: to all accounts in a given category, or all that meet certain criteria. It also makes it easier to close accounts, and to ensure that they expire when they should.
 
 Both access reviews and entitlement management are touched on in the AZ-900.
 
-### Application Management
+## [Conditional Access](Azure-IAS-ConditionalAccess)
+[Conditional Access](Azure-IAS-ConditionalAccess) looks at a wide variety of factors when an account tries to log in: not just username and password or other credentials, but also the device the login is coming from, the physical location of that device, the time of day, and other factors. This might result in Entra ID refusing a login attempt that appears to be perfect -- and so preventing a hacking attempt.
+
+[Conditional Access](Azure-IAS-ConditionalAccess) is very much its own subject, discussed in [its own article](Azure-IAS-ConditionalAccess).
+
+### [RBAC](Azure-IAS-IntraNetworkSecurity-RBAC) Integration
+Entra ID identities integrate with [Role-Based Access Control (RBAC)](Azure-IAS-IntraNetworkSecurity-RBAC) in the [Resource Manager](Azure-MgmtGov-ResourceManager); see that article.
+
+## Application Management
 Any standalone application -- whether one that Microsoft provides, or an external SaaS or on-premises application, or an aggregate of microservices in your cloud estate -- can delegate its identity and access management to EntraID.
 
 This delegation is called application management. Application management is a deep subject, with so many subtleties that it's a career and a field of study in its own right. But for the AZ-900, this definition is all you need to know.
 
-### Device Management
-Device management includes restricting logins so that they can only come from registered devices; and further restricting them so that a user can only log in from a device that's not just registered to EntraID, but is also registered as belonging to them personally -- as associated with this identity. (But remember that an identity [isn't necessarily a person](Azure-IAS-Identity#what-is-and-isnt-an-identity).)
+## Device Management
+Device management includes restricting logins so that they can only come from registered devices; and further restricting them so that a user can only log in from a device that's not just registered to EntraID, but is also "joined" to them, recorded as associated with this particular identity. (But remember that an identity [isn't necessarily a person](Azure-IAS-Identity#what-is-and-isnt-an-identity).)
 
 More robust, detailed device management can be done through [Intune](https://learn.microsoft.com/en-us/intune/fundamentals/what-is-intune), the Microsoft Endpoint Manager, which is outside the scope of the AZ-900.
 
@@ -58,6 +68,3 @@ Entra Connect will also synchronize user identities between Active Directory and
 * Group membership
 * Device objects (optional)
 * Certain attributes (optional)
-
-## Passwordless Authentication
-Microsoft Entra supports three forms of passwordless authentication, discussed in the [Authentication Methods article](Azure-IAS-SecuringIDs-AuthMethods#Passwordless).
