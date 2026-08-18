@@ -8,14 +8,14 @@ Encryption is an important part of the AZ-900, because it's a vital part of ever
 # Keys
 To encrypt data, you need a piece of information to encrypt it with; this is called your key. Keys are one of several kinds of secrets, all of which are only useful for security if they're kept confidential.
 
-Azure provides the [Key Vault](Azure-IAS-Encrypt-KeyManagement#Key-Vault) for storing keys, and Microsoft strongly recommends storing keys there.
+Azure provides the [Key Vault](Azure-IAS-Encrypt-KeyManagement#Key-Vault) for storing keys, and [an option](Azure-IAS-Encrypt-KeyManagement#MMK) for Microsoft to manage the keys itself; using one of these two is strongly recommended.
 
 You may have heard of "public keys," which are used to verify that a certain piece of information came from a certain organization. Those are used in [public-key cryptography](https://en.wikipedia.org/wiki/Public-key_cryptography), also called asymmetric cryptography, which uses one key that's published to the world and another that's kept private. Public-key cryptography can allow an organization to sign messages, proving that they did in fact send the message; or it can allow anyone to send a message that only one organization can read. But it's outside the scope of the AZ-900.
 
 Most Azure encryption is the more straightforward [symmetric cryptography](https://en.wikipedia.org/wiki/Symmetric-key_algorithm), where the same key is used to encrypt and decrypt the data. This makes it all the more important to encrypt your data properly.
 
 ## [Key Management](Azure-IAS-Encrypt-KeyManagement)
-This is its own subject, discussed in [its own article](Azure-IAS-Encrypt-KeyManagement). Azure provides dedicated key storage in [Azure Key Vault](Azure-IAS-Encrypt-KeyManagement#Key-Vault).
+This is its own subject, discussed in [its own article](Azure-IAS-Encrypt-KeyManagement). Azure provides dedicated key storage in [Azure Key Vault](Azure-IAS-Encrypt-KeyManagement#Key-Vault), and an option for [Microsoft-Managed Keys (MMKs)](Azure-IAS-Encrypt-KeyManagement#MMK). Using one of these two is strongly recommended.
 
 # At Rest, In Transit, In Use
 Data can exist in three states, and Azure supports encrypting it in all three. (The tradeoff is that encrypted data is slower to work with; data in use is not always encrypted, especially not when it's used in a small, well-secured subnet.)
