@@ -191,9 +191,9 @@ Still in development. Complete through [Encryption](Azure-IAS-Encrypt) but not y
                     * CanNotDelete
                     * ReadOnly
                     * See also [Azure Policy](Azure-MgmtGov-Policy)
-            * [Control Plane and Data Plane](Azure-IAS-RBAC-ControlAndDataPlanes)
+            * Control Plane and Data Plane
             * Applies to scope; inherited by lower scopes
-            * [Management of RBAC permissions](Azure-IAS-RBAC-ManagingRBAC) (Owner, Contributor, Reader)
+            * Management of RBAC permissions (Owner, Contributor, Reader)
         * [Network Segmentation](Azure-IAS-NetworkSegmentation)
         * [Identity Protection](Azure-IAS-IdentityProtection)
         * [Privileged Identity Management](Azure-IAS-PrivilegedIdentityManagement)
