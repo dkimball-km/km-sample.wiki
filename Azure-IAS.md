@@ -26,7 +26,7 @@ Encryption is foundational for all of the other aspects of IAS: securing your ne
 This contains two aspects:
 * [Tools for creating and maintaining identities](Azure-IAS-IdentityTools):
     * [EntraID](Azure-IAS-IdentityTools-EntraID)
-    * The older [ActiveDirectory Domain Services](Azure-IAS-IdentityTools-AD)
+    * [ActiveDirectory](Azure-IAS-IdentityTools-AD), for the on-premises parts of [hybrid estates](CloudPhilosophy-TypesAndEstates#hybrid-cloud)
     * [Entra Domain Services](Azure-IAS-IdentityTools-EntraDomainServices)
     * An option to integrate [external identities with EntraID](Azure-IAS-IdentityTools-EntraExternalIDs)
 * [Securing Identity](Azure-IAS-SecuringIDs), meaning restricting an identity to the person it belongs to, while not burdening that person too heavily:
