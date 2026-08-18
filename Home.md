@@ -155,6 +155,7 @@ Still in development. Complete through [Encryption](Azure-IAS-Encrypt) but not y
     * [Identity Management](Azure-IAS-Identity)
         * [Identity Management Tools](Azure-IAS-IdentityTools)
             * [EntraID](Azure-IAS-IdentityTools-EntraID)
+                * Managed Identities
             * [ActiveDirectory](Azure-IAS-IdentityTools-AD)
             * [Entra Domain Services](Azure-IAS-IdentityTools-EntraDomainServices)
             * [External Identities for EntraID](Azure-IAS-IdentityTools-EntraExternalIDs); Examples
