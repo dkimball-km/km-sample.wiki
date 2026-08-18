@@ -1,6 +1,6 @@
 This is my (David Kimball's) sample portfolio for technical writing and knowledge management. It describes the Azure cloud at the level of the AZ-900, and is based on the notes that let me pass the AZ-900 through independent self-study, without prior experience in Azure.
 
-Still in development. Complete through [Identity Management](Azure-IAS-Identity) but not yet its children.
+Still in development. Complete through [Entra ID](Azure-IAS-IdentityTools-EntraID) and [Device Management](Azure-IAS-IdentityTools-EntraID-DeviceManagement).
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
@@ -155,8 +155,9 @@ Still in development. Complete through [Identity Management](Azure-IAS-Identity)
     * [Identity Management](Azure-IAS-Identity)
         * An Identity isn't a Person
         * [Identity Management Tools](Azure-IAS-IdentityTools)
-            * [EntraID](Azure-IAS-IdentityTools-EntraID)
+            * [Entra ID](Azure-IAS-IdentityTools-EntraID)
                 * Managed Identities
+                * [Device Management](Azure-IAS-IdentityTools-EntraID-DeviceManagement)
             * [ActiveDirectory](Azure-IAS-IdentityTools-AD)
             * [Entra Domain Services](Azure-IAS-IdentityTools-EntraDomainServices)
             * [External Identities for EntraID](Azure-IAS-IdentityTools-EntraExternalIDs); Examples
