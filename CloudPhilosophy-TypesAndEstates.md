@@ -44,7 +44,7 @@ But a company designed from the ground up _might_ consciously choose a private c
 A hybrid cloud is a private cloud that has a connection to a public cloud, and can ramp up public-cloud use in response to surges of demand.
 
 ### Pros
-Under the right circumstances, it can be cheaper to have baseline load generated internally, with Azure or GCP or AWS playing the role of a peaker plant, like [the power plant in Wales that turns on during TV commercials](https://en.wikipedia.org/wiki/Dinorwig_Power_Station), when everyone in the British Isles goes to the kitchen and switches on their electric kettles.
+A common use of hybrid clouds is [cloud bursting](https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-cloud-bursting/). A data center of your own provides baseline [compute](Azure-Implement-Compute); then, when anomalously large amounts of traffic come in, you rent compute from Azure or GCP or AWS until the demand passes. The analogy to this in the physical world is a peaker plant like [Dinorwig Power Station](https://en.wikipedia.org/wiki/Dinorwig_Power_Station), which switches on during TV commercials in the British Isles, when everyone goes to the kitchen and turns on their electric kettles.
 
 A hybrid cloud can also be kept more secure than a public cloud. It might be that only certain tasks or subtasks are ever sent out to the public cloud. A health insurance provider might only send out anonymous records, linked to a customer/patient only by their internal patient ID.
 
