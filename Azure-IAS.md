@@ -23,7 +23,7 @@ To secure your network or do anything else, you need secrets that an attacker ca
 Encryption is foundational for all of the other aspects of IAS: securing your network perimeter, managing identities, doing intra-network security, and operating Defender for Cloud. But the AZ-900 training materials only introduce it once they've introduced a use case for it, and this wiki follows their lead.
 
 ### [Identity Management](Azure-IAS-Identity)
-This comes in two parts:
+This contains two aspects:
 * [Tools for creating and maintaining identities](Azure-IAS-IdentityTools):
     * [EntraID](Azure-IAS-IdentityTools-EntraID)
     * The older [ActiveDirectory Domain Services](Azure-IAS-IdentityTools-AD)
@@ -33,24 +33,7 @@ This comes in two parts:
     * [Authentication Methods](Azure-IAS-SecuringIDs-AuthMethods)
     * [Azure Conditional Access](Azure-IAS-ConditionalAccess)
 
-#### One Person Will Have Multiple Identities
-This is an important point, worth remembering both for the AZ-900 and for generally reasoning about the cloud: one person will normally have multiple identities in a given cloud estate.
-
-If you're a sysadmin at eBay who also shops there, for example, you use your sysadmin identity at work, and your customer identity at home.
-
-You might also have multiple identities even while at work, normally working in a relatively low-privilege account to be able to do your job without risking a mistake turning catastrophic, but escalating to a high-privilege account when you need to.
-
-#### Not Every Identity is a Person
-Every user who logs into the system needs one or more identities. But many services will also have identities. So will batch jobs and other workloads, many autonomous devices (printers, for example), and connections from outside Azure: whether other parts of a [hybrid cloud](CloudPhilosophy-TypesAndEstates#hybrid-cloud) or [multi-cloud](CloudPhilosophy-TypesAndEstates#multi-cloud) [estate](CloudPhilosophy-TypesAndEstates#cloud-estates), other clouds connected to your own (including, for example, your own Salesforce or Workday [SaaS](CloudPhilosophy-TypesAndEstates#saas) estate), or any other third-party automated systems that you give permission to be there.
-
-And so, even as many people will have multiple identities, not every identity will have a person behind it.
-
-But all of these identities must be secured with the same rigor. An attacker can pretend to be a printer, or a Salesforce estate, or an antivirus system, as easily as he can pretend to be a different human.
-
-#### Each Identity Should Have Minimal Privileges
-As part of the [Zero Trust](Azure-IAS-IntraNetworkSecurity-ZeroTrust) principle of [Intra-Network Security](Azure-IAS-IntraNetworkSecurity), a given identity should be able to do what it needs to do, and nothing more.
-
-But it should also be able to do what it needs to do and nothing less. If users are constantly asking for authorization to carry out routine parts of their jobs, this creates security risks. A user might be up to no good, and make a suspicious request that an administrator routinely clicks through; or a request might be filed out incorrectly or granted incorrectly, creating a weak point in the estate's defenses that goes undetected in the noise.
+Be advised, [an identity isn't the same thing as a person.](Azure-IAS-Identity#What-Is-And-Isnt-An-Identity).
 
 ### [Intra-Network Security](Azure-IAS-IntraNetworkSecurity)
 Originally, networks were secured only [at the perimeter](Azure-IAS-NetworkControls); once you were in, you were in.
