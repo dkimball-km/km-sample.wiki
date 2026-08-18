@@ -1,6 +1,6 @@
 This is my (David Kimball's) sample portfolio for technical writing and knowledge management. It describes the Azure cloud at the level of the AZ-900, and is based on the notes that let me pass the AZ-900 through independent self-study, without prior experience in Azure.
 
-Still in development. Complete through [Encryption](Azure-IAS-Encrypt) but not yet [Key Management](Azure-IAS-Encrypt-KeyManagement).
+Still in development. Complete through [Encryption](Azure-IAS-Encrypt) and its child articles.
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
