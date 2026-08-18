@@ -30,7 +30,7 @@ But it should also be able to do what it needs to do and nothing less. If users 
 ## [Creating and Maintaining Identities](Azure-IAS-IdentityTools)
 This is a straightforward task: creating accounts, idling them, disabling and deleting them. Azure offers a variety of tools:
 * [EntraID](Azure-IAS-IdentityTools-EntraID)
-* The older [ActiveDirectory Domain Services](Azure-IAS-IdentityTools-AD)
+* The older [ActiveDirectory](Azure-IAS-IdentityTools-AD), for the on-premises parts of [hybrid estates](CloudPhilosophy-TypesAndEstates#hybrid-cloud)
 * [Entra Domain Services](Azure-IAS-IdentityTools-EntraDomainServices)
 * An option to integrate [external identities with EntraID](Azure-IAS-IdentityTools-EntraExternalIDs)
 
