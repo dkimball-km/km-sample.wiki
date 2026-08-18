@@ -147,7 +147,7 @@ Still in development. Complete through [Encryption](Azure-IAS-Encrypt) but not y
         * In Transit
             * Tradeoffs
         * In Use
-        * [Key Management](Azure-Encrypt-KeyManagement)
+        * [Key Management](Azure-IAS-Encrypt-KeyManagement)
             * MMK
             * CMK
             * CPK
