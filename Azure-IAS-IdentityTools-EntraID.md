@@ -31,7 +31,7 @@ Don't make the mistake of thinking that "a Managed Identity" is "any entity Entr
 These are discussed in [their own article](Azure-IAS-IdentityTools-EntraExternalIDs).
 
 ### Identity Governance
-Identity governance is how you review and update existing Managed Identities. EntraID provides tools for this, especially for access reviews and entitlement management.
+Identity governance is how you review and update existing identities, whether Managed Identities or otherwise. EntraID provides tools for this, especially for access reviews and entitlement management.
 
 Access reviews let you discover accounts with too many privileges for their task ("excess privilege"), or with outdated privileges. These are particularly important for [external identities](Azure-IAS-IdentityTools-EntraExternalIDs), and for "guest users," meaning other accounts not part of your organization.
 
