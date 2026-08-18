@@ -162,6 +162,7 @@ Still in development. Complete through [Identity Management](Azure-IAS-Identity)
             * [External Identities for EntraID](Azure-IAS-IdentityTools-EntraExternalIDs); Examples
         * [Securing Identity](Azure-IAS-SecuringIDs)
             * [Authentication Methods](Azure-IAS-SecuringIDs-AuthMethods)
+                * Passwords
                 * SSO
                 * MFA
                 * Passwordless
