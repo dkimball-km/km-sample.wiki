@@ -52,10 +52,8 @@ Any standalone application -- whether one that Microsoft provides, or an externa
 
 This delegation is called application management. Application management is a deep subject, with so many subtleties that it's a career and a field of study in its own right. But for the AZ-900, this definition is all you need to know.
 
-## Device Management
-Device management includes restricting logins so that they can only come from registered devices; and further restricting them so that a user can only log in from a device that's not just registered to EntraID, but is also "joined" to them, recorded as associated with this particular identity. (But remember that an identity [isn't necessarily a person](Azure-IAS-Identity#what-is-and-isnt-an-identity).)
-
-More robust, detailed device management can be done through [Intune](https://learn.microsoft.com/en-us/intune/fundamentals/what-is-intune), the Microsoft Endpoint Manager, which is outside the scope of the AZ-900.
+## [Device Management](Azure-IAS-IdentityTools-EntraID-DeviceManagement)
+[Device management](Azure-IAS-IdentityTools-EntraID-DeviceManagement) was once simple: either a device was part of the tenant or it wasn't. But with [BYOD](https://en.wikipedia.org/wiki/Bring_your_own_device), device management has become complicated enough to deserve [its own article](Azure-IAS-IdentityTools-EntraID-DeviceManagement).
 
 ## Entra Connect
 Entra Connect can connect your on-premises ActiveDirectory to EntraID, in [hybrid cloud](CloudPhilosophy-TypesAndEstates#hybrid-cloud) estates.
