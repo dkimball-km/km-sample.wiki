@@ -17,6 +17,10 @@ EntraID's authentication features include:
 * [SSO](Azure-IAS-SecuringIDs-AuthMethods#SSO)
 * [Passwordless Authentication](Azure-IAS-SecuringIDs-AuthMethods#Passwordless) -- three forms of it, discussed in the [Authentication Methods article](Azure-IAS-SecuringIDs-AuthMethods#Passwordless)
 
+Internally, EntraID uses [OAuth2](Azure-IAS-SecuringIDs-AuthMethods#OAuth) and [OpenID Connect](https://learn.microsoft.com/en-us/entra/identity-platform/v2-protocols-oidc) (which supports [SSO](Azure-IAS-SecuringIDs-AuthMethods#SSO): [stateless](Azure-Implement-Architectures-Stateless), token-based protocols which assume Web connections and [zero trust](Azure-IAS-IntraNetworkSecurity-ZeroTrust).
+
+This contrasts with [Kerberos](https://en.wikipedia.org/wiki/Kerberos_(protocol)) and [NTLM](https://en.wikipedia.org/wiki/NTLM), the login methods used by [ActiveDirectory](Azure-IAS-IdentityTools-AD), which offer high performance and better backwards compatibility, but assume a trusted environment. [Entra Domain Services](Azure-IAS-IdentityTools-EntraDomainServices) can act as a bridge between them.
+
 ## Identity Management
 An identity created in EntraID, or managed by it (when external identities and/or Entra Connect are in use), is called an Entra ID Identity.
 
