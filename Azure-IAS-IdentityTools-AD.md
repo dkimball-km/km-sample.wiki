@@ -8,7 +8,7 @@ But ActiveDirectory isn't neglected or obsolete; intranets need security just as
 ## Authentication
 ActiveDirectory uses [Kerberos](https://en.wikipedia.org/wiki/Kerberos_(protocol)), a stateful, high-performance authentication system which requires a lot of trust within the network environment, but which avoids transmitting passwords in any form, even an encrypted one. There's also a fallback login method called [NTLM](https://en.wikipedia.org/wiki/NTLM), which Microsoft has deprecated, but is needed for certain legacy systems (the details of which are far outside the AZ-900's scope).
 
-Instead of Kerberos and NTLM, EntraID instead uses [OAuth2](Azure-IAS-SecuringIDs-AuthMethods#OAuth) and [OpenID Connect](https://learn.microsoft.com/en-us/entra/identity-platform/v2-protocols-oidc) (which supports [SSO](Azure-IAS-SecuringIDs-AuthMethods#SSO): [stateless](Azure-Implement-Architectures-Stateless), token-based protocols which assume Web connections and [zero trust](Azure-IAS-IntraNetworkSecurity-ZeroTrust).
+Instead of Kerberos and NTLM, EntraID uses [OAuth2](Azure-IAS-SecuringIDs-AuthMethods#OAuth) and [OpenID Connect](https://learn.microsoft.com/en-us/entra/identity-platform/v2-protocols-oidc) (which supports [SSO](Azure-IAS-SecuringIDs-AuthMethods#SSO): [stateless](Azure-Implement-Architectures-Stateless), token-based protocols which assume Web connections and [zero trust](Azure-IAS-IntraNetworkSecurity-ZeroTrust).
 
 ## Authorization
 Active Directory controls access to network assets that are physical or almost physical: computers, [NAS appliances](https://en.wikipedia.org/wiki/Network-attached_storage), [network appliances](https://en.wikipedia.org/wiki/Computer_appliance#Types_of_appliances), printers, applications, file shares, and the like.
