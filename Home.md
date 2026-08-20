@@ -164,16 +164,13 @@ Still in development. Complete through [Identity Management Tools](Azure-IAS-Ide
         * [Securing Identity](Azure-IAS-SecuringIDs)
             * [Authentication Methods](Azure-IAS-SecuringIDs-AuthMethods)
                 * Passwords
-                * SSO
                 * MFA
                 * Passwordless
-                * OAuth
-                * Token-based Auth
-                * SAS
-                * AD for Storage
             * [Azure Conditional Access](Azure-IAS-ConditionalAccess) (Also part of Intra-Network Security)
                 * Modes
                 * Use cases
+        * [Single Sign-On (SSO)](Azure-IAS-Identity-SSO)
+        * [OAuth](Azure-IAS-Identity-OAuth)
     * [Intra-Network Security](Azure-IAS-IntraNetworkSecurity)
         * [Zero Trust Philosophy](Azure-IAS-IntraNetworkSecurity-ZeroTrust)
             * Verify Explicitly
