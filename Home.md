@@ -1,6 +1,6 @@
 This is my (David Kimball's) sample portfolio for technical writing and knowledge management. It describes the Azure cloud at the level of the AZ-900, and is based on the notes that let me pass the AZ-900 through independent self-study, without prior experience in Azure.
 
-Still in development. Complete through [Identity Management](Azure-IAS-Identity) and everything beneath.
+Still in development. Complete through [Intra-Network Security](Azure-IAS-IntraNetworkSecurity) but not yet its child articles.
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
@@ -195,7 +195,7 @@ Still in development. Complete through [Identity Management](Azure-IAS-Identity)
             * Control Plane and Data Plane
             * Applies to scope; inherited by lower scopes
             * Management of RBAC permissions (Owner, Contributor, Reader)
-        * [Network Segmentation](Azure-IAS-NetworkSegmentation)
+        * [Network Segmentation](Azure-Networking-IsolationAndSegmentation)
         * [Identity Protection](Azure-IAS-IdentityProtection)
         * [Privileged Identity Management](Azure-IAS-PrivilegedIdentityManagement)
         * [Continuous Access Evaluation](Azure-IAS-ContinuousAccessEvaluation)
