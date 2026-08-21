@@ -4,7 +4,7 @@ External identities are ones that come from outside your [EntraID](Azure-IAS-Ide
 This most often means identities derived from other clouds in a [multi-cloud](CloudPhilosophy-TypesAndEstates#multi-cloud) environment. But if you've ever logged in to a service with Google, you've created an external identity in that service -- a subset of external identities called "federated identity."
 
 ## Why to Use Them?
-External IDs streamline access across multiple systems. This isn't [SSO](Azure-IAS-SecuringIDs-AuthMethods#SSO), but it's related.
+External IDs streamline access across multiple systems. This isn't [SSO](Azure-IAS-Identity-SSO), but it's related.
 
 They also streamline administration. When an account is disabled in its home system -- such as when an employee leaves the organization -- it becomes unable to log in to yours, even if you haven't disabled the account yet. Leaving them fully able to enter your system after they left their home system would be a security risk.
 
