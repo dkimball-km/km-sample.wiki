@@ -22,7 +22,7 @@ Network security is informed by two design philosophies, [Zero Trust](Azure-IAS-
 ## External Threat Protection
 DDOS protection, and other protection against external threats. When using a public cloud, this will be handled by the cloud provider themselves -- and they do it very well, with full departments dedicated to DDOS prevention, using hardware, software, and approaches that most organizations would have no reason to reinvent, and wouldn't have the money to deploy.
 
-In Azure, [Microsoft Defender for Cloud](Azure-IAS-Defender) and [Microsoft Sentinel](Azure-IAS-Sentinel) are the main sources of external threat protection, but many other things, even network architecture decisions, can further contribute.
+In Azure, [Microsoft Defender for Cloud](Azure-IAS-Defender) and Microsoft Sentinel (which is out of scope for the AZ-900) are the main sources of external threat protection, but many other things, even network architecture decisions like [effective filtering](Azure-Networking-Filtering) and [Isolation and Segmentation](Azure-Networking-IsolationAndSegmentation), can contribute.
 
 Azure's DDOS protection is always on, for all public [endpoints](Azure-Networking-Endpoints). A higher level of DDOS protection is available if desired.
 
