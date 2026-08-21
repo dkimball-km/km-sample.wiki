@@ -36,7 +36,7 @@ To achieve intra-network security, Azure offers the following tools:
 
 [Role-Based Access Control (RBAC)](Azure-IAS-IntraNetworkSecurity-RBAC), implemented through [Resource Manager](Azure-MgmtGov-ResourceManager); part of [Management and Governance](Azure-MgmtGov) as well as Intra-Network Security
 
-[Network Segmentation](Azure-IAS-NetworkSegmentation), overlapping with [Isolation and Segmentation](Azure-Networking-IsolationAndSegmentation)
+[Network Isolation and Segmentation](Azure-Networking-IsolationAndSegmentation), achieved through [subnets](Azure-Networking-Subnets).
 
 [Identity Protection](Azure-IAS-IdentityProtection)
 
