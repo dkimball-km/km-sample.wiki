@@ -14,7 +14,7 @@ It can be deployed as a service within the Azure cloud, or self-hosted as a [con
 ## Authentication Methods
 API Gateway makes sure that the incoming request is known to your cloud, and has a right to make the request it's making. This requires it to use one of the [Authentication Methods](Azure-IAS-SecuringIDs-AuthMethods) involved in [Securing Identity](Azure-IAS-SecuringIDs), and to check security certificates.
 
-The most usual [authentication method](Azure-IAS-SecuringIDs-AuthMethods) for the API Gateway is [OAuth](Azure-IAS-SecuringIDs-AuthMethods#OAuth).
+Whatever authentication method is used, [OAuth2](Azure-IAS-Identity-OAuth) will be used to receive the request's credentials.
 
 ## Other API Gateway Security and Authentication
 The following three subjects are out of scope for the AZ-900... mostly. But you need to know that API Gateway uses them, and what it uses them for:
