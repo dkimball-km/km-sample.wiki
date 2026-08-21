@@ -11,13 +11,14 @@ An EntraID tenant is a given instance of EntraID. It's generally coterminous wit
 Regulatory compliance or the need for data isolation might cause you to set up multiple tenants. Or you might have acquired another company or been acquired by one, and decided that keeping multiple tenants was the better choice: maybe just for now, while you work on integration; or maybe permanently, for data isolation or regulatory compliance reasons.
 
 ## [Authentication](Azure-IAS-SecuringIDs-AuthMethods)
-EntraID's authentication features include:
-* [Two-Factor Authentication](Azure-IAS-SecuringIDs-AuthMethods#MFA)
+EntraID allows three modes of authentication:
 * [Password protection](Azure-IAS-SecuringIDs-AuthMethods#Passwords): self-service password reset; banned passwords; smart lockout
-* [SSO](Azure-IAS-SecuringIDs-AuthMethods#SSO)
+* [MFA (Two-Factor or Multi-Factor Authentication)](Azure-IAS-SecuringIDs-AuthMethods#MFA)
 * [Passwordless Authentication](Azure-IAS-SecuringIDs-AuthMethods#Passwordless) -- three forms of it, discussed in the [Authentication Methods article](Azure-IAS-SecuringIDs-AuthMethods#Passwordless)
 
-Internally, EntraID uses [OAuth2](Azure-IAS-SecuringIDs-AuthMethods#OAuth) and [OpenID Connect](https://learn.microsoft.com/en-us/entra/identity-platform/v2-protocols-oidc) (which supports [SSO](Azure-IAS-SecuringIDs-AuthMethods#SSO): [stateless](Azure-Implement-Architectures-Stateless), token-based protocols which assume Web connections and [zero trust](Azure-IAS-IntraNetworkSecurity-ZeroTrust).
+EntraID includes support for [SSO](Azure-IAS-SecuringIDs-AuthMethods#SSO), which is best combined with [MFA](Azure-IAS-SecuringIDs-AuthMethods#MFA) or [passwordless](Azure-IAS-SecuringIDs-AuthMethods#Passwordless) authentication.
+
+Internally, EntraID uses [OAuth2 and OpenID Connect](Azure-IAS-Identity-OAuth): [stateless](Azure-Implement-Architectures-Stateless), token-based protocols which assume Web connections and [zero trust](Azure-IAS-IntraNetworkSecurity-ZeroTrust).
 
 This contrasts with [Kerberos](https://en.wikipedia.org/wiki/Kerberos_(protocol)) and [NTLM](https://en.wikipedia.org/wiki/NTLM), the login methods used by [ActiveDirectory](Azure-IAS-IdentityTools-AD), which offer high performance and better backwards compatibility, but assume a trusted environment.
 
