@@ -37,3 +37,26 @@ If you want access to admin functions, you'll probably need to come back with a 
 If you do something dubious and atypical during your session, [Continuous Access Evaluation](Azure-IAS-ContinuousAccessEvaluation) will catch it. It might revoke some of your privileges, or issue another login challenge, or end the session entirely.
 
 If the system has been configured a little too aggressively, you might have to call the helpdesk to get the permissions you need. But if "you" are actually an attacker with stolen credentials, the helpdesk won't be an option, and so you won't get very far.
+
+# An Analogy for Zero Trust
+Imagine a castle, its drawbridge down and portcullis raised on a market day. A local peasant comes in with two covered baskets of vegetables on a pole. The guards recognize his face, but they still require him to stop at every visit, and show them what's in his baskets. This is a simple case of [Verify Explicitly](Azure-IAS-IntraNetworkSecurity-ZeroTrust#verify-explicitly); in a perimeter-only model of security, they would have recognized his face and waved him through.
+
+Now our peasant has [RBAC](Azure-IAS-IntraNetworkSecurity-RBAC)-based [Least Privileged Access](Azure-IAS-IntraNetworkSecurity-ZeroTrust#use-least-privilege-access) to the castle courtyard, where he can sell his produce to the castle cook, and barter with others selling their wares.
+
+If his children are with him and no one's worried about spies, a guard might let them see the view from the walls or a tower, giving him Least Privileged Access there too. But the guard won't let him poke around in the tower and see how well it's provisioned.
+
+Our peasant also won't be able to see the lord's bedchamber, or see the castle armory, no matter how politely he asks.
+
+And the treasury? Not only does he have no chance of getting there, he doesn't even know where it is; neither do some of the castle's staff. The treasury is a [private endpoint](Azure-Networking-Endpoints#private-endpoint) in a different masonry [subnet](Azure-Networking-Subnets).
+
+If it's an audience day, our peasant can go to the audience hall and petition the lord for redress, but he needs to have a credible petition to present, and he needs to submit to a search by the guards, to show that he's not carrying any weapons. This more demanding check is equivalent to [MFA](Azure-IAS-SecuringIDs-AuthMethods#mfa), another case of [Verify Explicitly](Azure-IAS-IntraNetworkSecurity-ZeroTrust#verify-explicitly). Our peasant is given [just-in-time access](Azure-IAS-IntraNetworkSecurity-ZeroTrust#use-least-privilege-access) to the audience hall, and will have to leave when the audience day is over, following the principle of [just enough access](Azure-IAS-IntraNetworkSecurity-ZeroTrust#use-least-privilege-access). (Notice how the different principles of Zero Trust interlock.)
+
+[Assume Breach](Azure-IAS-IntraNetworkSecurity-ZeroTrust#assume-breach) is expressed by a third factor: throughout the visit, the guards are watching.
+
+Imagine if our visiting peasant never unpacks his produce to sell, or if he insults the head cook instead of bargaining with him, or if he dumps out his produce and tramples on it. Imagine if he offers a guard a gift of more money than an ordinary peasant would even own, or sets out a bedroll under the eaves of the stables, or starts singing loudly and pretending that he's drunk.
+
+None of this behavior is against manorial law, and it's not obvious why he's acting like this, but he's still on the lord's private property, so the guards are still going to evict him. [Defender for Cloud](Azure-IAS-Defender) will do the same, if a process starts behaving strangely.
+
+Our peasant might not be trusted the next time he wants to come into the castle, or might not be able to make requests and have them granted so easily; the equivalent of [Identity Protection](Azure-IAS-IdentityProtection) running in the guards' heads will flag him as having elevated risk. (This part of the analogy is imperfect. A better fit would be a world where everyone who entered the castle wore concealing masks and robes, but stated their name and purpose to the guards.)
+
+A guard will tell the lord or his castellan about the disturbance, in a manual equivalent of [Azure Monitor](Azure-MgmtGov-Tools-Monitor), and they might decide to tighten security all over the castle for a while. They might even change policies in the treasury, which is on its own subnet, but which the castle's administrators can still reach and reconfigure.
