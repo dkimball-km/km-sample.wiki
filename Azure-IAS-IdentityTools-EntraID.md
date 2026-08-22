@@ -24,6 +24,11 @@ This contrasts with [Kerberos](https://en.wikipedia.org/wiki/Kerberos_(protocol)
 
 [Entra Domain Services](Azure-IAS-IdentityTools-EntraDomainServices) provides [ActiveDirectory](Azure-IAS-IdentityTools-AD)-like authentication in Entra ID, providing compatibility for legacy systems in [lift-and-shift](https://github.com/dkimball-km/km-sample/wiki/Azure-Implement-LiftShift) conversions.
 
+### [Conditional Access](Azure-IAS-ConditionalAccess)
+[Conditional Access](Azure-IAS-ConditionalAccess) looks at a wide variety of factors when an account tries to log in: not just username and password or other credentials, but also the device the login is coming from, the physical location of that device, the time of day, and other factors. This might result in Entra ID refusing a login attempt that appears to be perfect -- and so preventing a hacking attempt.
+
+[Conditional Access](Azure-IAS-ConditionalAccess) is very much its own subject, discussed in [its own article](Azure-IAS-ConditionalAccess).
+
 ## Identity Management
 An identity created in EntraID, or managed by it (when external identities and/or Entra Connect are in use), is called an Entra ID Identity.
 
@@ -46,23 +51,23 @@ Entitlement management makes it easier to grant and revoke privileges for large 
 
 Both access reviews and entitlement management are touched on in the AZ-900.
 
-## [Conditional Access](Azure-IAS-ConditionalAccess)
-[Conditional Access](Azure-IAS-ConditionalAccess) looks at a wide variety of factors when an account tries to log in: not just username and password or other credentials, but also the device the login is coming from, the physical location of that device, the time of day, and other factors. This might result in Entra ID refusing a login attempt that appears to be perfect -- and so preventing a hacking attempt.
+### Security Groups
+EntraID identities are part of one or more Security Groups. Security Groups can be assigned EntraID permissions -- and RBAC permissions. For more on them, see the discussion of [RBAC and EntraID](Azure-IAS-IntraNetworkSecurity-RBAC#RBAC-and-Entra-ID).
 
-[Conditional Access](Azure-IAS-ConditionalAccess) is very much its own subject, discussed in [its own article](Azure-IAS-ConditionalAccess).
-
-### [RBAC](Azure-IAS-IntraNetworkSecurity-RBAC) Integration
-Entra ID identities integrate with [Role-Based Access Control (RBAC)](Azure-IAS-IntraNetworkSecurity-RBAC) in the [Resource Manager](Azure-MgmtGov-ResourceManager), but they aren't the same thing. [See that discussion.](Azure-IAS-IntraNetworkSecurity-RBAC#RBAC-and-Entra-ID)
-
-## Application Management
+## Management
+### Application Management
 Any standalone application -- whether one that Microsoft provides, or an external SaaS or on-premises application, or an aggregate of microservices in your cloud estate -- can delegate its identity and access management to EntraID.
 
 This delegation is called application management. Application management is a deep subject, with so many subtleties that it's a career and a field of study in its own right. But for the AZ-900, this definition is all you need to know.
 
-## [Device Management](Azure-IAS-IdentityTools-EntraID-DeviceManagement)
+### [Device Management](Azure-IAS-IdentityTools-EntraID-DeviceManagement)
 [Device management](Azure-IAS-IdentityTools-EntraID-DeviceManagement) was once simple: either a device was part of the tenant or it wasn't. But with [BYOD](https://en.wikipedia.org/wiki/Bring_your_own_device), device management has become complicated enough to deserve [its own article](Azure-IAS-IdentityTools-EntraID-DeviceManagement).
 
-## Entra Connect
+## Systems Integration
+### [RBAC](Azure-IAS-IntraNetworkSecurity-RBAC) Integration
+Entra ID identities integrate with [Role-Based Access Control (RBAC)](Azure-IAS-IntraNetworkSecurity-RBAC) in the [Resource Manager](Azure-MgmtGov-ResourceManager). To a first approximation, EntraID tracks identities and groups, while RBAC gives them permission to do things in the cloud estate. [See that discussion.](Azure-IAS-IntraNetworkSecurity-RBAC#RBAC-and-Entra-ID)
+
+### Entra Connect
 Entra Connect can connect your on-premises ActiveDirectory to EntraID, in [hybrid cloud](CloudPhilosophy-TypesAndEstates#hybrid-cloud) estates.
 
 On-premises Active Directory doesn't monitor sign-in behavior on its own, but Entra ID does, through its sub-service Entra ID Protection. When using Entra Connect, you'll be alerted of suspicious sign-on attempts to your on-premises servers, such as ones from unexpected locations or unknown devices.
