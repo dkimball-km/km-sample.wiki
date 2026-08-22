@@ -176,7 +176,7 @@ Still in development. Complete through [Defense in Depth](Azure-IAS-IntraNetwork
             * Verify Explicitly
             * Least-Privileged Access: JIT, JEA
             * Assume Breach
-            * Fortress architecture analogy; secure areas within the network
+            * Castle analogy
         * [Defense in Depth Philosophy](Azure-IAS-IntraNetworkSecurity-DefenseInDepth)
             * Physical
             * Identity and Access
