@@ -1,9 +1,7 @@
 # Overview
 The Shared Responsibility Model is the particular way in which the cloud spares you some of the work on your data center.
 
-In the Shared Responsibility Model, responsibilities are divided into the Control Plane (the parts provided and managed by the cloud provider) and the Data Plane (the parts provided and managed by the customer).
-
-Under all cloud models except an on-premises private cloud, the physical datacenter and the network infrastructure are now the cloud provider's responsibility. This includes very physical concerns like cooling, cables, physical security, and onsite generators, as well as as well as network connectivity and the like.
+Under all cloud models except an on-premises private cloud, the physical datacenter and the network infrastructure are the cloud provider's responsibility. This includes very physical concerns like cooling, cables, physical security, and onsite generators, as well as as well as the physical side of computing: network cables, server rack maintenance, and the like.
 
 By using a public cloud, you remove the physical side of the IT department from your company. This brings the strategic benefits of physical resilience, failover, and disaster hardening; the technical benefit of upgrades being the other people's responsibility; and the accounting benefits of opex instead of capex, and not having to own any assets. But the cloud isn't really about accounting; it's about allowing your bank to remain agnostic about the best brand of server coolant.
 
