@@ -32,6 +32,6 @@ Key management is often required as a matter of regulatory compliance. Even when
 
 Azure Key Vault can send notifications to relevant teams before keys expire, and provides other useful tools. It also makes sure that audit logs (including its own) are as hard as possible to delete. It integrates out of the box with [Azure Storage](Azure-StorageTypes), [SQL](Azure-StorageTypes-Databases-SQL), [Kubernetes](Azure-Implement-Native-Containers#azure-kubernetes-services-aks), [App Services](Azure-Implement-Native#azure-web-apps-app-services), and [Functions](Azure-Implement-Native-Functions).
 
-It's protected by [RBAC](Azure-IAS-IntraNetworkSecurity-RBAC) on the control plane, and by Key Vault Access Policies on the data plane.
+It's protected by [RBAC](Azure-IAS-IntraNetworkSecurity-RBAC) on the [control plane](Azure-MgmtGov-ControlAndDataPlanes#Control-Plane), and by Key Vault Access Policies on the [data plane](Azure-MgmtGov-ControlAndDataPlanes#Control-Plane).
 
 It's protected further by using [managed identities](Azure-IAS-IdentityTools-EntraID#Managed-Identities), so that there are no secrets in code; and by using keys backed by [Hardware Security Modules (HSMs)](https://en.wikipedia.org/wiki/Hardware_security_module), which are outside the scope of the AZ-900.
