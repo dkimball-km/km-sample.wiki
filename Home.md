@@ -192,7 +192,6 @@ Still in development. Complete through [Defense in Depth](Azure-IAS-IntraNetwork
                     * CanNotDelete
                     * ReadOnly
                     * See also [Azure Policy](Azure-MgmtGov-Policy)
-            * Control Plane and Data Plane
             * Applies to scope; inherited by lower scopes
             * Management of RBAC permissions (Owner, Contributor, Reader)
         * [Network Segmentation](Azure-Networking-IsolationAndSegmentation)
@@ -207,6 +206,7 @@ Still in development. Complete through [Defense in Depth](Azure-IAS-IntraNetwork
         * Threat detection and response; active measures; Defend
 * [Azure Management and Governance](Azure-MgmtGov)
     * Design philosophy
+    * [Control Plane and Data Plane](Azure-MgmtGov-ControlAndDataPlanes)
     * [Management Tools](Azure-MgmtGov-Tools)
         * [Azure Portal](Azure-MgmtGov-Tools-Portal)
             * [Resource Navigation](Azure-MgmtGov-Tools-Portal-Navigation)
