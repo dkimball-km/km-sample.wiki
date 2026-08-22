@@ -52,7 +52,7 @@ Both access reviews and entitlement management are touched on in the AZ-900.
 [Conditional Access](Azure-IAS-ConditionalAccess) is very much its own subject, discussed in [its own article](Azure-IAS-ConditionalAccess).
 
 ### [RBAC](Azure-IAS-IntraNetworkSecurity-RBAC) Integration
-Entra ID identities integrate with [Role-Based Access Control (RBAC)](Azure-IAS-IntraNetworkSecurity-RBAC) in the [Resource Manager](Azure-MgmtGov-ResourceManager); see that article.
+Entra ID identities integrate with [Role-Based Access Control (RBAC)](Azure-IAS-IntraNetworkSecurity-RBAC) in the [Resource Manager](Azure-MgmtGov-ResourceManager), but they aren't the same thing. [See that discussion.](Azure-IAS-IntraNetworkSecurity-RBAC#RBAC-and-Entra-ID)
 
 ## Application Management
 Any standalone application -- whether one that Microsoft provides, or an external SaaS or on-premises application, or an aggregate of microservices in your cloud estate -- can delegate its identity and access management to EntraID.
