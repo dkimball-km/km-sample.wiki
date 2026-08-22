@@ -13,9 +13,9 @@ Instead of Kerberos and NTLM, [EntraID](Azure-IAS-IdentityTools-EntraID) uses [O
 ## Authorization
 Active Directory controls access to network assets that are physical or almost physical: computers, [NAS appliances](https://en.wikipedia.org/wiki/Network-attached_storage), [network appliances](https://en.wikipedia.org/wiki/Computer_appliance#Types_of_appliances), printers, applications, file shares, and the like.
 
-Azure [RBAC](Azure-IAS-IntraNetworkSecurity-RBAC) instead controls access to virtualized resources. Virtualized [compute](Azure-Implement-Compute) in Azure routinely comes from multiple servers, often from multiple data centers; storage comes from multiple NAS appliances (and maybe from data tapes stored offline, in case of [archived storage](Azure-StorageTypes-Blobs#archived-storage)); even network appliances are [virtualized](Azure-Networking-Filtering#network-virtual-appliances).
+[RBAC](Azure-IAS-IntraNetworkSecurity-RBAC) and [EntraID](Azure-IAS-IdentityTools-EntraID) instead control access to virtualized resources. Virtualized [compute](Azure-Implement-Compute) in Azure routinely comes from multiple servers, often from multiple data centers; storage comes from multiple NAS appliances (and maybe from data tapes stored offline, in case of [archived storage](Azure-StorageTypes-Blobs#archived-storage)); even network appliances are [virtualized](Azure-Networking-Filtering#network-virtual-appliances).
 
-And so -- because it's operating in a more secure, more predictable environment -- ActiveDirectory's authorization model is simpler than EntraID's.
+And so -- because it's operating in a more secure, more predictable environment -- ActiveDirectory's authorization model is simpler than [EntraID](Azure-IAS-IdentityTools-EntraID)'s.
 
 It contains four primary mechanisms:
 
@@ -36,7 +36,7 @@ Maybe only members of the Marketing group can print from the deluxe glossy-capab
 
 The _very_ rough counterpart to ACLs and group membership in the Azure cloud is [RBAC](Azure-IAS-IntraNetworkSecurity-RBAC), as implemented through the Azure cloud's [logical organization](Azure-LogicalOrganization).
 
-Used in an on-premises LAN, RBAC would be both too permissive and too restrictive, and bloated with concerns that wouldn't apply within the borders of a trusted intranet. Used in the cloud, ActiveDirectory would be far too trusting.
+Used in an on-premises LAN, RBAC and EntraID would be both too permissive and too restrictive, and bloated with concerns that wouldn't apply within the borders of a trusted intranet. Used in the cloud, ActiveDirectory would be far too trusting.
 
 ### Delegation of Control
 ActiveDirectory allows you to give someone limited administrator rights -- rights only over particular objects known to ActiveDirectory.
