@@ -1,6 +1,6 @@
 This is my (David Kimball's) sample portfolio for technical writing and knowledge management. It describes the Azure cloud at the level of the AZ-900, and is based on the notes that let me pass the AZ-900 through independent self-study, without prior experience in Azure.
 
-Still in development. Complete through [RBAC](Azure-IAS-IntraNetworkSecurity-RBAC), along with [Control Plane and Data Plane](Azure-MgmtGov-ControlAndDataPlanes).
+Still in development. Complete through [Network Segmentation](Azure-Networking-IsolationAndSegmentation) in [Intra-Network Security](Azure-IAS-IntraNetworkSecurity).
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
@@ -187,7 +187,7 @@ Still in development. Complete through [RBAC](Azure-IAS-IntraNetworkSecurity-RBA
             * Data
         * [Conditional Access](Azure-IAS-ConditionalAccess)
         * [RBAC](Azure-IAS-IntraNetworkSecurity-RBAC) (Also part of Management and Governance)
-            * [Resource Manager](Azure-MgmtGov-ResourceManager) (Also part of Management and Governance)
+            * [Azure Resource Manager (ARM)](Azure-MgmtGov-ResourceManager) (Also part of Management and Governance)
                 * Resource Locks
                     * CanNotDelete
                     * ReadOnly
