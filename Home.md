@@ -233,7 +233,7 @@ Still in development. Complete through [Network Segmentation](Azure-Networking-I
             * Private cloud (on-prem), multicloud, edge
             * Arc-enabled servers, Kubernetes, SQL
             * Extending policy, RBAC, tagging, and monitoring across hybrid/multicloud estates
-        * [Azure Resource Manager (ARM)](Azure-MgmtGov-Tools-ResourceManager) (Also part of Intra-Network Security)
+        * [Azure Resource Manager (ARM)](Azure-MgmtGov-ResourceManager) (Also part of Intra-Network Security)
             * [RBAC](Azure-IAS-IntraNetworkSecurity-RBAC) (Also part of Intra-Network Security)
         * [Administrative Tools](Azure-MgmtGov-Tools-AdminTools)
             * Azure Cloud Shell
