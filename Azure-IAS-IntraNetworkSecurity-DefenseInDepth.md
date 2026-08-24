@@ -25,7 +25,7 @@ We also control access to cloud infrastructure, and to change control for our ap
 
 By some estimates, 80-90% of breaches occur through compromised credentials. No layer should be neglected, but this one is particularly worthy of attention.
 
-[Azure Identity Protection](Azure-IAS-IdentityProtection) helps in this area, by detecting impossible travel, malware-linked IPs, and unfamiliar sign-ins; and by detecting and rejecting leaked credentials. [MFA](Azure-IAS-SecuringIDs-AuthMethods#mfa) or [passwordless](Azure-IAS-SecuringIDs-AuthMethods#passwordless) authentication methods help as well.
+[Entra ID Protection](Azure-IAS-EntraIDProtection) helps in this area, by detecting impossible travel, malware-linked IPs, and unfamiliar sign-ins; and by detecting and rejecting leaked credentials. [MFA](Azure-IAS-SecuringIDs-AuthMethods#mfa) or [passwordless](Azure-IAS-SecuringIDs-AuthMethods#passwordless) authentication methods help as well.
 
 ## Perimeter
 The [network perimeter layer](https://github.com/dkimball-km/km-sample/wiki/Azure-IAS-NetworkControls), or Network Controls, is about protection against intruders who don't have a user's credentials. It hardens and limits the points at which the network interacts with the wider world.
