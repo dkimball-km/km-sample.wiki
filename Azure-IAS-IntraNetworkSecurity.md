@@ -31,15 +31,9 @@ Intra-network security is guided by three philosophies:
 
 ## Tools
 To achieve intra-network security, Azure offers the following tools:
-
-[Conditional Access](Azure-IAS-ConditionalAccess)
-
-[Role-Based Access Control (RBAC)](Azure-IAS-IntraNetworkSecurity-RBAC), implemented through [Resource Manager](Azure-MgmtGov-ResourceManager); part of [Management and Governance](Azure-MgmtGov) as well as Intra-Network Security
-
-[Network Isolation and Segmentation](Azure-Networking-IsolationAndSegmentation), achieved through [subnets](Azure-Networking-Subnets).
-
-[Identity Protection](Azure-IAS-IdentityProtection)
-
-[Privileged Identity Management](Azure-IAS-PrivilegedIdentityManagement)
-
-[Continuous Access Evaluation](Azure-IAS-ContinuousAccessEvaluation), related to [Conditional Access](Azure-IAS-ConditionalAccess)
+* [Conditional Access](Azure-IAS-ConditionalAccess)
+* [Role-Based Access Control (RBAC)](Azure-IAS-IntraNetworkSecurity-RBAC), implemented through [Resource Manager](Azure-MgmtGov-ResourceManager); part of [Management and Governance](Azure-MgmtGov) as well as Intra-Network Security
+* [Network Isolation and Segmentation](Azure-Networking-IsolationAndSegmentation), achieved through [subnets](Azure-Networking-Subnets).
+* [Entra ID Protection](Azure-IAS-EntraIDProtection)
+* [Privileged Identity Management](Azure-IAS-PrivilegedIdentityManagement)
+* [Continuous Access Evaluation](Azure-IAS-ContinuousAccessEvaluation), related to [Conditional Access](Azure-IAS-ConditionalAccess)
