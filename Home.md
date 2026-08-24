@@ -195,7 +195,7 @@ Still in development. Complete through [Network Segmentation](Azure-Networking-I
             * Applies to scope; inherited by lower scopes
             * Management of RBAC permissions (Owner, Contributor, Reader)
         * [Network Segmentation](Azure-Networking-IsolationAndSegmentation)
-        * [Identity Protection](Azure-IAS-IdentityProtection)
+        * [Entra ID Protection](Azure-IAS-EntraIDProtection)
         * [Privileged Identity Management](Azure-IAS-PrivilegedIdentityManagement)
         * [Continuous Access Evaluation](Azure-IAS-ContinuousAccessEvaluation)
     * [Microsoft Defender for Cloud](Azure-IAS-Defender)
