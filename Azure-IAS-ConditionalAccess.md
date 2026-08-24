@@ -17,9 +17,6 @@ With these signals, Conditional Access decides how to treat this user: let them 
 
 Applying this decision is called enforcement.
 
-## Continuous Access Evaluation
-Even after sign-in, Conditional Access remains active. It re-evaluates risk during a user's session, and can force re-login or other authentication enhancements in the middle of a session. This is called Continuous Access Evaluation.
-
 ## Use Cases
 ### Conditional Access and [Passwordless Authentication](Azure-IAS-SecuringIDs-AuthMethods#passwordless)
 It's obvious that Conditional Access is valuable when you're running a [password-based](Azure-IAS-SecuringIDs-AuthMethods#passwords) or an [MFA](Azure-IAS-SecuringIDs-AuthMethods#mfa) tenant, and want to increase its security.
