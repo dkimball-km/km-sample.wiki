@@ -22,13 +22,13 @@ Limit potential impact; segment the users' access; use end-to-end encryption; us
 Azure implements this principle through:
 
 * [Network Isolation and Segmentation](Azure-Networking-IsolationAndSegmentation)
-* Threat Analytics: [Microsoft Defender for Cloud](Azure-IAS-Defender), [Identity Protection](Azure-IAS-IdentityProtection)
+* Threat Analytics: [Microsoft Defender for Cloud](Azure-IAS-Defender), [Entra ID Protection](Azure-IAS-EntraIDProtection)
 * Continuous monitoring and automatic session revocation: [Continuous Access Evaluation](Azure-IAS-ContinuousAccessEvaluation)
 
 ## Example
 Suppose that you sign in from an [unmanaged device](Azure-IAS-IdentityTools-EntraID-DeviceManagement) on a public network, in a system that defaults to [password-based authentication](Azure-IAS-SecuringIDs-AuthMethods#passwords).
 
-[Identity Protection](Azure-IAS-IdentityProtection) evaluates your login risk; [Conditional Access](Azure-IAS-ConditionalAccess) looks at that login risk and at other factors, and decides what to do. It might not let you in at all; or it might require an [MFA challenge](Azure-IAS-SecuringIDs-AuthMethods#mfa), or even [passwordless authentication](Azure-IAS-SecuringIDs-AuthMethods#passwordless), which is naturally phishing-resistant, if available.
+[Entra ID Protection](Azure-IAS-EntraIDProtection) evaluates your login risk; [Conditional Access](Azure-IAS-ConditionalAccess) looks at that login risk and at other factors, and decides what to do. It might not let you in at all; or it might require an [MFA challenge](Azure-IAS-SecuringIDs-AuthMethods#mfa), or even [passwordless authentication](Azure-IAS-SecuringIDs-AuthMethods#passwordless), which is naturally phishing-resistant, if available.
 
 You might be refused access to sensitive areas of the system, because you signed in with an unmanaged device and a public network; you might need to log out and log back in through a [managed device](Azure-IAS-IdentityTools-EntraID-DeviceManagement).
 
@@ -57,6 +57,6 @@ Imagine if our visiting peasant never unpacks his produce to sell, or if he insu
 
 None of this behavior is against manorial law, and it's not obvious why he's acting like this, but he's still on the lord's private property, so the guards are still going to evict him. [Defender for Cloud](Azure-IAS-Defender) will do the same, if a process starts behaving strangely.
 
-Our peasant might not be trusted the next time he wants to come into the castle, or might not be able to make requests and have them granted so easily; the equivalent of [Identity Protection](Azure-IAS-IdentityProtection) running in the guards' heads will flag him as having elevated risk. (This part of the analogy is imperfect. A better fit would be a world where everyone who entered the castle wore concealing masks and robes, but stated their name and purpose to the guards.)
+Our peasant might not be trusted the next time he wants to come into the castle, or might not be able to make requests and have them granted so easily; the equivalent of [Entra ID Protection](Azure-IAS-EntraIDProtection) running in the guards' heads will flag him as having elevated risk. (This part of the analogy is imperfect. A better fit would be a world where everyone who entered the castle wore concealing masks and robes, but stated their name and purpose to the guards.)
 
 A guard will tell the lord or his castellan about the disturbance, in a manual equivalent of [Azure Monitor](Azure-MgmtGov-Tools-Monitor), and they might decide to tighten security all over the castle for a while. They might even change policies in the treasury, which is on its own subnet, but which the castle's administrators can still reach and reconfigure.
