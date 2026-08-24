@@ -66,13 +66,12 @@ Cloud providers provide centralized tools for these necessary-but-commodity task
 Cloud providers also provide templates for these changes, and dashboards to show their status. PaaS and SaaS systems will handle many of these tasks themselves. SaaS does almost all of them; only user access controls, and the business-logic level of auditing, remain with the customer.
 
 Microsoft provides a wide variety of tools for Security and Governance concerns:
+* [Identity, Access, Security](Azure-IAS) tools; the entire section is worth exploring.
 * [Azure Policy](Azure-MgmtGov-Policy) to handle governance in the Azure cloud
 * [Azure Arc](Azure-MgmtGov-Tools-Arc) for hybrid-cloud and multicloud governance
 * [Resource Manager](Azure-MgmtGov-ResourceManager) for intra-network security and permissions
-* [Microsoft Defender for Cloud](Azure-IAS-Defender) and [Microsoft Sentinel](Azure-IAS-Sentinel) for security of all sorts (including active measures, detecting and expelling intruders who've broken into your network)
+* [Microsoft Defender for Cloud](Azure-IAS-Defender) and Microsoft Sentinel (which is out of scope for the AZ-900) for security of all sorts (including active measures, detecting and expelling intruders who've broken into your network)
 * [Azure Advisor](Azure-MgmtGov-Tools-Advisor) to suggest possible improvements and spot governance problems
-
-The whole of the [Identity, Access, Security](Azure-IAS) section is worth reading as well.
 
 ## [Distribution of Responsibilities](CloudPhilosophy-SharedResponsibility)
 [SaaS](CloudPhilosophy-TypesAndEstates#SaaS) and [PaaS](CloudPhilosophy-TypesAndEstates#PaaS) put more of these tasks into the cloud provider's hands, while [IaaS](CloudPhilosophy-TypesAndEstates#IaaS) puts most of them in the customer's, even the question of patching and upgrading OSes.
