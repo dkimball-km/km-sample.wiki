@@ -9,6 +9,8 @@ In the following text, a "Compute Instance" is anything that provides [compute](
 ## Autoscaling
 Autoscaling is about implementing elasticity: automatically adding more Compute Instances when needed, and removing them when no longer needed. It's one of the core benefits of any cloud.
 
+Azure primarily implements autoscaling through [Azure Autoscale](Azure-MgmtGov-Tools-Monitor#azure-autoscale). (Part of Microsoft's cloud philosophy is to provide clear, obvious, unimaginative names, that make it easy to see at a glance what's going on.)
+
 ## Deploying Compute Instances
 Here one uses preconfigured templates, whether turnkey solutions provided by the cloud provider, or custom ones set up by the user. (And saved before they're used! No one's manually entering configuration data as they create new Compute Instances.)
 
@@ -41,7 +43,7 @@ Azure's tools for health monitoring and Compute Instance replacement include:
     * Can be configured to monitor Compute Instances or receive alerts from Azure Service Health
 * [VM Scale Sets](Azure-Implement-VMSS)
 * [Azure VMWare Solution (AVS)](Azure-Implement-AVS)
-* [Azure Autoscale](Azure-Implement-Autoscale)
+* [Azure Autoscale](Azure-MgmtGov-Tools-Monitor#azure-autoscale)
 * [Load Balancer](Azure-Networking-Performance-LoadBalancer) (which sends out health probes)
 
 ## Alerts
