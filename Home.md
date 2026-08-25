@@ -239,6 +239,7 @@ Still in development. Complete through [Identity, Access, Security](Azure-IAS) a
             * Azure Cloud Shell
             * Azure CLI
             * Azure PowerShell
+            * SDKs
     * [Details of budgeting compute](Azure-MgmtGov-BudgetingCompute)
     * [Details of budgeting storage](Azure-MgmtGov-BudgetingCompute)
     * [Structural Organization](Azure-MgmtGov-Organization) -- TODO, reconcile with [Logical Organization of Azure](Azure-LogicalOrganization) at the top level
