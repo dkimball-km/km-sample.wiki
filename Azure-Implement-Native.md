@@ -14,8 +14,14 @@ Functions are event-driven. They spend most of their time asleep, consuming none
 Functions can't be the whole of a solution, but they can be more of it than you might expect; interactions with the Web are particularly well-suited for event-driven architectures. A greenfield project can benefit from putting a lot of processing in Functions, and they make a promising target when refactoring.
 
 Functions are important to understand, especially for the AZ-900 exam; and they're quite different from most non-cloud compute. Like containers, they have [their own article](Azure-Implement-Native-Functions).
+
 ## Azure Web Apps (App Services)
-A [PaaS](CloudPhilosophy-TypesAndEstates#paas) tool for quickly deploying simple Web apps. If you have an idea for a startup, App Services can get you from idea to implementation quickly. You'll probably outgrow App Services over time, but you won't go out of business standing up your initial offering.
+Azure App Services or Web Apps are a [PaaS](CloudPhilosophy-TypesAndEstates#paas) tool for quickly deploying simple Web apps. If you have an idea for a startup, App Services can get you from idea to implementation quickly. You'll probably outgrow App Services over time, but you won't run out of runway while you're still standing up your initial offering.
+
+Microsoft was once infamous for favoring its own technologies over everyone else's, but those days are over. When building an App Services app, you can use any industry-standard technologies. You can host the app in virtualized Linux, deploy automatically from Git, and use whatever language you like: certainly ASP.NET, but also Java, Ruby, Node.js, Python, or even PHP.
+
+### Mobile Apps
+A sub-offering of Web Apps, Mobile Apps are an easy-to-build back end for iOS or Android apps. A few clicks will give you [a cloud-based SQL database](Azure-StorageTypes-Databases-SQL), authentication against common sources of [federated identities](Azure-IAS-IdentityTools-EntraExternalIDs) (Microsoft authentication, Google, X, Facebook), push notifications, and a way to run custom back-end logic in C# or Node.js. This lets you start writing your differentiators, your business logic, as quickly as possible. To create that business logic, Azure provides SDKs for native iOS, native Android, Xamarin, and React Native.
 
 ## Azure Batch Processing
 A native way to run batch jobs, lightweight and easy on compute consumption. These are normally run on [spot VMs](CloudPhilosophy-ConsumptionBasedPricing#spot-vms), mentioned earlier in the question of [Consumption-Based Pricing](CloudPhilosophy-ConsumptionBasedPricing).
