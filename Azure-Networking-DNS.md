@@ -8,7 +8,7 @@ You can use Azure DNS for non-Azure resources in a [hybrid cloud](CloudPhilosoph
 
 Unlike general-purpose [DNS resolvers](https://en.wikipedia.org/wiki/Domain_Name_System#DNS_resolvers), Azure DNS doesn't query other DNS servers for information it doesn't know itself -- it doesn't initiate recursive queries. It returns information about your estate, but returns an NXDOMAIN error ("Non-Existent Domain") for any other query.
 
-## Resource Manager
+## [Resource Manager](Azure-MgmtGov-ResourceManager)
 Azure DNS uses [Azure Resource Manager](Azure-MgmtGov-ResourceManager), which in turn provides [role-based access control (Azure RBAC)](Azure-IAS-IntraNetworkSecurity-RBAC), activity logs, and [resource locks](Azure-MgmtGov-ResourceManager#Resource-Locks).
 
 Azure DNS is integrated into the [Azure Portal](Azure-MgmtGov-Tools-Portal), and uses the same credentials, support contracts, billing, and sofware-management tools as the rest of your Azure services. You can use [standard Azure APIs and SDKs](Azure-MgmtGov-Tools-AdminTools), including [PowerShell](Azure-MgmtGov-Tools-AdminTools#PowerShell) and [the Azure CLI](Azure-MgmtGov-Tools-AdminTools#Azure-CLI), to manage Azure DNS.
