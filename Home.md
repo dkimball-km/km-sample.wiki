@@ -273,6 +273,7 @@ Still in development. [Azure Management and Governance](Azure-MgmtGov) is not ye
     * Azure Machine Learning: workspaces, pipelines, compute clusters
     * Azure Databricks: collaborative analytics
     * Azure Synapse Analytics: big data, warehousing
+    * Integration with [Azure Monitor](Azure-MgmtGov-Tools-Monitor) and other internal use
 * [IoT](Azure-IoT)
     * Azure IoT Hub
     * Azure IoT Edge
