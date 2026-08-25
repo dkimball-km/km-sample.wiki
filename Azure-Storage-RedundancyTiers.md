@@ -94,7 +94,7 @@ Systems that require monotonic reads include financial ledgers, inventory system
 #### Meta-tasks
 GZRS is better than RA-GZRS for meta-tasks, for things inside your organization that a customer is unlikely to know about:
 
-* Write-heavy tasks where reads can be put off for a bit. Telemetry, [IoT](Azure-IoT) sensor streams, log pipelines, batch processing tasks -- these are better off with GZRS than RA-GZRS.
+* Write-heavy tasks where reads can be put off for a bit. [Telemetry](Azure-Integration-EventHub), [IoT](Azure-IoT) sensor streams, log pipelines, batch processing tasks -- these are better off with GZRS than RA-GZRS.
 * Systems that can be paused during an outage: internal reporting systems, nightly batch jobs, back office tools, and the like.
 * Data that is seldom read but must always be available and readable: compliance archives, audit logs, research data, long-term backups.
 * Applications that already do their own internal failover, where RA-GZRS would be overkill.
