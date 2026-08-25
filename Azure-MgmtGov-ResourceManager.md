@@ -20,5 +20,8 @@ ARM doesn't have a UI of its own. It accepts tasks from human administrators thr
 
 It also accepts tasks from other services, especially [VM Scale Sets](Azure-Implement-VMs-Deployment#vm-scale-sets). As noted above, it also has some involvement with running [Kubernetes (AKS)](Azure-Implement-Native-Containers#azure-kubernetes-services-aks) instances, in a way that's outside the AZ-900's scope. It doesn't have that ongoing involvement with [Container Apps](Azure-Implement-Native-Containers#azure-container-apps-aca).
 
+## Templates, Bicep, JSON
+Most deployment done through ARM is done through templates. Microsoft recommends writing these templates in its purpose-built Bicep language. You can use standard [JSON](https://en.wikipedia.org/wiki/JSON) instead, but the JSON version of a Bicep template is much longer and more verbose. The details are out of scope for the AZ-900.
+
 ## [RBAC](Azure-IAS-IntraNetworkSecurity-RBAC) Enforcement
 In addition to creating, editing, and deleting resources, Resource Manager enforces [RBAC](Azure-IAS-IntraNetworkSecurity-RBAC) roles and permissions in the [Control Plane](Azure-MgmtGov-ControlAndDataPlanes#control-plane).
