@@ -3,7 +3,7 @@ Azure Blob Storage holds large amounts of unstructured data in individual files 
 
 Originally designed for convenient Web hosting, it's turned out to have a lot of secondary applications. One of these is legal compliance. Azure blobs can be set up to be immutable after creation, and Blob Storage supports legal holds and retention times out of the box.
 
-Conceptually, think of blob storage as similar to an FTP server or a tape drive, where [data lakes](Azure-StorageTypes-Blobs#Data Lakes) are closer to a filesystem.
+Conceptually, think of blob storage as similar to an FTP server or a tape drive, where [data lakes](Azure-StorageTypes-Blobs#Data-Lakes) are closer to a filesystem.
 
 # Reliability
 Azure's training materials discuss [Redundancy Tiers](Azure-Storage-RedundancyTiers), which provide [High Availability](CloudPhilosophy-Benefits-HighAvailabilityAndScalability#high-availability) and [Reliability](CloudPhilosophy-Benefits-ReliabilityAndPredictability#reliability), as a subset of blob storage. But these redundancy tiers are available for all Azure storage options; and as such, this wiki discusses them as [their own article](Azure-Storage-RedundancyTiers).
@@ -29,7 +29,7 @@ Cool storage holds data that's accessed less frequently, where a bit of latency 
 When you put data in cool storage, you're billed for 30 days of storage, even if it's moved or removed earlier; further billing occurs if it stays there. This is what the documentation means, when it says that data in cool storage is stored there for at least 30 days.
 
 ### Use Cases
-Hosting customer invoices before they're moved to [Archived Storage](Azure-StorageTypes-Blobs#Archived Storage).
+Hosting customer invoices before they're moved to [Archived Storage](Azure-StorageTypes-Blobs#Archived-Storage).
 
 Holding media for a streaming service. A particularly popular movie might be in Hot storage instead. When a movie is being streamed, CDN caching -- which Azure provides as a turnkey service, like a less elaborate version of [Front Door](Azure-Networking-Performance-FrontDoor) -- delivers it efficiently to the viewer.
 
@@ -43,7 +43,7 @@ A tier introduced in 2023, hosting data that will need to be accessed much more 
 When placing data in cold storage, you're billed for 90 days of storage immediately, and billed further if it remains there longer. This is what the documentation means, when it says that data's stored in cold storage for at least 90 days.
 
 ### Use Cases
-Hosting a [data lake](Azure-StorageTypes-Blobs#Data Lakes) for analytics.
+Hosting a [data lake](Azure-StorageTypes-Blobs#Data-Lakes) for analytics.
 
 Hosting human or animal genomes.
 
