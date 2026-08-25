@@ -56,6 +56,6 @@ The main potential issue here is network bandwidth, since AVS nodes are physical
 [Azure ExpressRoute](Azure-Networking-Connectivity-ExpressRoute) can connect your data center or private cloud to AVS at very high speeds.
 
 ## Differences from Azure VMs
-[Azure VMs](Azure-Implement-VMs) use Azure's native VM implementation, including its Hyper-V hypervisor. These VMs are managed through the [Azure Portal](Azure-MgmtGov-Tools-Portal), the [Azure Resource Manager](Azure-MgmtGov-Tools-ResourceManager) (ARM), and other tooling compatible with them. Converting from VMWare to Azure VMs generally requires some code changes, and certainly changes to software configuration.
+[Azure VMs](Azure-Implement-VMs) use Azure's native VM implementation, including its Hyper-V hypervisor. These VMs are managed through the [Azure Portal](Azure-MgmtGov-Tools-Portal), the [Azure Resource Manager (ARM)](Azure-MgmtGov-ResourceManager), and other tooling compatible with them. Converting from VMWare to Azure VMs generally requires some code changes, and certainly changes to software configuration.
 
 Azure VMWare Solution instead runs VMWare's software stack (the vSphere hypervisor, vCenter for management, vSAN, NSX-T for load balancing, and HCX for hybrid-cloud connectivity) on Azure-managed IaaS hardware. No changes to code or software configuration are involved.
