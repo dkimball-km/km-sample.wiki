@@ -27,10 +27,10 @@ Live-service games need to handle large amounts of data, transmitting it among p
 Highly elastic workloads -- concert bookings are the textbook example, even more than e-commerce or live-service games -- benefit from CosmosDB's automatic scaling.
 
 # When to Avoid
-CosmosDB is built for world-scale deployments with large amounts of data and many users -- and is priced to match. A startup doing a greenfield deployment is wildly unlikely to need it. All organizations should think carefully about whether it's necessary or overkill -- not just for the organization as a whole, but also for each particular task. A [cloud estate](CloudPhilosophy-TypesAndEstates#cloud-estates) large and complex enough to need CosmosDB, will probably use a wide variety of databases.
+CosmosDB is built for world-scale deployments with large amounts of data and many users, and it's priced to match. A startup doing a greenfield deployment is wildly unlikely to need it. All organizations should think carefully about whether it's necessary or overkill -- not just for the organization as a whole, but also for each particular task. A [cloud estate](CloudPhilosophy-TypesAndEstates#cloud-estates) large and complex enough to need CosmosDB, will probably use a wide variety of databases.
 
 The sort of tasks that could have been handled with a card index once upon a time -- like accounting, inventory management, or CRMs (Customer Relations Management, like Salesforce) -- will find CosmosDB's extra features unnecessary and its price inefficiently high. They're better off sticking to SQL.
 
-If you have variable-length text or variable-sized files in your database, but you don't need high performance and autoscaling and the rest (medical databases are the classic case of this), then pure SQL is too rigid and CosmosDB is overbuilt (and priced to match!). Stick to SQL, but add JSON columns -- which are outside the scope of the AZ-900.
+If you have variable-length text or variable-sized files in your database, but you don't need high performance and autoscaling and the rest (medical databases are the classic case of this), then pure SQL is too rigid, while CosmosDB is overbuilt and too expensive. Use SQL, but add JSON columns -- which are outside the scope of the AZ-900.
 
 Scientific and analytical workloads (called OLAP, Online Analytical Processing) are better off with Microsoft Fabric, which is outside the scope of the AZ-900.
