@@ -4,6 +4,7 @@ Still in development. [Azure Management and Governance](Azure-MgmtGov) is not ye
 * [Control Plane and Data Plane](Azure-MgmtGov-ControlAndDataPlanes)
 * [Azure Portal](Azure-MgmtGov-Tools-Portal)
 * [Azure Monitor](Azure-MgmtGov-Tools-Monitor)
+* [Azure Advisor](Azure-MgmtGov-Tools-Advisor)
 
 
 # [Cloud Philosophy](CloudPhilosophy)
