@@ -23,7 +23,7 @@ AVS is cheaper, more performant, and more scaleable than running your own data c
 Unless you need exactly the same VM configuration, you're better off with Azure VMs than with AVS.
 
 ### Deep Azure Integration
-Azure-native features that are highly relevant to VMs -- like [Autoscale](Azure-Implement-Autoscale), [Load Balancing](Azure-Networking-Performance-LoadBalancer), [Azure Monitor](Azure-MgmtGov-Tools-Monitor), [Identity Management](Azure-IAS-Identity), and [Azure Policy](Azure-MgmtGov-Policy) can work with AVS, but not especially efficiently, and only with a good bit of configuration.
+Azure-native features that are highly relevant to VMs -- like [Autoscale](Azure-MgmtGov-Tools-Monitor#azure-autoscale), [Load Balancing](Azure-Networking-Performance-LoadBalancer), [Azure Monitor](Azure-MgmtGov-Tools-Monitor), [Identity Management](Azure-IAS-Identity), and [Azure Policy](Azure-MgmtGov-Policy) can work with AVS, but not especially efficiently, and only with a good bit of configuration.
 
 ## Advantages
 The biggest advantage here is [scalability](CloudPhilosophy-Benefits-HighAvailabilityAndScalability#scalability); you're no longer constrained by your data center's processing power.
