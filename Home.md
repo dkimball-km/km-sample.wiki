@@ -1,6 +1,9 @@
 This is my (David Kimball's) sample portfolio for technical writing and knowledge management. It describes the Azure cloud at the level of the AZ-900, and is based on the notes that let me pass the AZ-900 through independent self-study, without prior experience in Azure.
 
-Still in development. Complete through [Identity, Access, Security](Azure-IAS) and everything beneath.
+Still in development. [Azure Management and Governance](Azure-MgmtGov) is not yet written, but the following articles beneath it are complete:
+    * [Control Plane and Data Plane](Azure-MgmtGov-ControlAndDataPlanes)
+    * [Azure Portal](Azure-MgmtGov-Tools-Portal)
+
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
@@ -209,9 +212,9 @@ Still in development. Complete through [Identity, Access, Security](Azure-IAS) a
     * [Control Plane and Data Plane](Azure-MgmtGov-ControlAndDataPlanes)
     * [Management Tools](Azure-MgmtGov-Tools)
         * [Azure Portal](Azure-MgmtGov-Tools-Portal)
-            * [Resource Navigation](Azure-MgmtGov-Tools-Portal-Navigation)
-            * [Resource Blades](Azure-MgmtGov-Tools-Portal-ResourceBlades)
-            * [Activity Logs](Azure-MgmtGov-Tools-Portal-ActivityLogs)
+            * Resource Navigation
+            * Resource Blades or Panes
+            * Activity Logs
         * [Azure Monitor](Azure-MgmtGov-Tools-Monitor)
             * Metrics
             * Logs
