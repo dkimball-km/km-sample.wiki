@@ -31,9 +31,9 @@ Performance predictability covers auto-scaling in response to spikes, and load-b
 
 Performance predictability is a relative of high availability, since a running system that's not responding to a particular user might as well be experiencing an outage, as far as that user is concerned.
 
-Azure provides a turnkey solution for performance predictability, with its Autoscale rules. These can be set up to expand your compute and other resources in response to a growing queue of requests, or level of CPU utilization, or various other metrics -- whether provided by Azure, or specified by your application.
+Azure provides a turnkey solution for performance predictability, with its [Autoscale](Azure-MgmtGov-Tools-Monitor#azure-autoscale) service. This can be set up to expand your compute and other resources in response to a growing queue of requests, or level of CPU utilization, or various other metrics -- whether provided by Azure, or specified by your application.
 
-In theory, you could load-balance across clouds in a multicloud architecture, but no one does this in practice. You'd be back in the territory of writing your own load-balancing software again; not even Azure Arc provides cross-cloud load balancing.
+In theory, you could load-balance across clouds in a multicloud architecture, but no one does this in practice. You'd be back in the territory of writing your own load-balancing software again; not even [Azure Arc](Azure-MgmtGov-Tools-Arc) provides cross-cloud load balancing.
 
 ## Cost Predictability
 Adding extra compute gets expensive; cost predictability seeks to make sure that your cloud estate's expenditures stay within bounds. [Cost Management](Azure-MgmtGov-CostManagement) is an extensive subject in Azure, but Microsoft is on its customers' team here; the Azure cloud's philosophy is to make money by providing a quality service, rather than by nickle-and-diming.
@@ -42,7 +42,7 @@ Subtasks of maintaining cost predictability include:
 * Creating and using [Reservations](Azure-MgmtGov-CostManagement-Reservations) and [Savings Plans](Azure-MgmtGov-CostManagement-SavingsPlan)
 * Tracking cloud-resource use in real time, with [Azure Monitor](Azure-MgmtGov-Tools-Monitor) and [Azure Portal](Azure-MgmtGov-Tools-Portal).
 * Monitoring resources and patterns of using them, to make sure they're being used efficiently, using [Azure Monitor](Azure-MgmtGov-Tools-Monitor) and a number of other tools: [Azure Advisor](Azure-MgmtGov-Tools-Advisor), [Azure Arc](Azure-MgmtGov-Tools-Arc), the pre-deployment [Pricing Calculator](Azure-MgmtGov-CostManagement-PricingCalculator), and [Cost Management](Azure-MgmtGov-CostManagement).
-* Applying data analytics, with [Azure Monitor](Azure-MgmtGov-Tools-Monitor) and sometimes [Azure Databricks](Azure-AIML-Databricks), to find other optimizations that can be made.
+* Applying data analytics, with [Azure Monitor](Azure-MgmtGov-Tools-Monitor) and sometimes [Azure Databricks](Azure-AIML#Databricks), to find other optimizations that can be made.
 
 [Tagging](Azure-MgmtGov-Organization-Tagging) your compute resources allows you to see which teams and projects are consuming more or less compute. It's a vital part of predicting and controlling costs.
 
@@ -51,6 +51,6 @@ A maximum limit of acceptable spending means that your application will get bogg
 
 Performance-first can get very expensive. It's used by hospitals, banks, and other organizations where slowness and unresponsiveness are absolutely unacceptable, and as much money as it takes can be mobilized to solve the problem.
 
-Cost-first is for ordinary businesses (and ordinary nonprofits). It accepts degraded performance in pathological conditions, because the money necessary for perfect performance just isn't there.
+Cost-first is mostly used by ordinary businesses, and ordinary nonprofits. It accepts degraded performance in pathological conditions, because the money necessary for perfect performance just isn't there.
 
 But in practice, a public cloud can give most organizations both better performance and lower costs than they could get on their own. Careful attention to the application can give further Pareto improvements, increasing both at once.
