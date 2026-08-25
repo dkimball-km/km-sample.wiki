@@ -40,7 +40,7 @@ It provides "kill-chain analysis," showing how an attack began, what resources i
 This lets Defender act as a CWPP, a Cloud Workload Protection Platform, as well as adding threat detection.
 
 ## Logging and Data Collection
-Defender for Cloud includes logging and data collection tools designed to give further security insights. It sends its findings to [Log Analytics](Azure-MgmtGov-Tools-Monitor-LogAnalytics) in [Azure Monitor](Azure-MgmtGov-Tools-Monitor), while also displaying them on its own dashboard.
+Defender for Cloud includes logging and data collection tools designed to give further security insights. It sends its findings to [Log Analytics](Azure-MgmtGov-Tools-Monitor#Log-Analytics) in [Azure Monitor](Azure-MgmtGov-Tools-Monitor), while also displaying them on its own dashboard.
 
 ## Extensibility
 As part of its CSPM role, Defender for Cloud can help to protect the non-Azure parts of a [hybrid cloud](CloudPhilosophy-TypesAndEstates#hybrid-cloud) or [multi-cloud](CloudPhilosophy-TypesAndEstates#multi-cloud) estate, when used together with [Azure Arc](Azure-MgmtGov-Tools-Arc).
