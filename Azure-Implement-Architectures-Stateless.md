@@ -53,7 +53,7 @@ This makes the user experience better than it was with early AJAX, while keeping
 
 Any number of servers can be spun up if necessary in parallel, and users can interact with any of them at any time. The user's data can go to server 7 for the first interaction, server 3 for the second, server 19 for the third -- and his experience will be that of interacting seamlessly with a single application.
 
-This approach makes [autoscaling](Azure-Implement-Autoscale) (especially horizontal scaling) possible, and allows cloud-based applications to be self-healing, using autoscaling and health-based replacement.
+This approach makes [autoscaling](Azure-MgmtGov-Tools-Monitor#azure-autoscale) (especially horizontal scaling) possible, and allows cloud-based applications to be self-healing, using autoscaling and health-based replacement.
 
 # Statelessness and Security
 There are further security elements in stateless systems. JWT tokens are briefly mentioned above. There are also OAuth2, OpenID Connect, signed tokens, short-lived and expiring credentials, and claims-based identity.
