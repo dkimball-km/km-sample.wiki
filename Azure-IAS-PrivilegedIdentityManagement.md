@@ -11,7 +11,7 @@ This is the design principle of [Least Privileged Access](Azure-IAS-IntraNetwork
 In Unix, there's a "root" account that has power to do everything. Azure instead provides many [roles](Azure-IAS-IntraNetworkSecurity-RBAC#rbac-and-entra-id) for specific tasks. No single role can do literally everything, although Entra ID Global Administrator comes close.
 
 ## Eligible and Active Privilege
-When an identity has the possibility of taking on an escalated privilege, the identity is said to have an eligible assignment for that privilege. When it has taken on that role, it has an active assignment until it relinquishes it. (As noted below, this often comes with a time limit.)
+When an identity has the possibility of taking on an escalated privilege (sometimes called elevated privilege), the identity is said to have an eligible assignment for that privilege. When it has taken on that role, it has an active assignment until it relinquishes it. (As noted below, this often comes with a time limit.)
 
 This follows the security principles of Just In Time (JIT) and Just Enough Access (JEA), [part of the Zero Trust principle of Least-Privilege Access](Azure-IAS-IntraNetworkSecurity-ZeroTrust#use-least-privilege-access).
 
