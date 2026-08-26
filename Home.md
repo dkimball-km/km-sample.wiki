@@ -9,6 +9,7 @@ Still in development. [Azure Management and Governance](Azure-MgmtGov) is not ye
     * [Service Health](Azure-MgmtGov-Tools-ServiceHealth)
     * [Azure Arc](Azure-MgmtGov-Tools-Arc)
     * [Azure Resource Manager (ARM)](Azure-MgmtGov-ResourceManager) (Also part of Intra-Network Security)
+    * [Administrative Tools](Azure-MgmtGov-Tools-AdminTools)
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
@@ -226,6 +227,7 @@ Still in development. [Azure Management and Governance](Azure-MgmtGov) is not ye
                 * Azure CLI
                 * Azure PowerShell
                 * SDKs
+            * [Azure Mobile App](Azure-MgmtGov-Tools-MobileApp)
         * Guidance:
             * [Azure Advisor](Azure-MgmtGov-Tools-Advisor)
                 * Cost Recommendations
