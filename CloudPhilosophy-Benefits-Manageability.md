@@ -14,7 +14,7 @@ Azure primarily implements autoscaling through [Azure Autoscale](Azure-MgmtGov-T
 ## Deploying Compute Instances
 Here one uses preconfigured templates, whether turnkey solutions provided by the cloud provider, or custom ones set up by the user. (And saved before they're used! No one's manually entering configuration data as they create new Compute Instances.)
 
-To deploy compute instances, Azure provides [ARM templates](Azure-MgmtGov-ResourceManager), along with other options outside the scope of the AZ-900. These are all forms of Infrastructure as Code (IaC), which Azure also uses for some [Governance](CloudPhilosophy-Benefits-SecurityAndGovernance#governance) tasks -- especially [compliance](CloudPhilosophy-Benefits-SecurityAndGovernance#regulatory-compliance), repeatability, and disaster recovery.
+To deploy compute instances, Azure provides [ARM templates](Azure-MgmtGov-ResourceManager#templates-bicep-json), along with other options outside the scope of the AZ-900. These are all forms of Infrastructure as Code (IaC), which Azure also uses for some [Governance](CloudPhilosophy-Benefits-SecurityAndGovernance#governance) tasks -- especially [compliance](CloudPhilosophy-Benefits-SecurityAndGovernance#regulatory-compliance), repeatability, and disaster recovery.
 
 Deploying new Compute Instances is a form of [horizontal scaling](CloudPhilosophy-Benefits-HighAvailabilityAndScalability#horizontal).
 
