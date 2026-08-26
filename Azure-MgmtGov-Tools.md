@@ -12,8 +12,11 @@ Everything that Azure Portal does can be done elsewhere, through [command lines 
 ### [Administrative Tools](Azure-MgmtGov-Tools-AdminTools)
 These command-line tools and SDKs are mainly used to automate Azure tasks. Batch files and other code can easily generate command-line tasks, or make calls to SDKs. The changes are also easy to log and audit.
 
+### [Mobile App](Azure-MgmtGov-Tools-MobileApp)
+A mobile app that lets an administrator monitor and manage an Azure estate from a mobile device.
+
 ## Guidance
-With these tools, Azure will automatically analyze your estate, recommending improvements and warning of possible hazards.
+With these tools, Azure automatically analyzes your estate, and recommends courses of action. Advisor recommends improvements; Service Health warns of possible hazards.
 
 ### [Azure Advisor](Azure-MgmtGov-Tools-Advisor)
 A standalone, observational service accessible from [Azure Portal](Azure-MgmtGov-Tools-Portal), which offers recommendations for optimizing your cloud estate.
@@ -22,12 +25,16 @@ A standalone, observational service accessible from [Azure Portal](Azure-MgmtGov
 Azure Service Health and its child products monitor the status of your cloud estate, and that of the Azure cloud itself. They have some modest UI elements, integrated with [Azure Portal](Azure-MgmtGov-Tools-Portal), but they can't make changes to your estate on their own.
 
 ## Engines
-These tools have no user interfaces of their own, but they make it possible for the above tools -- and many other parts of your estate -- to function.
+These tools have no user interfaces of their own, but they allow the above tools to function. (Or, in Arc's case, they extend these other tools' reach.)
+
+Azure Monitor and ARM are also used widely under the hood, in Azure's implementation of itself.
 
 ### [Azure Monitor](Azure-MgmtGov-Tools-Monitor)
 Azure Monitor is better thought of as a small platform than a product. It has no UI of its own, but it's a vital tool under the hood.
 
-It gathers and collates logs, passes information to [Azure Portal](Azure-MgmtGov-Tools-Portal) and other consumers, and can send e-mails and Teams messages when it sees things going wrong. One of its sub-tools, [Autoscale](Azure-MgmtGov-Tools-Monitor#azure-autoscale), is very important for working with [VM Scale Sets](Azure-Implement-VMs-Deployment#vm-scale-sets).
+It gathers and collates logs, passes information to [Azure Portal](Azure-MgmtGov-Tools-Portal) and other consumers, and can send e-mails and Teams messages when it sees things going wrong.
+
+One of its sub-tools, [Autoscale](Azure-MgmtGov-Tools-Monitor#azure-autoscale), is very important for working with [VM Scale Sets](Azure-Implement-VMs-Deployment#vm-scale-sets).
 
 ### [Azure Resource Manager (ARM)](Azure-MgmtGov-ResourceManager)
 ARM is the engine underneath a great deal of Azure administration. It has no UI of its own.
