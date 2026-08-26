@@ -276,7 +276,11 @@ Still in development. [Azure Management and Governance](Azure-MgmtGov) is not ye
 * [IoT](Azure-IoT)
     * Azure IoT Hub
     * Azure IoT Edge
-* [Logical Organization of Azure](Azure-LogicalOrganization) -- TODO, reconcile or merge with [Structural Organization](Azure-MgmtGov-Organization) in Management and Governance
+* [Logical Organization of Azure](Azure-LogicalOrganization)
+    * Management Group (can be nested)
+    * Subscription
+    * Resource Group
+    * Resource
 * [Physical Implementation of Azure](Azure-PhysicalImplementation)
     * Availability Zones
     * Regions
