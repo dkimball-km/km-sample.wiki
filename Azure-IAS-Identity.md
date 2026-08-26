@@ -11,7 +11,7 @@ This is an important point for the AZ-900: one person will normally have multipl
 
 If you're a sysadmin at eBay who also shops there, for example, you use your sysadmin identity at work, and your customer identity at home.
 
-You might also have multiple identities even while at work. You might normally work in a low-privilege account, to do your ordinary tasks without risking a mistake turning catastrophic, but have the option to escalate to a high-privilege account when necessary.
+You might have multiple identities even while at work. You might normally work in a low-privilege account, to do your ordinary tasks without risking a mistake turning catastrophic, but have the option to [elevate](Azure-IAS-PrivilegedIdentityManagement) to higher privilege necessary.
 
 ## Not Every Identity is a Person
 Every user who logs into the system needs one or more identities. But many services will also have identities. So will batch jobs and other workloads, many autonomous devices (printers, for example), and connections from outside Azure: whether other parts of a [hybrid cloud](CloudPhilosophy-TypesAndEstates#hybrid-cloud) or [multi-cloud](CloudPhilosophy-TypesAndEstates#multi-cloud) [estate](CloudPhilosophy-TypesAndEstates#cloud-estates), other clouds connected to your own (including, for example, your own Salesforce or Workday [SaaS](CloudPhilosophy-TypesAndEstates#saas) estate), or any other third-party automated systems that you give permission to be there.
