@@ -25,3 +25,6 @@ Most deployment done through ARM is done through templates. Microsoft recommends
 
 ## [RBAC](Azure-IAS-IntraNetworkSecurity-RBAC) Enforcement
 In addition to creating, editing, and deleting resources, Resource Manager enforces [RBAC](Azure-IAS-IntraNetworkSecurity-RBAC) roles and permissions in the [Control Plane](Azure-MgmtGov-ControlAndDataPlanes#control-plane).
+
+## [Resource Locks](Azure-MgmtGov-ResourceManager-Locks)
+ARM's locks are tricky to work with, and have several pitfalls that the AZ-900 enjoys testing. As such, they have [their own article.](Azure-MgmtGov-ResourceManager-Locks).
