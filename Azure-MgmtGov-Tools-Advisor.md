@@ -1,12 +1,12 @@
 # Azure Advisor
-Azure Advisor is a standalone service accessible from the [Azure Portal](Azure-MgmtGov-Tools-Portal). Drawing off of information that the Azure Portal can access, including telemetry gathered or collated by [Azure Monitor](Azure-MgmtGov-Tools-Monitor), it offers recommendations for how to optimize your estate.
+Azure Advisor is a standalone service accessible from the [Azure Portal](Azure-MgmtGov-Tools-Portal). Drawing off of the same information sources that Azure Portal uses, including telemetry gathered or collated by [Azure Monitor](Azure-MgmtGov-Tools-Monitor), it offers recommendations for how to optimize your estate.
 
 It has five categories of recommendations:
 
 ## Cost Recommendations
-Ways of minimizing your expenditures on [compute](Azure-Implement-Compute) and [storage](Azure-Storage).
+Ways of minimizing your expenditures on [compute](Azure-Implement-Compute) and [storage](Azure-Storage). Common recommendations include idle or underutilized resources, ones that can be shrunk to fit their workloads, and chances to [reserve compute](CloudPhilosophy-ConsumptionBasedPricing#reservations) to process persistent workloads more consistently.
 
-As discussed in [Cost Management](Azure-MgmtGov-CostManagement), Microsoft isn't going for vendor lock-in and nickel-and-diming with Azure. The goal is to create an efficient, cheap, reliable cloud, that customers move into and stay with because they want to, not because they have no other choice.
+As discussed in [Cost Management](Azure-MgmtGov-CostManagement), Microsoft isn't going for vendor lock-in and nickel-and-diming with Azure. Their goal is to create an efficient, cheap, reliable cloud, that customers move into and stay with because they want to, not because they have no other choice.
 
 ## Security Recommendations
 Automated checks for the sort of security issues discussed in [Networking](Azure-Networking) and [IAS](Azure-IAS). These recommendations actually appear on [Defender for Cloud](Azure-IAS-Defender)'s dashboard, but that's not important for the AZ-900.
