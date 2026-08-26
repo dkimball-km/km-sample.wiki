@@ -2,12 +2,13 @@ This is my (David Kimball's) sample portfolio for technical writing and knowledg
 
 Still in development. [Azure Management and Governance](Azure-MgmtGov) is not yet written, but the following articles beneath it are complete:
 * [Control Plane and Data Plane](Azure-MgmtGov-ControlAndDataPlanes)
-* [Azure Portal](Azure-MgmtGov-Tools-Portal)
-* [Azure Monitor](Azure-MgmtGov-Tools-Monitor)
-* [Azure Advisor](Azure-MgmtGov-Tools-Advisor)
-* [Service Health](Azure-MgmtGov-Tools-ServiceHealth)
-* [Azure Arc](Azure-MgmtGov-Tools-Arc)
-* [Azure Resource Manager (ARM)](Azure-MgmtGov-ResourceManager) (Also part of Intra-Network Security)
+* [Management and Governance Tools](Azure-MgmtGov-Tools)
+    * [Azure Portal](Azure-MgmtGov-Tools-Portal)
+    * [Azure Monitor](Azure-MgmtGov-Tools-Monitor)
+    * [Azure Advisor](Azure-MgmtGov-Tools-Advisor)
+    * [Service Health](Azure-MgmtGov-Tools-ServiceHealth)
+    * [Azure Arc](Azure-MgmtGov-Tools-Arc)
+    * [Azure Resource Manager (ARM)](Azure-MgmtGov-ResourceManager) (Also part of Intra-Network Security)
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
@@ -214,7 +215,7 @@ Still in development. [Azure Management and Governance](Azure-MgmtGov) is not ye
 * [Azure Management and Governance](Azure-MgmtGov)
     * Design philosophy
     * [Control Plane and Data Plane](Azure-MgmtGov-ControlAndDataPlanes)
-    * [Management Tools](Azure-MgmtGov-Tools)
+    * [Management and Governance Tools](Azure-MgmtGov-Tools)
         * [Azure Portal](Azure-MgmtGov-Tools-Portal)
             * Resource Navigation
             * Resource Blades or Panes
