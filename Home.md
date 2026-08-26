@@ -6,7 +6,8 @@ Still in development. [Azure Management and Governance](Azure-MgmtGov) is not ye
 * [Azure Monitor](Azure-MgmtGov-Tools-Monitor)
 * [Azure Advisor](Azure-MgmtGov-Tools-Advisor)
 * [Service Health](Azure-MgmtGov-Tools-ServiceHealth)
-
+* [Azure Arc](Azure-MgmtGov-Tools-Arc)
+* [Azure Resource Manager (ARM)](Azure-MgmtGov-ResourceManager) (Also part of Intra-Network Security)
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
@@ -232,9 +233,6 @@ Still in development. [Azure Management and Governance](Azure-MgmtGov) is not ye
             * Operational Excellence
         * [Service Health](Azure-MgmtGov-Tools-ServiceHealth)
         * [Azure Arc](Azure-MgmtGov-Tools-Arc)
-            * Private cloud (on-prem), multicloud, edge
-            * Arc-enabled servers, Kubernetes, SQL
-            * Extending policy, RBAC, tagging, and monitoring across hybrid/multicloud estates
         * [Azure Resource Manager (ARM)](Azure-MgmtGov-ResourceManager) (Also part of Intra-Network Security)
             * [RBAC](Azure-IAS-IntraNetworkSecurity-RBAC) (Also part of Intra-Network Security)
         * [Administrative Tools](Azure-MgmtGov-Tools-AdminTools)
