@@ -5,6 +5,7 @@ Still in development. [Azure Management and Governance](Azure-MgmtGov) is not ye
 * [Azure Portal](Azure-MgmtGov-Tools-Portal)
 * [Azure Monitor](Azure-MgmtGov-Tools-Monitor)
 * [Azure Advisor](Azure-MgmtGov-Tools-Advisor)
+* [Service Health](Azure-MgmtGov-Tools-ServiceHealth)
 
 
 # [Cloud Philosophy](CloudPhilosophy)
@@ -230,10 +231,6 @@ Still in development. [Azure Management and Governance](Azure-MgmtGov) is not ye
             * Reliability Recommendations
             * Operational Excellence
         * [Service Health](Azure-MgmtGov-Tools-ServiceHealth)
-            * What is a Healthy or Unhealthy Service?
-            * [Service Issues](Azure-MgmtGov-Tools-ServiceHealth-Issues)
-            * [Health Advisories](Azure-MgmtGov-Tools-ServiceHealth-Advisories)
-            * [Planned Maintenance](Azure-MgmtGov-Tools-ServiceHealth-Maintenance)
         * [Azure Arc](Azure-MgmtGov-Tools-Arc)
             * Private cloud (on-prem), multicloud, edge
             * Arc-enabled servers, Kubernetes, SQL
