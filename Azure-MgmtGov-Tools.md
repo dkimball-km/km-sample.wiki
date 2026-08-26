@@ -13,10 +13,13 @@ Everything that Azure Portal does can be done elsewhere, through [command lines 
 These command-line tools and SDKs are mainly used to automate Azure tasks. Batch files and other code can easily generate command-line tasks, or make calls to SDKs. The changes are also easy to log and audit.
 
 ## Guidance
-With this tool, Azure will automatically analyze your estate, and recommend possible improvements.
+With these tools, Azure will automatically analyze your estate, recommending improvements and warning of possible hazards.
 
 ### [Azure Advisor](Azure-MgmtGov-Tools-Advisor)
 A standalone, observational service accessible from [Azure Portal](Azure-MgmtGov-Tools-Portal), which offers recommendations for optimizing your cloud estate.
+
+### [Azure Service Health](Azure-MgmtGov-Tools-ServiceHealth)
+Azure Service Health and its child products monitor the status of your cloud estate, and that of the Azure cloud itself. They have some modest UI elements, integrated with [Azure Portal](Azure-MgmtGov-Tools-Portal), but they can't make changes to your estate on their own.
 
 ## Engines
 These tools have no user interfaces of their own, but they make it possible for the above tools -- and many other parts of your estate -- to function.
@@ -34,4 +37,4 @@ It's responsible for [RBAC](Azure-IAS-IntraNetworkSecurity-RBAC) enforcement, an
 ### [Azure Arc](Azure-MgmtGov-Tools-Arc)
 Integrates Azure more closely with other parts of a [hybrid cloud](CloudPhilosophy-TypesAndEstates#hybrid-cloud) or [multicloud](CloudPhilosophy-TypesAndEstates#multi-cloud) [estate](CloudPhilosophy-TypesAndEstates#cloud-estates).
 
-Once Arc is set up and properly connected to the non-Azure parts of your estate, you can apply patches, run scripts, and enforce policies. You can see everything from a single dashboard. You can even let Azure identities make changes outside of Azure.
+Once Arc is set up and properly connected to the non-Azure parts of your estate, you can apply patches, run scripts, and enforce policies. You can see everything from a single dashboard. And, using [ARM](Azure-MgmtGov-ResourceManager), you can let Azure identities make changes outside of Azure.
