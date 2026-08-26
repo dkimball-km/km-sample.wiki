@@ -190,7 +190,7 @@ Still in development. [Azure Management and Governance](Azure-MgmtGov) is not ye
         * [Conditional Access](Azure-IAS-ConditionalAccess)
         * [RBAC](Azure-IAS-IntraNetworkSecurity-RBAC) (Also part of Management and Governance)
             * [Azure Resource Manager (ARM)](Azure-MgmtGov-ResourceManager) (Also part of Management and Governance)
-                * Resource Locks
+                * [Resource Locks](Azure-MgmtGov-ResourceManager-Locks)
                     * CanNotDelete
                     * ReadOnly
                     * See also [Azure Policy](Azure-MgmtGov-Policy)
@@ -243,6 +243,7 @@ Still in development. [Azure Management and Governance](Azure-MgmtGov) is not ye
             * [Azure Arc](Azure-MgmtGov-Tools-Arc)
             * [Azure Resource Manager (ARM)](Azure-MgmtGov-ResourceManager) (Also part of Intra-Network Security)
                 * [RBAC](Azure-IAS-IntraNetworkSecurity-RBAC) (Also part of Intra-Network Security)
+                * [Resource Locks](Azure-MgmtGov-ResourceManager-Locks)
     * [Details of budgeting compute](Azure-MgmtGov-BudgetingCompute)
     * [Details of budgeting storage](Azure-MgmtGov-BudgetingCompute)
     * [Structural Organization](Azure-MgmtGov-Organization) -- TODO, reconcile with [Logical Organization of Azure](Azure-LogicalOrganization) at the top level
@@ -267,7 +268,7 @@ Still in development. [Azure Management and Governance](Azure-MgmtGov) is not ye
         * Compliance view
         * Deny
         * DeployIfNotExists
-        * See also [Resource Locks](Azure-MgmtGov-ResourceManager#Resource-Locks) in [Resource Manager](Azure-MgmtGov-ResourceManager)
+        * See also [Resource Locks](Azure-MgmtGov-ResourceManager-Locks) in [Resource Manager](Azure-MgmtGov-ResourceManager)
 * [AI/ML](Azure-AIML)
     * Azure AI Services: Vision, Speech, Language, Search
     * Azure Machine Learning: workspaces, pipelines, compute clusters
