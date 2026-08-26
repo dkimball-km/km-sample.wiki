@@ -2,14 +2,7 @@ This is my (David Kimball's) sample portfolio for technical writing and knowledg
 
 Still in development. [Azure Management and Governance](Azure-MgmtGov) is not yet written, but the following articles beneath it are complete:
 * [Control Plane and Data Plane](Azure-MgmtGov-ControlAndDataPlanes)
-* [Management and Governance Tools](Azure-MgmtGov-Tools)
-    * [Azure Portal](Azure-MgmtGov-Tools-Portal)
-    * [Azure Monitor](Azure-MgmtGov-Tools-Monitor)
-    * [Azure Advisor](Azure-MgmtGov-Tools-Advisor)
-    * [Service Health](Azure-MgmtGov-Tools-ServiceHealth)
-    * [Azure Arc](Azure-MgmtGov-Tools-Arc)
-    * [Azure Resource Manager (ARM)](Azure-MgmtGov-ResourceManager) (Also part of Intra-Network Security)
-    * [Administrative Tools](Azure-MgmtGov-Tools-AdminTools)
+* [Management and Governance Tools](Azure-MgmtGov-Tools) and everything beneath
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
