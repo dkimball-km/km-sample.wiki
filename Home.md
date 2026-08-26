@@ -216,31 +216,38 @@ Still in development. [Azure Management and Governance](Azure-MgmtGov) is not ye
     * Design philosophy
     * [Control Plane and Data Plane](Azure-MgmtGov-ControlAndDataPlanes)
     * [Management and Governance Tools](Azure-MgmtGov-Tools)
-        * [Azure Portal](Azure-MgmtGov-Tools-Portal)
-            * Resource Navigation
-            * Resource Blades or Panes
-            * Activity Logs
-        * [Azure Monitor](Azure-MgmtGov-Tools-Monitor)
-            * Metrics
-            * Logs
-            * Alerts
-            * Application Insights
-            * Log Analytics
-            * Azure Autoscale
-        * [Azure Advisor](Azure-MgmtGov-Tools-Advisor)
-            * Cost Recommendations
-            * Security Recommendations
-            * Reliability Recommendations
-            * Operational Excellence
-        * [Service Health](Azure-MgmtGov-Tools-ServiceHealth)
-        * [Azure Arc](Azure-MgmtGov-Tools-Arc)
-        * [Azure Resource Manager (ARM)](Azure-MgmtGov-ResourceManager) (Also part of Intra-Network Security)
-            * [RBAC](Azure-IAS-IntraNetworkSecurity-RBAC) (Also part of Intra-Network Security)
-        * [Administrative Tools](Azure-MgmtGov-Tools-AdminTools)
-            * Azure Cloud Shell
-            * Azure CLI
-            * Azure PowerShell
-            * SDKs
+        * Interfaces:
+            * [Azure Portal](Azure-MgmtGov-Tools-Portal)
+                * Resource Navigation
+                * Resource Blades or Panes
+                * Activity Logs
+            * [Administrative Tools](Azure-MgmtGov-Tools-AdminTools)
+                * Azure Cloud Shell
+                * Azure CLI
+                * Azure PowerShell
+                * SDKs
+        * Guidance:
+            * [Azure Advisor](Azure-MgmtGov-Tools-Advisor)
+                * Cost Recommendations
+                * Security Recommendations
+                * Reliability Recommendations
+                * Operational Excellence
+            * [Azure Service Health](Azure-MgmtGov-Tools-ServiceHealth)
+                * Azure Status
+                * Service Health
+                * Resource Health
+                * UI Elements
+        * Engines:
+            * [Azure Monitor](Azure-MgmtGov-Tools-Monitor)
+                * Metrics
+                * Logs
+                * Alerts
+                * Application Insights
+                * Log Analytics
+                * Azure Autoscale
+            * [Azure Arc](Azure-MgmtGov-Tools-Arc)
+            * [Azure Resource Manager (ARM)](Azure-MgmtGov-ResourceManager) (Also part of Intra-Network Security)
+                * [RBAC](Azure-IAS-IntraNetworkSecurity-RBAC) (Also part of Intra-Network Security)
     * [Details of budgeting compute](Azure-MgmtGov-BudgetingCompute)
     * [Details of budgeting storage](Azure-MgmtGov-BudgetingCompute)
     * [Structural Organization](Azure-MgmtGov-Organization) -- TODO, reconcile with [Logical Organization of Azure](Azure-LogicalOrganization) at the top level
