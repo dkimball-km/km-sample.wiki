@@ -1,7 +1,7 @@
 # Role-Based Access Control (RBAC)
 Azure RBAC gives an identity one or more roles, and gives a role one or more permissions. What an identity can do, with a given resource, is limited by its permissions.
 
-Neither a phlebotomist nor a pharmacist can access the billing system. Someone doing software QA can't access production at all. Certain identities can escalate their privileges to the point where they can change anything, but they don't do so except when they need to do one particular task.
+Neither a phlebotomist nor a pharmacist can access the billing system. Someone doing software QA can't access production at all. Certain identities can [elevate their privileges](Azure-IAS-PrivilegedIdentityManagement) to the point where they can change anything, but they don't do so except when they need to do one particular task.
 
 All this follows the principle of [least-privilege access](Azure-IAS-IntraNetworkSecurity-ZeroTrust#use-least-privilege-access).
 
