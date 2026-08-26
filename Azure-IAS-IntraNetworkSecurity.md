@@ -16,7 +16,7 @@ But it was soon discovered that not everyone in a network should be free to do t
 
 If you forbade users from doing anything that they wouldn't do on purpose, you made the system safer and easier for everyone.
 
-Even sysadmins, who have to be given permission to do any possible task in the system, discovered that they were better off running as an ordinary account in normal times. They would escalate to having universal permissions -- "running as root," in Unix terms -- only briefly, to carry out particular tasks.
+Even sysadmins, who have to be given permission to do any possible task in the system, discovered that they were better off running as an ordinary account in normal times. They would [elevate themselves](Azure-IAS-PrivilegedIdentityManagement) to having universal permissions -- "running as root," in Unix terms -- only briefly, to carry out particular tasks.
 
 Intra-network security takes this idea of accounts with limited permissions, and translates it into LANs and the cloud. 
 
