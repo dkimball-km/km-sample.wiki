@@ -246,19 +246,20 @@ Still in development. [Azure Management and Governance](Azure-MgmtGov) is not ye
                 * [Resource Locks](Azure-MgmtGov-ResourceManager-Locks)
     * [Cost Management](Azure-MgmtGov-CostManagement)
         * Philosophy; not nickel-and-diming
-        * Cost Management before deployment
-            * [Pricing Calculator](Azure-MgmtGov-CostManagement-PricingCalculator) for pre-deployment
-            * [Details of budgeting compute](Azure-MgmtGov-BudgetingCompute)
-            * [Details of budgeting storage](Azure-MgmtGov-BudgetingStorage)
-        * Cost Management once deployed
+        * [Before Deployment](Azure-MgmtGov-CostManagement-BeforeDeployment)
+            * Pricing Calculator
+            * Budgeting Compute
+            * Budgeting Storage
+        * Once Deployed
             * [Cost Analysis](Azure-MgmtGov-CostManagement-Analysis)
                 * Budget alerts
                 * Credit alerts
                 * Department Spending Quota alerts
             * [Budgets](Azure-MgmtGov-CostManagement-Budgets)
-        * [Reservations](Azure-MgmtGov-CostManagement-Reservations)
-        * [Savings Plan](Azure-MgmtGov-CostManagement-SavingsPlan)
-        * [Spot Pricing](Azure-MgmtGov-CostManagement-SpotPricing)
+            * [Cost Optimizations](Azure-MgmtGov-CostManagement-Optimizations)
+                * Reservations
+                * Savings Plan
+                * Spot Pricing
     * [Tagging and Tagging Enforcement](Azure-MgmtGov-Organization-Tagging)
     * [Azure Policy](Azure-MgmtGov-Policy)
         * Policy definitions
