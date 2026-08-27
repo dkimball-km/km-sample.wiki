@@ -257,7 +257,7 @@ Still in development. [Azure Management and Governance](Azure-MgmtGov) is not ye
                 * Credit alerts
                 * Department Spending Quota alerts
             * Budgets
-            * Cost Optimizations
+            * [Cost Optimizations](Azure-MgmtGov-CostManagement-Optimizations)
                 * Reservations
                 * Savings Plan
                 * Spot Pricing
