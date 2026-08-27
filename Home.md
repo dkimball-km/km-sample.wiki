@@ -246,6 +246,7 @@ Still in development. [Azure Management and Governance](Azure-MgmtGov) is not ye
                 * [Resource Locks](Azure-MgmtGov-ResourceManager-Locks)
     * [Cost Management](Azure-MgmtGov-CostManagement)
         * Philosophy; not nickel-and-diming
+        * [Drivers of Cost](Azure-MgmtGov-CostManagement-Drivers)
         * [Before Deployment](Azure-MgmtGov-CostManagement-BeforeDeployment)
             * Pricing Calculator
             * Budgeting Compute
