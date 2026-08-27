@@ -251,13 +251,13 @@ Still in development. [Azure Management and Governance](Azure-MgmtGov) is not ye
             * Pricing Calculator
             * Budgeting Compute
             * Budgeting Storage
-        * Once Deployed
-            * [Cost Analysis](Azure-MgmtGov-CostManagement-Analysis)
+        * [Once Deployed: the Cost Management Tool](Azure-MgmtGov-CostManagement-CostMgmtTool)
+            * Cost Analysis
                 * Budget alerts
                 * Credit alerts
                 * Department Spending Quota alerts
-            * [Budgets](Azure-MgmtGov-CostManagement-Budgets)
-            * [Cost Optimizations](Azure-MgmtGov-CostManagement-Optimizations)
+            * Budgets
+            * Cost Optimizations
                 * Reservations
                 * Savings Plan
                 * Spot Pricing
