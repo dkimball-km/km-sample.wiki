@@ -12,3 +12,8 @@ Before deploying into the Azure cloud, you'll have [a variety of things to consi
 
 ## [The Cost Management Tool](Azure-MgmtGov-CostManagement-CostMgmtTool)
 Once you've created an Azure cloud estate, Microsoft provides [a module named Cost Management](Azure-MgmtGov-CostManagement-CostMgmtTool), which seeks to be for your budget what [Defender for Cloud](Azure-IAS-Defender) is for your security posture.
+
+## Other Tools
+[Azure Advisor](Azure-MgmtGov-Tools-Advisor) will surface [cost recommendations](Azure-MgmtGov-Tools-Advisor#cost-recommendations) among others.
+
+[Azure Policy](Azure-MgmtGov-Policy) enforces [budgets](Azure-MgmtGov-CostManagement-CostMgmtTool#Budgets) from the [Cost Management tool](Azure-MgmtGov-CostManagement-CostMgmtTool).
