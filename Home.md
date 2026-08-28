@@ -6,6 +6,7 @@ Still in development. [Azure Management and Governance](Azure-MgmtGov) is not ye
 * [Cost Management](Azure-MgmtGov-CostManagement)
     * [Drivers of Cost](Azure-MgmtGov-CostManagement-Drivers)
     * [Before Deployment](Azure-MgmtGov-CostManagement-BeforeDeployment)
+    * [Once Deployed: the Cost Management Tool](Azure-MgmtGov-CostManagement-CostMgmtTool)
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
