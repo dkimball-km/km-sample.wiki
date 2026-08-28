@@ -17,9 +17,7 @@ Storage accounts will charge you differently depending on the kind of data store
 A [VM-based](Azure-Implement-VMs) solution requires you to pay for OS licenses and other software licenses on the VM. Rates will differ based on number of VMs, hardware specifications for each (processor count, number of cores, RAM, etc.), the amount of attached storage, and the network interface. As with storage, your choice of [Region](Azure-PhysicalImplementation#Regions) will have an impact.
 
 ## Consumption
-Pay-as-you-go, OPEX rather than CAPEX, is the rule in clouds. If you use more compute or other resources this quarter, you pay more; if you use less, you pay less.
-
-This is explored in more detail in [Cost Analysis](Azure-MgmtGov-CostManagement-Analysis) and [Cost Optimizations](Azure-MgmtGov-CostManagement-CostOptimizations).
+[Consumption-based pricing](CloudPhilosophy-ConsumptionBasedPricing) is the rule in clouds. If you use more compute or other resources this quarter, you pay more; if you use less, you pay less. But this creates uncertainty for the cloud provider, and they compensate for that uncertainty by charging high prices. Give them firmer guarantees, and you can get various [cost optimizations](Azure-MgmtGov-CostManagement-CostOptimizations).
 
 ## Geography
 Azure infrastructure is globally distributed, but some [Regions](Azure-PhysicalImplementation) are cheaper and easier to operate in than others. Building a Region's 37th data center is a solved problem, barring lobbying against it. Building its first or second is more of an adventure.
