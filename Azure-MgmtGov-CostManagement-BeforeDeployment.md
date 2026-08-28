@@ -54,8 +54,8 @@ Design your estate on paper, and assign [tags](Azure-MgmtGov-Organization-Taggin
 
 And make sure that your [resource groups](Azure-LogicalOrganization#Resource-Groups) make sense. It's easy to see where your money's going when resources are grouped by workload or environment. If they're grouped by user or department, it'll be much harder to see what's going on.
 
-## [Using Discounts](Azure-MgmtGov-CostManagement-Optimizations)
-Plan for [cost optimizations](Azure-MgmtGov-CostManagement-Optimizations) during your paper design; don't re-engineer your estate to seek these optimizations once it's already up and running. Reservations, Savings Plans, spot pricing, and other benefits (that are outside the AZ-900's scope) can bring a great deal of benefit.
+## [Using Discounts](Azure-MgmtGov-CostManagement-CostOptimizations)
+Plan for [cost optimizations](Azure-MgmtGov-CostManagement-CostOptimizations) during your paper design; don't re-engineer your estate to seek these optimizations once it's already up and running. Reservations, Savings Plans, spot pricing, and other benefits (that are outside the AZ-900's scope) can bring a great deal of benefit.
 
 ## Pricing Calculator
 Once everything else is done, and your paper estate architecture is in place, you can use Microsoft's [Pricing Calculator](https://azure.microsoft.com/en-us/pricing/calculator/) tool to see the likely cost of your estate, in a wide range of situations.
