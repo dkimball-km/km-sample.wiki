@@ -43,6 +43,9 @@ Azure Container Instances (ACI) are the smallest and simplest kind of containeri
 You provide the Container Instance and the containerized program; the Azure cloud acts as a simple Container Runtime, as well as Container Host.
 
 This is best used for a small-scale, short-lived, or straightforward task: the sort of thing that would get a [single VM](Azure-Implement-VMs-Deployment#single-vm), instead of a [VM Scale Set](Azure-Implement-VMs-Deployment#vm-scale-sets), if you were using VMs.
+### An ACI Isn't a VM
+This said, a singular Container Instance isn't equivalent to a single VM. If you have a small burst of work to do -- a program to compile or a DevOps task to carry out -- you want a Container Instance; but if you have a small but steady task, that the estate will be plugging away at for a while, you want a singular [VM](Azure-Implement-VMs), with a [Reservation](Azure-MgmtGov-CostManagement-Optimizations#Reservation) or a [Savings Plan](Azure-MgmtGov-CostManagement-Optimizations#Savings-Plan) for cost efficiency. Container Instances can get expensive.
+
 ## Azure Container Apps (ACA)
 Azure Container Apps are a more elaborate version of Azure Container Instances; think of it as the container version of a [VM Scale Set](Azure-Implement-VMs-Deployment#vm-scale-sets). An ACA deployment runs a copy of Kubernetes under the hood, as your Container Runtime, but you can't control or reconfigure the Kubernetes deployment.
 
