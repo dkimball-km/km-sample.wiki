@@ -14,7 +14,7 @@ Cost Analysis gives you a visual overview of your cloud estate's costs, and lets
 
 Common tasks are spotting a spend increase after a new deployment, identifying idle resources in non-production subscriptions, and checking that [tagging](Azure-MgmtGov-Organization-Tagging) and budgeting are working as intended.
 
-It can forecast future spending, show actual versus amortized costs (important for [reservations](Azure-MgmtGov-CostManagement-Optimizations#Reservations)), and export data to [storage](Azure-StorageTypes) for long-term analysis.
+It can forecast future spending, show actual versus amortized costs (important for [reservations](Azure-MgmtGov-CostManagement-CostOptimizations#Reservations)), and export data to [storage](Azure-StorageTypes) for long-term analysis.
 
 ### Tagging
 Azure's [tags](Azure-MgmtGov-Organization-Tagging) have a major role in tracking your estate's budget and expenditures. Cost Management is dependent on them, and makes it easy to go over to the [Azure Portal](Azure-MgmtGov-Tools-Portal) and apply or edit them.
