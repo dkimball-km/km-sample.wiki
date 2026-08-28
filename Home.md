@@ -3,6 +3,9 @@ This is my (David Kimball's) sample portfolio for technical writing and knowledg
 Still in development. [Azure Management and Governance](Azure-MgmtGov) is not yet written, but the following articles beneath it are complete:
 * [Control Plane and Data Plane](Azure-MgmtGov-ControlAndDataPlanes)
 * [Management and Governance Tools](Azure-MgmtGov-Tools) and everything beneath
+* [Cost Management](Azure-MgmtGov-CostManagement)
+    * [Drivers of Cost](Azure-MgmtGov-CostManagement-Drivers)
+    * [Before Deployment](Azure-MgmtGov-CostManagement-BeforeDeployment)
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
