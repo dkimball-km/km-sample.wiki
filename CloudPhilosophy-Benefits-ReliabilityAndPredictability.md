@@ -41,7 +41,7 @@ Adding extra compute gets expensive; cost predictability seeks to make sure that
 Subtasks of maintaining cost predictability include:
 * Creating and using [Reservations](Azure-MgmtGov-CostManagement-Reservations) and [Savings Plans](Azure-MgmtGov-CostManagement-SavingsPlan)
 * Tracking cloud-resource use in real time, with [Azure Monitor](Azure-MgmtGov-Tools-Monitor) and [Azure Portal](Azure-MgmtGov-Tools-Portal).
-* Monitoring resources and patterns of using them, to make sure they're being used efficiently, using [Azure Monitor](Azure-MgmtGov-Tools-Monitor) and a number of other tools: [Azure Advisor](Azure-MgmtGov-Tools-Advisor), [Azure Arc](Azure-MgmtGov-Tools-Arc), the pre-deployment [Pricing Calculator](Azure-MgmtGov-CostManagement-PricingCalculator), and [Cost Management](Azure-MgmtGov-CostManagement).
+* Monitoring resources and patterns of using them, to make sure they're being used efficiently, using [Azure Monitor](Azure-MgmtGov-Tools-Monitor) and a number of other tools: [Azure Advisor](Azure-MgmtGov-Tools-Advisor), [Azure Arc](Azure-MgmtGov-Tools-Arc), the pre-deployment [Pricing Calculator](Azure-MgmtGov-CostManagement-BeforeDeployment#pricing-calculator), and [Cost Management](Azure-MgmtGov-CostManagement).
 * Applying data analytics, with [Azure Monitor](Azure-MgmtGov-Tools-Monitor) and sometimes [Azure Databricks](Azure-AIML#Databricks), to find other optimizations that can be made.
 
 [Tagging](Azure-MgmtGov-Organization-Tagging) your compute resources allows you to see which teams and projects are consuming more or less compute. It's a vital part of predicting and controlling costs.
