@@ -32,12 +32,21 @@ An endpoint entirely within your VNet, invisible from outside. Both your own res
 
 Private endpoints automatically integrate with private [DNS](Azure-Networking-DNS) zones, which are outside the scope of the AZ-900, but are often used in large cloud estates.
 
+### Private Endpoints and [Cost Management](Azure-MgmtGov-CostManagement)
+When you write data to a private endpoint in one [VNet](Azure-Networking-VNets), and read it out in another, Azure knows that this data is going to stay on its [network backbone](Azure-Networking#azures-network-backbone).
+
+Because of that, saving data to a private endpoint in a given [Region](Azure-PhysicalImplementation#Regions), and reading it out from another private endpoint in the same Region, is free.
+
+Transmitting data from one Region to another this way -- writing it to a private endpoint in the first Region, and reading it out of another in the second Region -- is much cheaper than sending the data as ordinary network traffic, because you're giving Azure a very hard guarantee that this data really is going to stay on the backbone.
+
+Sending data to public endpoints, though, is charged at Azure's ordinary network-traffic rates.
+
 # Service or Private Endpoints?
-Creating a private endpoint creates a bit of management overhead, creating one more thing that can go wrong in your cloud estate. But using a service endpoint means that you're sending traffic out of your VNet. Only along the Azure [network backbone](Azure-PhysicalImplementation#Network-Backbone), not out into the public Internet; and it's encrypted traffic, not unencrypted -- but the traffic is still moving; it's still there.
+Creating a private endpoint creates a bit of management overhead, creating one more thing that can go wrong in your cloud estate. But using a service endpoint means that you're sending traffic out of your VNet. Only along the Azure [network backbone](Azure-PhysicalImplementation#Network-Backbone), not out into the public Internet; and it's encrypted traffic, not unencrypted -- but the traffic is still moving; it's still there. And it's not as cheap as communicating through private endpoints would be.
 
-If you're using sufficiently sensitive data -- especially if you're already using a [Zero Trust architecture](Azure-IAS-ZeroTrust) and/or affected by meaningful regulatory compliance -- you should use a private endpoint.
+If you're using sufficiently sensitive data -- especially if you're already using a [Zero Trust architecture](Azure-IAS-ZeroTrust) and/or affected by meaningful regulatory compliance -- you should use a private endpoint. You should also use private endpoints if you're going to be sending out a lot of data, especially if it will cross [Region](Azure-PhysicalImplementation#Regions) boundaries.
 
-Otherwise, a Service Endpoint is a defensible choice too. Service Endpoints still have strict [security](Azure-IAS), and data moving between you and them is still quite private and still encrypted; your data is unlikely to leak or be hacked.
+But if you're not moving all that much data, and compliance isn't that much of an issue, a Service Endpoint is a defensible choice. Service Endpoints still have strict [security](Azure-IAS), and data moving between you and them is still quite private and still encrypted; your data is unlikely to leak or be hacked. And a Private Endpoint can be misconfigured in ways that a Service Endpoint can't.
 
 Service endpoints are also an older solution than Private, so you're likely to see them in well-established Azure estates.
 
