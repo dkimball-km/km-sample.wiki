@@ -23,6 +23,9 @@ Still in development. [Azure Management and Governance](Azure-MgmtGov) is not ye
         * SaaS
 * [Shared Responsibility Model](CloudPhilosophy-SharedResponsibility)
 * [Consumption-Based Pricing Model](CloudPhilosophy-ConsumptionBasedPricing)
+    * Reservations
+    * Savings Plan
+    * Spot Pricing
 * [Benefits](CloudPhilosophy-Benefits)
     * [High Availability and Scalability](CloudPhilosophy-Benefits-HighAvailabilityAndScalability)
     * [Reliability and Predictability](CloudPhilosophy-Benefits-ReliabilityAndPredictability) (including the High Availability / Reliability distinction)
@@ -262,7 +265,7 @@ Still in development. [Azure Management and Governance](Azure-MgmtGov) is not ye
                 * Credit alerts
                 * Department Spending Quota alerts
             * Budgets
-            * [Cost Optimizations](Azure-MgmtGov-CostManagement-Optimizations)
+            * [Consumption-Based Pricing Model](CloudPhilosophy-ConsumptionBasedPricing)
                 * Reservations
                 * Savings Plan
                 * Spot Pricing
