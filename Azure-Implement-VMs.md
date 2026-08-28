@@ -28,6 +28,9 @@ Azure cloud-native compute lives in what it thinks are Windows and Linux environ
 ### Third-Party Legacy Software
 If your software, even fully modernized, needs some piece of legacy software (including old versions of Oracle or SAP), you need a VM in which to run it. It may be that the VM has only a narrow task, and most of your work is done in cloud-native compute; but you still need a VM.
 
+### Small, Slow, Steady Work
+[Containers](Azure-Implement-Native-Containers) can get expensive, if there's a job you need to do that will be running for a while. As noted [in that article](Azure-Implement-Native-Containers#an-aci-isnt-a-vm), it's sometimes more cost-efficient to use a VM.
+
 ### Hybrid Clouds and Data Center Extension
 If you have data centers and you're comfortable with keeping and maintaining them, you can set up a hybrid cloud, where you handle baseline load and send workloads out to Azure when demand is high. This is most often done with VMs, so that you can seamlessly use the same software in your own data centers and in the Azure cloud.
 
