@@ -69,4 +69,5 @@ Hot, cool, and cold access tiers can be set up at the account level, although Az
 
 Hot-tier storage has a very high SLA, very low latency -- and a price to match. Cool and Cold tiers are progressively cheaper, higher-latency, and lower-SLA. Archive tier is the cheapest of all, and its latency is an hour or more. It has no SLA, since the data is offline; but archived data is extremely durable, and the Archive tier specializes in long-term retention.
 
+## Storage Lifecycle Management
 It's possible to set up lifecycle management rules to delete blobs in hot, cold, or cool storage, or even in archived storage. You can likewise create policies to transition them from one storage to another after some number of days, or when some other criterion is met.
