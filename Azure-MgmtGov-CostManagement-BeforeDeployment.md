@@ -61,3 +61,5 @@ Plan for [cost optimizations](Azure-MgmtGov-CostManagement-Optimizations) during
 Once everything else is done, and your paper estate architecture is in place, you can use Microsoft's [Pricing Calculator](https://azure.microsoft.com/en-us/pricing/calculator/) tool to see the likely cost of your estate, in a wide range of situations.
 
 But don't start here! You're not looking to get a certain amount of hardware and see what you can do with it; you want to first find the tasks your organization needs to perform, and then look for the least hardware that can accomplish these tasks. Starting with Pricing Calculator puts the cart before the horse.
+
+You can also use the Pricing Calculator once you're in production, if you want more details on what [Microsoft Cost Management](Azure-MgmtGov-CostManagement-CostMgmtTool) and the [Azure Advisor](Azure-MgmtGov-Tools-Advisor#cost-recommendations) are telling you.
