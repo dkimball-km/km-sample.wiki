@@ -42,5 +42,5 @@ Budgets can be set up to trigger automated actions by your estate's [Management 
 
 Logic Apps are a full (if lightweight) programming language, so you can make a budget event trigger whatever behavior or behaviors you want; if you wanted a budget overrun to launch a game of Tetris, you could do that. More to the point, you could shut down certain non-production activities at 80% of total budget, or send a pager notification at 95%.
 
-## [Cost Optimizations](Azure-MgmtGov-CostManagement-Operations)
-There are three categories of cost optimization tested on the AZ-900. They're discussed in [their own article](Azure-MgmtGov-CostManagement-Operations).
+## [Cost Optimizations](CloudPhilosophy-ConsumptionBasedPricing)
+There are three categories of cost optimization tested on the AZ-900. They're discussed in [their own article](CloudPhilosophy-ConsumptionBasedPricing), which you've already seen if you've been reading this wiki in order.
