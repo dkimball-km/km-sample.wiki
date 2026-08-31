@@ -267,11 +267,13 @@ Still in development. [Azure Management and Governance](Azure-MgmtGov) is not ye
                 * Spot Pricing
     * [Tagging and Tagging Enforcement](Azure-MgmtGov-Organization-Tagging)
     * [Azure Policy](Azure-MgmtGov-Policy)
-        * Policy definitions
+        * Policy Definition
+            * Trigger
+            * Condition
+	    * Action
         * Initiatives
-        * Compliance view
-        * Deny
-        * DeployIfNotExists
+        * Compliance View
+        * Policy and [RBAC](Azure-IAS-IntraNetworkSecurity-RBAC)
         * [Resource Locks](Azure-MgmtGov-ResourceManager-Locks) in [Resource Manager](Azure-MgmtGov-ResourceManager)
 * [AI/ML](Azure-AIML)
     * Azure AI Services: Vision, Speech, Language, Search
