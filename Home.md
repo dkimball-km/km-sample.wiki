@@ -221,6 +221,7 @@ Still in development. [Azure Management and Governance](Azure-MgmtGov) is not ye
                 * Azure CLI
                 * Azure PowerShell
                 * SDKs
+                * REST APIs
             * [Azure Mobile App](Azure-MgmtGov-Tools-MobileApp)
         * Guidance:
             * [Azure Advisor](Azure-MgmtGov-Tools-Advisor)
