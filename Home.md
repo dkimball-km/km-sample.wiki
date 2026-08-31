@@ -4,6 +4,7 @@ Still in development. [Azure Management and Governance](Azure-MgmtGov) is not ye
 * [Control Plane and Data Plane](Azure-MgmtGov-ControlAndDataPlanes)
 * [Management and Governance Tools](Azure-MgmtGov-Tools) and everything beneath
 * [Cost Management](Azure-MgmtGov-CostManagement) and everything beneath
+* [Tagging and Tagging Enforcement](Azure-MgmtGov-Organization-Tagging)
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
