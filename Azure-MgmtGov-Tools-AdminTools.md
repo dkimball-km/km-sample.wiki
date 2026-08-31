@@ -30,3 +30,6 @@ These allow you to write code to directly interact with your cloud estate, makin
 The Azure SDKs allow you to make changes in both the control and data planes. They should be used with caution, but if you wanted to write your own [Azure Portal](Azure-MgmtGov-Tools-Portal), you could.
 
 The resulting hand-written Portal wouldn't be implemented in quite the same way that Azure implements itself, but it would be close, and it could be made fully feature-equivalent if you cared to take the time. (Under the hood, Azure primarily uses [ARM](Azure-MgmtGov-ResourceManager) API calls.)
+
+## REST APIs
+Azure provides standard REST-based HTTP APIs for the same Azure tasks that the control plane and the SDKs can carry out. This doesn't have to mean much, and it won't mean much for a non-programmer. Just be assured that Azure code can carry out tasks without having to generate and run command-line prompts.
