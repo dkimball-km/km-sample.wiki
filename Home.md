@@ -1,10 +1,6 @@
 This is my (David Kimball's) sample portfolio for technical writing and knowledge management. It describes the Azure cloud at the level of the AZ-900, and is based on the notes that let me pass the AZ-900 through independent self-study, without prior experience in Azure.
 
-Still in development. [Azure Management and Governance](Azure-MgmtGov) is not yet written, but the following articles beneath it are complete:
-* [Control Plane and Data Plane](Azure-MgmtGov-ControlAndDataPlanes)
-* [Management and Governance Tools](Azure-MgmtGov-Tools) and everything beneath
-* [Cost Management](Azure-MgmtGov-CostManagement) and everything beneath
-* [Tagging and Tagging Enforcement](Azure-MgmtGov-Organization-Tagging)
+Complete through [Azure Management and Governance](Azure-MgmtGov), and all subjects beneath.
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
