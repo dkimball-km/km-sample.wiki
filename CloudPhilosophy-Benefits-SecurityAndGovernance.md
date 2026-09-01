@@ -27,7 +27,7 @@ In Azure, [Microsoft Defender for Cloud](Azure-IAS-Defender) and Microsoft Senti
 Azure's DDOS protection is always on, for all public [endpoints](Azure-Networking-Endpoints). A higher level of DDOS protection is available if desired.
 
 ## Network Robustness
-Network robustness is a property of the Azure cloud as a whole, rather than any particular service within it. Much of it comes from the cloud's physical architecture: the locations of its data centers, the routes of its fiber-optic cables, the way in which the Azure network backbone is isolated, both physically and through software, from the wider Internet.
+Network robustness is a property of the Azure cloud as a whole, rather than any particular service within it. Much of it comes from the cloud's physical architecture: the locations of its data centers, the routes of its fiber-optic cables, the way in which the Azure [network backbone](Azure-PhysicalImplementation#Network-Backbone) is isolated, both physically and through software, from the wider Internet.
 
 And it's tremendously valuable. The cloud markets itself as constantly changing in response to a volatile world, but what it really provides is a stable, robust, reliable platform.
 
