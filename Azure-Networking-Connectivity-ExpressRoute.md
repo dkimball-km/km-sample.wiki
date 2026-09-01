@@ -19,7 +19,7 @@ Azure offers three types of peering location:
 ### Colocation Facilities
 The most expensive choice, requiring the highest capital investment, but also the highest-bandwidth and most secure.
 
-A colocation facility is one of three kinds of "peering location." ExpressRoute traffic always enters the Azure network at a peering location, but can go to any Azure [Region](Azure-PhysicalImplementation#Region) from there.
+A colocation facility is one of three kinds of "peering location." ExpressRoute traffic always enters the Azure network at a peering location, but can go to any Azure [Region](Azure-PhysicalImplementation#Regions) from there.
 
 ### Carrier Hotels
 Carrier hotels are colocation facilities where equipment, space, and bandwidth can be rented even on a small scale or a short term. The customer owns the equipment or leases it from a third party; the facility provides power and cooling.
@@ -48,13 +48,13 @@ ExpressRoute connection types are:
 ExpressRoute includes three levels of service:
 
 ### Local
-ExpressRoute-speed access only to the nearest [Region](Azure-PhysicalImplementation#Region).
+ExpressRoute-speed access only to the nearest [Region](Azure-PhysicalImplementation#Regions).
 
 ### Standard
-ExpressRoute-speed access to every [Region](Azure-PhysicalImplementation#Region) in your [Geopolitical Region](Azure-PhysicalImplementation#geopolitical-regions).
+ExpressRoute-speed access to every [Region](Azure-PhysicalImplementation#Regions) in your [Geopolitical Region](Azure-PhysicalImplementation#geopolitical-regions).
 
 ### Premium
-ExpressRoute-speed access to every [Region](Azure-PhysicalImplementation#Region) in the Azure cloud, along with higher [route limits](Azure-Networking-Connectivity-ExpressRoute#Route-Limits).
+ExpressRoute-speed access to every [Region](Azure-PhysicalImplementation#Regions) in the Azure cloud, along with higher [route limits](Azure-Networking-Connectivity-ExpressRoute#Route-Limits).
 
 # Circuits
 Circuits are the ExpressRoute connections between your data center and the Azure cloud.
@@ -66,11 +66,11 @@ They're capped by your [route limits](Azure-Networking-Connectivity-ExpressRoute
 The term "circuit" is within the scope of the AZ-900, but the details of circuits are not.
 
 # ExpressRoute and Regions
-An ExpressRoute connection is tied to a peering location in a [geopolitical region](Azure-PhysicalImplementation#Geopolitical-Region) (US, EU, Asia-Pacific, etc.).
+An ExpressRoute connection is tied to a peering location in a [geopolitical region](Azure-PhysicalImplementation#Geopolitical-Regions) (US, EU, Asia-Pacific, etc.).
 
-In all ExpressRoute [Levels of Service](Azure-Networking-Connectivity-ExpressRoute#Levels-of-Service), you can connect to all [Azure Regions](Azure-PhysicalImplementation#Region) in that [geopolitical region](Azure-PhysicalImplementation#Geopolitical-Region) at ExpressRoute speeds.
+In all ExpressRoute [Levels of Service](Azure-Networking-Connectivity-ExpressRoute#Levels-of-Service), you can connect to all [Azure Regions](Azure-PhysicalImplementation#Regions) in that [geopolitical region](Azure-PhysicalImplementation#Geopolitical-Regions) at ExpressRoute speeds.
 
-Your connections outside that [geopolitical region](Azure-PhysicalImplementation#Geopolitical-Region) will be slower, but will still exist. All [Azure Regions](Azure-PhysicalImplementation#Region) can communicate with all other [Azure Regions](Azure-PhysicalImplementation#Region), although not as quickly when ExpressRoute isn't in use.
+Your connections outside that [geopolitical region](Azure-PhysicalImplementation#Geopolitical-Regions) will be slower, but will still exist. All [Azure Regions](Azure-PhysicalImplementation#Regions) can communicate with all other [Azure Regions](Azure-PhysicalImplementation#Regions), although not as quickly when ExpressRoute isn't in use.
 
 ## Global Reach
 ExpressRoute Global Reach lets you connect your own sites to each other over the ExpressRoute backbone, even across continents. It's optional, and not necessary for intra-Azure communications.
