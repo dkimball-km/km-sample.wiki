@@ -61,9 +61,11 @@ Microsoft's renewables projects are generally not colocated with data centers, a
 The Azure cloud's data centers are connected through a private fiber-optic network, isolated from the Internet as a whole: the Azure Network Backbone.
 
 ## Deploying a Resource
-When deploying a Resource in Azure, it will most often have a region, and will often need to be deployed to the same region as its Resource Group. Once a Resource has been created, its Region is an immutable characteristic. It can be moved to other Resource Groups, and even to Resource Groups in other Subscriptions -- but only if they share its Region. (But it's generally quite easy to duplicate a Resource in another Region and close the original, if you need this.)
+When deploying a Resource in Azure, it will most often have a region. Most of the time, you can deploy it to any Region, whatever the Region of its Resource Group might be; but sometimes it will have to be deployed to the same Region as its Resource Group, or to the same Region as another Resource in its group. (VMs might have to be deployed into their VNet's region, for example.)
 
-The Resource Group, in turn, has a Region of its own, and its parent Subscription doesn't. The Resource Group's Region is just used to store its metadata, although, again, it also constrains its Resources.
+Once a Resource has been created, its Region is an immutable characteristic. But it can be moved to other Resource Groups, and even to Resource Groups in other Subscriptions, regardless of Region.
+
+The Resource Group has a Region of its own, and its parent Subscription doesn't. The Resource Group's Region is just used to store its metadata.
 
 ## The Visualized Network
 https://datacenters.microsoft.com/globe/explore/ is worth visiting, to see the Azure network on a physical map. See if you can spot the Via Agrippa, from Marseille to Lyons to northern France, or the Union Pacific route to the US West Coast. The Azure network might look surprisingly maritime; when it needs to go from one rich and politically-aligned region to another, it generally goes to sea. It transits the Suez Canal and the Straits of Malacca, although not the Panama Canal.
