@@ -24,3 +24,10 @@ This administrative benefit was the original reason microservices were developed
 
 ## Microservices and Azure
 Azure's [containerized](Azure-Implement-Containers) compute options, [Azure Container App](Azure-Implement-Native-Containers-ACA) and [Kubernetes](Azure-Implement-Native-Containers-AKS), are designed for microservice-based software architecture. Each microservice runs in its own containers, scaling independently, and can be deployed without affecting others.
+
+## Stylistic Note
+This wiki will routinely refer to "Azure services and your microservices," or to "your microservices" in general.
+
+This isn't meant to disparage the code you create, or to imply that they're lesser than what Azure offers. Without your microservices, your business wouldn't be able to function!
+
+But it is meant as a nudge. When designing a greenfield cloud estate, you should design it as microservices. When you're modernizing existing code, factoring it out into microservices should be an early priority.
