@@ -1,6 +1,6 @@
 This is my (David Kimball's) sample portfolio for technical writing and knowledge management. It describes the Azure cloud at the level of the AZ-900, and is based on the notes that let me pass the AZ-900 through independent self-study, without prior experience in Azure.
 
-Complete through [Azure Management and Governance](Azure-MgmtGov), and all subjects beneath.
+Complete through [AI/ML](Azure-AIML).
 
 # [Cloud Philosophy](CloudPhilosophy)
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
@@ -272,11 +272,6 @@ Complete through [Azure Management and Governance](Azure-MgmtGov), and all subje
         * Policy and [RBAC](Azure-IAS-IntraNetworkSecurity-RBAC)
         * [Resource Locks](Azure-MgmtGov-ResourceManager-Locks) in [Resource Manager](Azure-MgmtGov-ResourceManager)
 * [AI/ML](Azure-AIML)
-    * Azure AI Services: Vision, Speech, Language, Search
-    * Azure Machine Learning: workspaces, pipelines, compute clusters
-    * Azure Databricks: collaborative analytics
-    * Azure Synapse Analytics: big data, warehousing
-    * Integration with [Azure Monitor](Azure-MgmtGov-Tools-Monitor) and other internal use
 * [IoT](Azure-IoT)
     * Azure IoT Hub
     * Azure IoT Edge
