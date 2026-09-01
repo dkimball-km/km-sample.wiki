@@ -17,4 +17,4 @@ Azure also provides tools to help you achieve the most efficient deployment you 
 One of Azure's underlying management and governance tools is tagging. By themselves, tags do nothing; but [Azure Policy](Azure-MgmtGov-Policy) looks to tags to tell it what to do, and other services ([including ones you write!](Azure-Implement-Architectures)) can do the same.
 
 ## [Azure Policy](Azure-MgmtGov-Policy)
-A powerful rule-enforcement engine, closely associated with tagging but capable of doing almost anything. Azure Policy is complex and powerful enough that it can be a career, but you only need to know the basics for the AZ-900.
+A powerful rule-enforcement engine, closely associated with tagging but capable of doing almost anything. Azure Policy is complex and powerful enough that it can be a career in its own right, but you only need to know the basics for the AZ-900.
