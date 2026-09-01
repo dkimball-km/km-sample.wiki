@@ -51,7 +51,7 @@ ExpressRoute includes three levels of service:
 ExpressRoute-speed access only to the nearest [Region](Azure-PhysicalImplementation#Region).
 
 ### Standard
-ExpressRoute-speed access to every [Region](Azure-PhysicalImplementation#Region) in your [Geopolitical Region](Azure-PhysicalImplementation#Geopolitical-Region).
+ExpressRoute-speed access to every [Region](Azure-PhysicalImplementation#Region) in your [Geopolitical Region](Azure-PhysicalImplementation#geopolitical-regions).
 
 ### Premium
 ExpressRoute-speed access to every [Region](Azure-PhysicalImplementation#Region) in the Azure cloud, along with higher [route limits](Azure-Networking-Connectivity-ExpressRoute#Route-Limits).
