@@ -19,11 +19,11 @@ Data parallelism is a single task, the analysis of a single large quantity of da
 ## Implementation in Azure
 Parallelism, operations on the Internet, and the cloud are highly synergistic, so Azure offers a very wide range of parallelism options:
 
-[Azure VM Scale Sets](Azure-Implement-VMSS), [Azure VMWare Solutions](Azure-Implement-AVS), [Azure Container Apps](Azure-Implement-Native-Containers-ACA), [Azure Kubernetes Services](Azure-Implement-Native-Containers-AKS), [Functions](Azure-Implement-Native-Functions), and [Azure App Services](Azure-Implement-Native-AppServices) all offer solutions for parallelism.
+[Azure VM Scale Sets](Azure-Implement-VMs-Deployment#vm-scale-sets), [Azure VMWare Solutions](Azure-Implement-AVS), [Azure Container Apps](Azure-Implement-Native-Containers-ACA), [Azure Kubernetes Services](Azure-Implement-Native-Containers-AKS), [Functions](Azure-Implement-Native-Functions), and [Azure App Services](Azure-Implement-Native-AppServices) all offer solutions for parallelism.
 
 For a simple e-commerce site, developed as a greenfield application (meaning one with no existing software base to incorporate or modernize), expecting only modest traffic, [Azure App Services](Azure-Implement-Native-AppServices) is probably the best choice. If the site flourishes, it wlll probably become necessary to rework it in terms of [Functions](Azure-Implement-Native-Functions) or [Kubernetes](Azure-Implement-Native-Containers-AKS).
 
-For an application doing scientific computing, or other GPU-heavy or HPC-native tasks, [virtual machines](Azure-Implement-VMs) are the only possible choice; [VM Scale Sets](Azre-Implement-VMSS) are suitable for straightforward tasks, but the more complex and robust [Azure VMWare Solutions](Azure-Implement-AVS) might be necessary.
+For an application doing scientific computing, or other GPU-heavy or HPC-native tasks, [virtual machines](Azure-Implement-VMs) are the only possible choice; [VM Scale Sets](Azure-Implement-VMs-Deployment#vm-scale-sets) are suitable for straightforward tasks, but the more complex and robust [Azure VMWare Solutions](Azure-Implement-AVS) might be necessary.
 
 ### Horizontal Scaling
 As a rule, Azure implements parallelism not by vertical scaling (which scales up one [compute resource](Azure-Implement-Compute)), but by horizontal scaling, which creates as many parallel compute resources as are needed. Azure's various dispatchers -- load balancers, queues, schedulers -- distribute work across these parallel resources.
