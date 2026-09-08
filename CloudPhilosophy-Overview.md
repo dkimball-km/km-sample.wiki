@@ -7,9 +7,9 @@ When using cloud services, the computer itself is _almost_ a dumb terminal. But 
 
 # How is it Structured?
 There are three modes of cloud computing:
-* [IaaS](CloudPhilosophy-ServiceTypes-IaaS), Infrastructure as a Service, roughly like hiring temp workers
-* [PaaS](CloudPhilosophy-ServiceTypes-PaaS), Platform as a Service, a bit like hiring a whole team of specialists at once
-* [SaaS](CloudPhilosophy-ServiceTypes-SaaS), Software as a Service, which lets you contract out software in the same way that you contract out the cafeteria or the janitors. SaaS is not reliably achievable, but can save an organization a great deal of trouble.
+* [IaaS](CloudPhilosophy-TypesAndEstates#iaas), Infrastructure as a Service, roughly like hiring temp workers
+* [PaaS](CloudPhilosophy-TypesAndEstates#paas), Platform as a Service, a bit like hiring a whole team of specialists at once
+* [SaaS](CloudPhilosophy-TypesAndEstates#saas), Software as a Service, which lets you contract out software in the same way that you contract out the cafeteria or the janitors. SaaS is not reliably achievable, but can save an organization a great deal of trouble.
 
 # What are its Benefits?
 First and foremost: the ability to rent more [compute](Azure-Implement-Compute) when you need it, and release it when you no longer do.
