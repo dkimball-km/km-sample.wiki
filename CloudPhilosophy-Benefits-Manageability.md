@@ -67,7 +67,7 @@ Azure provides:
 
 Azure CLI and Azure PowerShell can both be run locally by installing "az" modules for their respective parent shells; or they can be run through Azure Cloud Shell.
 
-Additionally, [Logic Apps](Azure-Implement-LogicApps), [Functions](Azure-Implement-Native-Functions), and Automation Accounts can be set up to monitor your cloud estate, react to events in it, and so automatically make changes that you'd otherwise have to make manually with one of these tools.
+Additionally, [Logic Apps](Azure-Integration-LogicApps), [Functions](Azure-Implement-Native-Functions), and Automation Accounts can be set up to monitor your cloud estate, react to events in it, and so automatically make changes that you'd otherwise have to make manually with one of these tools.
 
 # Who Handles Manageability?
 There's generally a dedicated team responsible for these tasks, called DevOps or SRE (Site Reliability Engineering). They will often build scripts, batchfiles, and simple software, using CLI and API management tools.
