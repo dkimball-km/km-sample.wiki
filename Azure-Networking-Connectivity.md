@@ -60,5 +60,5 @@ Site-to-site [VPNs](Azure-Networking-Connectivity-VPNs) connect your on-premises
 
 [Azure VPNs](Azure-Networking-Connectivity-VPNs) are discussed at more length in [their own article](Azure-Networking-Connectivity-VPNs).
 
-## [Azure ExpressRoute](Azure-Networking-ExpressRoute)
-ExpressRoute is discussed in [its own article](Azure-Networking-ExpressRoute).
+## [Azure ExpressRoute](Azure-Networking-Connectivity-ExpressRoute)
+ExpressRoute is discussed in [its own article](Azure-Networking-Connectivity-ExpressRoute).
