@@ -19,7 +19,7 @@ Data parallelism is a single task, the analysis of a single large quantity of da
 ## Implementation in Azure
 Parallelism, operations on the Internet, and the cloud are highly synergistic, so Azure offers a very wide range of parallelism options:
 
-[Azure VM Scale Sets](Azure-Implement-VMs-Deployment#vm-scale-sets), [Azure VMWare Solutions](Azure-Implement-AVS), [Azure Container Apps](Azure-Implement-Native-Containers-ACA), [Azure Kubernetes Services](Azure-Implement-Native-Containers#azure-kubernetes-services-aks), [Functions](Azure-Implement-Native-Functions), and [Azure App Services](Azure-Implement-Native#azure-web-apps-app-services) all offer solutions for parallelism.
+[Azure VM Scale Sets](Azure-Implement-VMs-Deployment#vm-scale-sets), [Azure VMWare Solutions](Azure-Implement-AVS), [Azure Container Apps](Azure-Implement-Native-Containers#azure-container-apps-aca), [Azure Kubernetes Services](Azure-Implement-Native-Containers#azure-kubernetes-services-aks), [Functions](Azure-Implement-Native-Functions), and [Azure App Services](Azure-Implement-Native#azure-web-apps-app-services) all offer solutions for parallelism.
 
 For a simple e-commerce site, developed as a greenfield application (meaning one with no existing software base to incorporate or modernize), expecting only modest traffic, [Azure App Services](Azure-Implement-Native#azure-web-apps-app-services) is probably the best choice. If the site flourishes, it will probably become necessary to rework it in terms of [Functions](Azure-Implement-Native-Functions) or [Kubernetes](Azure-Implement-Native-Containers-AKS).
 
