@@ -8,7 +8,7 @@ Azure provides the following types of storage:
 * [Disks](Azure-StorageTypes-Disks), usable by [Azure VMs](Azure-Implement-VMs) and [databases](Azure-StorageTypes-Databases), offering better performance than Blobs but charging higher prices
 * [Files](Azure-StorageTypes-Files), read and written by [native compute services](Azure-Implement-Native), and potentially by [Azure VMs](Azure-Implement-VMs) with the right network settings
     * Files are good for [lift-and-shift conversions](Azure-Implement-LiftShift), a cheap-and-cheerful sort of [integration](Azure-Integration), and compatibility with [SMB](https://en.wikipedia.org/wiki/Server_Message_Block) and [NFS](https://en.wikipedia.org/wiki/Network_File_System) for networking. But they are to [databases](Azure-StorageTypes-Databases) what [VMs](Azure-Implement-VMs) are to [native compute](Azure-Implement-Native). When a database can be used instead, it should be.
-* [Storage Queues](Azure-Storage-Queues), which primarily provide a messaging store for [integration](Azure-Integration).
+* [Storage Queues](Azure-StorageTypes-Queues), which primarily provide a messaging store for [integration](Azure-Integration).
     * Storage Queues are not to be confused with [Service Bus queues](Azure-Integration-ServiceBus#Queues), a subdomain of [Integration](Azure-Integration)
 * [Databases](Azure-StorageTypes-Databases), a familiar gold standard of structured storage; Azure provides a variety of database types
 
