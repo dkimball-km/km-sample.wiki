@@ -48,7 +48,7 @@ As such, Event Grid is routinely used as an industrial control component, managi
 ### Implementing Azure in Azure
 Event Grid is used extensively under the hood, in Azure's internal implementation.
 
-When some property of a cloud estate changes -- [a VM is created or destroyed](Azure-Implement-VMs-Deployment#vm-scale-sets), a [blob](Azure-StorageTypes-Blobs) is uploaded, a [Key Vault](Azure-IAS-Encrpyt-KeyManagement#KeyVault) secret changes, when any of countless other things happen -- Azure's internal Event Grid sends out updates to many other Azure services in your estate, and to parts of the Azure cloud taken as a whole.
+When some property of a cloud estate changes -- [a VM is created or destroyed](Azure-Implement-VMs-Deployment#vm-scale-sets), a [blob](Azure-StorageTypes-Blobs) is uploaded, a [Key Vault](Azure-IAS-Encrypt-KeyManagement#KeyVault) secret changes, when any of countless other things happen -- Azure's internal Event Grid sends out updates to many other Azure services in your estate, and to parts of the Azure cloud taken as a whole.
 
 This is Event Grid's original use case. It was created for Microsoft's internal use first; then, it was made available to customers, and turned out to have other applications.
 
