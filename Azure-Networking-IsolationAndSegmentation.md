@@ -11,7 +11,7 @@ When a legitimate user has logged in to one VNet or [subnet](Azure-Networking-Su
 And so, like most aspects of [Azure security](Azure-IAS), Isolation and Segmentation creates a tradeoff between security and usability. The optimal Isolation and Segmentation design is one where each subnet contains what a given category of [identities](Azure-IAS-Identity#what-is-and-isnt-an-identity) need to do their jobs, and neither more nor less than that.
 
 ## Implementing Isolation and Segmentation
-Azure allows you to create multiple [virtual networks (VNets)](Azure-Networking-VNet) isolated from each other, and one or more [subnets](Azure-Networking-Subnets) within each. Each VNet has its own private IP address range.
+Azure allows you to create multiple [virtual networks (VNets)](Azure-Networking-VNets) isolated from each other, and one or more [subnets](Azure-Networking-Subnets) within each. Each VNet has its own private IP address range.
 
 [Network Security Groups](Azure-Networking-Filtering#network-security-groups) can help to implement Isolation and Segmentation, by limiting access when multiple areas of work need to share a subnet.
 
