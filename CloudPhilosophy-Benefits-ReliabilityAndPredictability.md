@@ -39,7 +39,7 @@ In theory, you could load-balance across clouds in a multicloud architecture, bu
 Adding extra compute gets expensive; cost predictability seeks to make sure that your cloud estate's expenditures stay within bounds. [Cost Management](Azure-MgmtGov-CostManagement) is an extensive subject in Azure, but Microsoft is on its customers' team here; the Azure cloud's philosophy is to make money by providing a quality service, rather than by nickle-and-diming.
 
 Subtasks of maintaining cost predictability include:
-* Creating and using [Reservations](Azure-MgmtGov-CostManagement-Reservations) and [Savings Plans](Azure-MgmtGov-CostManagement-SavingsPlan)
+* Creating and using [Reservations](Azure-MgmtGov-CostManagement-CostOptimizations#Reservations) and [Savings Plans](Azure-MgmtGov-CostManagement-CostOptimizations#savings-plans)
 * Tracking cloud-resource use in real time, with [Azure Monitor](Azure-MgmtGov-Tools-Monitor) and [Azure Portal](Azure-MgmtGov-Tools-Portal).
 * Monitoring resources and patterns of using them, to make sure they're being used efficiently, using [Azure Monitor](Azure-MgmtGov-Tools-Monitor) and a number of other tools: [Azure Advisor](Azure-MgmtGov-Tools-Advisor), [Azure Arc](Azure-MgmtGov-Tools-Arc), the pre-deployment [Pricing Calculator](Azure-MgmtGov-CostManagement-BeforeDeployment#pricing-calculator), and [Cost Management](Azure-MgmtGov-CostManagement).
 * Applying data analytics, with [Azure Monitor](Azure-MgmtGov-Tools-Monitor) and sometimes [Azure Databricks](Azure-AIML#Databricks), to find other optimizations that can be made.
