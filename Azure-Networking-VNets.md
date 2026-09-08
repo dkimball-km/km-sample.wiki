@@ -8,7 +8,7 @@ Nor will everything in your cloud estate will go into a single VNet. Resources i
 And a small, simple cloud estate might not need a VNet at all.
 
 ## NICs
-When you add/provision a resource in a VNet -- whether it's a [VM](Azure-Implement-VMs), a [storage service](Azure-Implement-StorageTypes), a [virtual appliance](Azure-Networking-Filtering#Network-Virtual-Appliances), an [endpoint](Azure-Networking-Endpoints), or anything else -- it's given a NIC, a Network Interface Controller. In older-style networking, this would have been [a physical card](https://en.wikipedia.org/wiki/Network_interface_controller) with a unique address. In the Azure cloud, it's just a unique address.
+When you add/provision a resource in a VNet -- whether it's a [VM](Azure-Implement-VMs), a [storage service](Azure-StorageTypes), a [virtual appliance](Azure-Networking-Filtering#Network-Virtual-Appliances), an [endpoint](Azure-Networking-Endpoints), or anything else -- it's given a NIC, a Network Interface Controller. In older-style networking, this would have been [a physical card](https://en.wikipedia.org/wiki/Network_interface_controller) with a unique address. In the Azure cloud, it's just a unique address.
 
 But without the NIC, the resource can't be part of the network.
 
