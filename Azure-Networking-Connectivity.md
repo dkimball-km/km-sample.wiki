@@ -22,7 +22,7 @@ Address spaces between the two connected VNets must not overlap. Their subnets r
 
 Network traffic among peered Azure VNets travels purely on the Azure [network backbone](Azure-PhysicalImplementation#Network-Backbone), never entering the public Internet.
 
-VNets in different [Subscription](Azure-LogicalOrganization#Subscriptions) can be peered, if they share an [ActiveDirectory](Azure-IAS-Identity-AD) tenant. (A "tenant" is roughly an account; it contains an organization's users, groups, roles, subscriptions, policies, and the rest.)
+VNets in different [Subscription](Azure-LogicalOrganization#Subscriptions) can be peered, if they share an [ActiveDirectory](Azure-IAS-IdentityTools-AD) tenant. (A "tenant" is roughly an account; it contains an organization's users, groups, roles, subscriptions, policies, and the rest.)
 
 ## VPN-to-VPN and [Routing](Azure-Networking-Routing)
 Peered VNets handle [routing](Azure-Networking-Routing) under the hood. The calculations still have to be done, but Azure's software handles the task without further intervention on your part. This contrasts with [hybrid connectivity](Azure-Networking-Connectivity#Hybrid-Connectivity), which requires you to configure [routing](Azure-Networking-Routing).
