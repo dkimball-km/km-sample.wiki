@@ -23,7 +23,7 @@ This wiki is complete as of 8/31/26, with all pages in place.
     * [Security and Governance](CloudPhilosophy-Benefits-SecurityAndGovernance)
     * [Manageability](CloudPhilosophy-Benefits-Manageability) (including Governance-Manageability distinction)
 
-# [The Azure Cloud](Azure)
+# The Azure Cloud
 * [How to Implement an Application?](Azure-Implement)
     * [Recommended Architectures](Azure-Implement-Architectures)
         * [Stateless Coding](Azure-Implement-Architectures-Stateless)
