@@ -78,7 +78,7 @@ If you're a young organization doing greenfield development, not facing regulato
 
 Likewise, after a successful lift-and-shift into the cloud, most organizations are better off refactoring over time, moving parts of their solution out of VMs and into more Azure-friendly idioms.
 
-The tradeoffs among VMs and other compute options are discussed in the dedicated [Tradeoffs](Azure-Implement-Tradeoffs) article.
+But VMs aren't simply an obsolete solution, and [containers](Azure-Implement-Native-Containers) aren't simply a newer, better one. For a sense of how they fit together, see the discussion of [right-sizing compute](Azure-MgmtGov-CostManagement-BeforeDeployment#right-sizing-compute) in [Cost Management Before Deployment](Azure-MgmtGov-CostManagement-BeforeDeployment).
 
 # Configuring VMs
 ## Size Families
