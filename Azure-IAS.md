@@ -18,7 +18,7 @@ The first step of IAS is restricting how much an unknown, outside actor can do i
 Correct [API Management](Azure-Networking-Performance-APIManagement) is very important here, because a poorly-secured API, or one that can do more than it should within the system, is a very common attack vector.
 
 ### [Encryption and Key Management](Azure-IAS-Encrypt)
-To secure your network or do anything else, you need secrets that an attacker can't acquire. You create and preserve these secrets with [Encryption and Key Management](Azure-IAS-Encrypt), ideally with the [Azure Key Vault](Azure-IAS-Encrpyt-KeyManagement#KeyVault) or managed by Microsoft itself.
+To secure your network or do anything else, you need secrets that an attacker can't acquire. You create and preserve these secrets with [Encryption and Key Management](Azure-IAS-Encrypt), ideally with the [Azure Key Vault](Azure-IAS-Encrypt-KeyManagement#KeyVault) or managed by Microsoft itself.
 
 Encryption is foundational for all of the other aspects of IAS: securing your network perimeter, managing identities, doing intra-network security, and operating Defender for Cloud. But the AZ-900 training materials only introduce it once they've introduced a use case for it, and this wiki follows their lead.
 
