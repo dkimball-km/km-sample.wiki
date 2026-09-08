@@ -11,7 +11,7 @@ A website might be split into three microservices: Front End, Back End, and Stor
 Microservices are structurally well-suited to [statelessness](Azure-Implement-Architectures-Stateless). If your system is already passing messages from one microservice to another, it's more natural to also receive state as a similar sort of message, and to send back changes to state as a message in turn.
 
 ### Containerization
-Each individual microservice can be run in a [container](Azure-Implement-Containers), whether in a dedicated [Azure Container App](Azure-Implement-Native-Containers-ACA) or as part of a [Kubernetes](Azure-Implement-Native-Containers-AKS) deployment.
+Each individual microservice can be run in a [container](Azure-Implement-Native-Containers), whether in a dedicated [Azure Container App](Azure-Implement-Native-Containers-ACA) or as part of a [Kubernetes](Azure-Implement-Native-Containers-AKS) deployment.
 
 When one part of the application starts facing heavy load, new instances of its containerized microservice can be deployed, without needing to deploy more copies of the other microservices that aren't presently under load.
 
@@ -23,7 +23,7 @@ When microservices are in use, each team in the company can release software upd
 This administrative benefit was the original reason microservices were developed, and it remains a very important advantage, especially in large organizations. But microservices turned out to offer substantial software benefits as well.
 
 ## Microservices and Azure
-Azure's [containerized](Azure-Implement-Containers) compute options, [Azure Container App](Azure-Implement-Native-Containers-ACA) and [Kubernetes](Azure-Implement-Native-Containers-AKS), are designed for microservice-based software architecture. Each microservice runs in its own containers, scaling independently, and can be deployed without affecting others.
+Azure's [containerized](Azure-Implement-Native-Containers) compute options, [Azure Container App](Azure-Implement-Native-Containers-ACA) and [Kubernetes](Azure-Implement-Native-Containers-AKS), are designed for microservice-based software architecture. Each microservice runs in its own containers, scaling independently, and can be deployed without affecting others.
 
 ## Stylistic Note
 This wiki will routinely refer to "Azure services and your microservices," or to "your microservices" in general.
