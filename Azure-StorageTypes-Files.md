@@ -48,7 +48,7 @@ Azure Files offer two performance tiers:
 When you need very high performance, use [Disks](Azure-StorageTypes-Disks) instead, which offer a much deeper bench of low-latency, high-performance, increasingly expensive tiers.
 
 ## Authentication
-Azure Files use Azure's standard authentication tools, [EntraID](Azure-IAS-Identity-EntraID) (which in turn supports Kerberos) and [ActiveDirectory](Azure-IAS-IdentityTools-AD). This lets Files integrate seamlessly with the rest of your cloud estate.
+Azure Files use Azure's standard authentication tools, [EntraID](Azure-IAS-IdentityTools-EntraID) (which in turn supports Kerberos) and [ActiveDirectory](Azure-IAS-IdentityTools-AD). This lets Files integrate seamlessly with the rest of your cloud estate.
 
 ## Permissions
 Azure Files support Microsoft-standard NTFS ACLs (Access Control Lists). As with authentication, there's nothing groundbreaking here. Azure Files are meant to integrate seamlessly, and to support known-good tools.
