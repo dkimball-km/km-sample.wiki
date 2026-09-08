@@ -41,7 +41,7 @@ Azure's tools for health monitoring and Compute Instance replacement include:
 * [Azure Monitor](Azure-MgmtGov-Tools-Monitor)
     * Monitors platform-level resource utilization by default
     * Can be configured to monitor Compute Instances or receive alerts from Azure Service Health
-* [VM Scale Sets](Azure-Implement-VMSS)
+* [VM Scale Sets](Azure-Implement-VMs-Deployment#vm-scale-sets)
 * [Azure VMWare Solution (AVS)](Azure-Implement-AVS)
 * [Azure Autoscale](Azure-MgmtGov-Tools-Monitor#azure-autoscale)
 * [Load Balancer](Azure-Networking-Performance-LoadBalancer) (which sends out health probes)
