@@ -112,7 +112,7 @@ Complete control over software makes it easy to make mistakes, especially fallin
 
 Testing and development -- such as bug replication on different OSes, or seeing differences in behavior from one OS or configuration to the next.
 
-Legacy applications that can't be [containerized](Azure-Implement-Containers), and can't be affordably modernized
+Legacy applications that can't be [containerized](Azure-Implement-Native-Containers), and can't be affordably modernized
 
 Situations that need custom networking
 
