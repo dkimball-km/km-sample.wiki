@@ -19,7 +19,7 @@ Azure Virtual Desktop can run multiple users' sessions in a shared [Virtual Mach
 And when using the Azure Virtual Desktop in a purely Azure cloud estate, data never leaves the Azure cloud.
 
 # Security Management
-Everything here is regulated by [EntraID](Azure-IAS-Identity-EntraID), the Azure cloud's standard identity-management software.
+Everything here is regulated by [EntraID](Azure-IAS-IdentityTools-EntraID), the Azure cloud's standard identity-management software.
 
 # Implementation
 This is not on the AZ-900. But if you're curious:
