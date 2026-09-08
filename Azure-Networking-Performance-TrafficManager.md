@@ -14,7 +14,7 @@ Cloud estates with Traffic Manager will normally also use [Load Balancer](Azure-
 Like [Load Balancer](Azure-Networking-Performance-LoadBalancer), Traffic Manager uses [health probes](Azure-MgmtGov-Tools-ServiceHealth#Health-Probes) to make sure that a routing destination is responsive and can accept more work. It doesn't send traffic to a [Region](Azure-PhysicalImplementation#Regions) that's currently unresponsive.
 
 ## Routing Destinations
-Traffic Manager will very often route to an instance of [Application Gateway](Azure-Networking-Performance-ApplicationGateway); these two services are very synergistic. But it can also route to an instance of [Load Balancer](Azure-Networking-Performance-LoadBalancer); or directly to any [network endpoint](Azure-Networking-Endpoint); or even to another instance of Traffic Manager.
+Traffic Manager will very often route to an instance of [Application Gateway](Azure-Networking-Performance-ApplicationGateway); these two services are very synergistic. But it can also route to an instance of [Load Balancer](Azure-Networking-Performance-LoadBalancer); or directly to any [network endpoint](Azure-Networking-Endpoints); or even to another instance of Traffic Manager.
 
 ## Ways of Getting Traffic Manager
 Add it to your [cloud estate](CloudPhilosophy-TypesAndEstates#cloud-estates) as a service.
