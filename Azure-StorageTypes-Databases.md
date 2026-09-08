@@ -1,5 +1,5 @@
 # Databases
-Databases provide structured storage, which might be as simple as "everything is a key with a value" or might be much more complex. All forms of database trade flexibility for performance, limiting what can be written into them, but looking it up quickly. When you want one particular record out of a large number of them, a database is a faster, more efficient way to get this record than searching through a file -- whether in a [fileshare](Azure-StorageType-Files) or in [blob storage](Azure-StorageTypes-Blobs) -- would be.
+Databases provide structured storage, which might be as simple as "everything is a key with a value" or might be much more complex. All forms of database trade flexibility for performance, limiting what can be written into them, but looking it up quickly. When you want one particular record out of a large number of them, a database is a faster, more efficient way to get this record than searching through a file -- whether in a [fileshare](Azure-StorageTypes-Files) or in [blob storage](Azure-StorageTypes-Blobs) -- would be.
 
 Azure provides many kinds of databases, but the AZ-900 focuses on three kinds, which between them can handle most situations. Arranged from simplest to most complex, these are:
 
