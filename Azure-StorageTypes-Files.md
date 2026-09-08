@@ -21,7 +21,7 @@ Azure Files can directly replace Windows file serves, departmental shared drives
 
 Azure Files also have a major role in cloud migrations, since you can replace fileshares from an existing on-prem network with Azure fileshares 1:1.
 
-Azure Files are used behind the scenes in [Azure Virtual Desktop](Azure-IAS-VirtualDesktop), allowing users to have roaming profiles and home directories.
+Azure Files are used behind the scenes in [Azure Virtual Desktop](Azure-Implement-VirtualDesktop), allowing users to have roaming profiles and home directories.
 
 They can share files across platforms. SMB is Windows, NFS is Linux, and Azure's fileshares support both protocols at once.
 
