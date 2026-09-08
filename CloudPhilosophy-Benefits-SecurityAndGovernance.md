@@ -46,7 +46,7 @@ Sub-tasks include finding drift and misconfigurations, detecting suspicious acti
 
 Regulatory compliance, discussed just below, is typically implemented through the Auditing and Remediation sub-task. Enforcing compliance regulations, and proving that they're being enforced, are vital tasks for any organization with compliance rules to be followed.
 
-[Activity Logs](Azure-MgmtGov-Tools-Portal-ActivityLogs) in [Azure Portal](Azure-MgmtGov-Tools-Portal) are the most important tool for Auditing and Remediation, but [Microsoft Defender for Cloud](Azure-IAS-Defender) provides auditing information as well.
+[Activity Logs](Azure-MgmtGov-Tools-Portal#activity-logs) in [Azure Portal](Azure-MgmtGov-Tools-Portal) are the most important tool for Auditing and Remediation, but [Microsoft Defender for Cloud](Azure-IAS-Defender) provides auditing information as well.
 
 Azure also allows auditing of several [storage service types](Azure-StorageTypes), but this is a separate concern from security-related auditing.
 
