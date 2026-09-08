@@ -45,7 +45,7 @@ Each Azure VNet belongs to one and only one [Subscription](Azure-LogicalOrganiza
 
 It's common to configure hybrid connectivity purely within Azure, so that the [VNets](Azure-Networking-VNets) of different [Subscriptions](Azure-LogicalOrganization#Subscriptions) can talk to each other. If suitable [routing](Azure-Networking-Routing) is configured, the connection is transparent; it's as if all of the VNets are integrated into a single network.
 
-This said, if two VNets in different [Subscriptions](Azure-LogicalOrganization#Subscriptions) share an [ActiveDirectory](Azure-IAS-Identity-AD) tenant, they can use [VNet Peering](Azure-Networking-Connectivity#VNet-Peering) instead. (A "tenant" is roughly an account; it contains an organization's users, groups, roles, subscriptions, policies, and the rest.)
+This said, if two VNets in different [Subscriptions](Azure-LogicalOrganization#Subscriptions) share an [ActiveDirectory](Azure-IAS-IdentityTools-AD) tenant, they can use [VNet Peering](Azure-Networking-Connectivity#VNet-Peering) instead. (A "tenant" is roughly an account; it contains an organization's users, groups, roles, subscriptions, policies, and the rest.)
 
 # Ways of Connecting
 There are three ways of connecting VNets to the wider world:
