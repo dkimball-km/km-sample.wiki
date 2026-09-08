@@ -19,6 +19,6 @@ Azure provides [private endpoints](Azure-Networking-Endpoints#private-endpoint) 
 
 Azure also provides the older [service endpoints](Azure-Networking-Endpoints#service-endpoint). These allow multiple subnets to access the same resource over HTTPS; the network traffic leaves your cloud estate, but it stays on the Azure backbone rather than going out into the public Internet. You'll see a lot of service endpoints in the wild, and while slightly less secure than private ones, they remain very secure.
 
-[Storage resources](Azure-StorageTypes) almost always support private and service endpoints, but some other services support them too: [Functions](Azure-Implement-Native-Functions) and [Key Vault](Azure-IAS-Encrpyt-KeyManagement#KeyVault), for example.
+[Storage resources](Azure-StorageTypes) almost always support private and service endpoints, but some other services support them too: [Functions](Azure-Implement-Native-Functions) and [Key Vault](Azure-IAS-Encrypt-KeyManagement#KeyVault), for example.
 
 If an Azure service has a (virtual) [NIC](Azure-Networking-VNets#nics), that NIC exists within one and only one VNet. Most [compute](Azure-Implement-Compute) resources, like [VMs](Azure-Implement-VMs), [VM Scale Sets](Azure-Implement-VMs-Deployment#vm-scale-sets), [AKS Nodes](Azure-Implement-Native-Containers#azure-kubernetes-services-aks), and [App Service Environments](Azure-Implement-Native#azure-web-apps-app-services), have NICs.
