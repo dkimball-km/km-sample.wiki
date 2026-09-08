@@ -36,7 +36,7 @@ When you create a [public endpoints](Azure-Networking-Endpoints#public-endpoint)
 As such, a public endpoint from any subnet is accessible to all subnets. So is a restricted endpoint, if its allowlist/whitelist includes the other subnet's IP range.
 
 ## Subnets and Network Security Groups
-Azure's [Network Security Groups (NSGs)](Azure-Network-Filtering#Network-Security-Groups) operate at the level of subnets.
+Azure's [Network Security Groups (NSGs)](Azure-Networking-Filtering#Network-Security-Groups) operate at the level of subnets.
 
 ## Subnets and Routing
 As touched on above, [routing network traffic](Azure-Networking-Routing) is done at the Subnet level. Each subnet can be given a custom route table, directing traffic to specific [NICs](Azure-Networking-VNets#nics) within it, to outside destinations with [public](Azure-Networking-Endpoints#public-endpoint) or [restricted](Azure-Networking-Endpoints#restricted-endpoint) endpoints that it can address, to on-prem servers in a [hybrid cloud](CloudPhilosophy-TypesAndEstates#hybrid-cloud), or to other clouds in a [multi-cloud](CloudPhilosophy-TypesAndEstates#multi-cloud) estate.
