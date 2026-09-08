@@ -20,7 +20,7 @@ Data in the Azure cloud is always encrypted when stored on disk ([Encrypted At R
 
 Access to endpoints is controlled by [SAS tokens](Azure-IAS-SecuringIDs-AuthMethods#SAS-tokens) and [AD identity](Azure-IAS-SecuringIDs-AuthMethods#AD-Identity).
 
-Endpoints, whether storage or other, can be exposed globally, or made private (accessible only within a particular [Virtual Network](Azure-Implement-VNets)), or given intermediate levels of access. For more details, see [Endpoints](Azure-Networking-Endpoints) in [Networking](Azure-Networking).
+Endpoints, whether storage or other, can be exposed globally, or made private (accessible only within a particular [Virtual Network](Azure-Networking-VNets)), or given intermediate levels of access. For more details, see [Endpoints](Azure-Networking-Endpoints) in [Networking](Azure-Networking).
 
 ## Advantages
 Use of HTTPS for endpoints makes storage easier to scale, while preserving high performance.
