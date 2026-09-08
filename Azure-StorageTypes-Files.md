@@ -32,7 +32,7 @@ And they're used in all the ways that a standard fileshare is used. For example:
 * Storing application binaries, furnishing DLLs, plugins, and modules to whichever compute resources need to read them.
 
 # When Not to Use
-Azure offers many ways to structure data, presenting and caching it in various ways, enforcing [tagging](Azure-MgmtGov-Organization-Tagging) and [compliance](Azure-MgmtGov-Policy-Compliance), enforcing schemas and lifecycles, automatically categorizing and archiving data. It also offers fileshares.
+Azure offers many ways to structure data, presenting and caching it in various ways, enforcing [tagging](Azure-MgmtGov-Organization-Tagging) and [compliance](Azure-MgmtGov-Policy#compliance-view), enforcing schemas and lifecycles, automatically categorizing and archiving data. It also offers fileshares.
 
 Files have a place in an Azure system, but if you use them as your primary storage mechanism, you're leaving a lot of possibilities on the table. Files can make a good intermediate target in a [lift-and-shift](Azure-Implement-LiftShift) migration, but the ultimate target for most data should be [Blob Storage](Azure-StorageTypes-Blobs) or [databases](Azure-StorageTypes-Databases).
 
