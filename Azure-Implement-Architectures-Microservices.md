@@ -11,7 +11,7 @@ A website might be split into three microservices: Front End, Back End, and Stor
 Microservices are structurally well-suited to [statelessness](Azure-Implement-Architectures-Stateless). If your system is already passing messages from one microservice to another, it's more natural to also receive state as a similar sort of message, and to send back changes to state as a message in turn.
 
 ### Containerization
-Each individual microservice can be run in a [container](Azure-Implement-Native-Containers), whether in a dedicated [Azure Container App](Azure-Implement-Native-Containers-ACA) or as part of a [Kubernetes](Azure-Implement-Native-Containers#azure-kubernetes-services-aks) deployment.
+Each individual microservice can be run in a [container](Azure-Implement-Native-Containers), whether in a dedicated [Azure Container App](Azure-Implement-Native-Containers#azure-container-apps-aca) or as part of a [Kubernetes](Azure-Implement-Native-Containers#azure-kubernetes-services-aks) deployment.
 
 When one part of the application starts facing heavy load, new instances of its containerized microservice can be deployed, without needing to deploy more copies of the other microservices that aren't presently under load.
 
