@@ -1,5 +1,5 @@
 # Compute
-"Compute" or "compute resources" means the processing power used to run code. Compute resources include [virtual machines](Azure-Implement-VMs), [containers](Azure-Implement-Containers), [serverless functions](Azure-Implement-Native-Functions), [workflows](Azure-Implement-Native-LogicApps), and anything else that executes code on your behalf.
+"Compute" or "compute resources" means the processing power used to run code. Compute resources include [virtual machines](Azure-Implement-VMs), [containers](Azure-Implement-Containers), [serverless functions](Azure-Implement-Native-Functions), [workflows](Azure-Integration-LogicApps), and anything else that executes code on your behalf.
 
 Compute requires active CPU or GPU time. This is energy-intensive; and not only that, you can't simply take an amount of electricity and turn it into compute. You also need a CPU or GPU: one of the few kinds of device in the world that are built to tolerances so fine that the positions of individual atoms matter.
 
