@@ -13,7 +13,7 @@ Of this service, Azure Status -- which reports on the general status of the Azur
 A public dashboard that reports on the health of the Azure Cloud as a whole.
 
 ### Service Health (subservice)
-A dashboard that conveys information at the [Subscription](Azure-LogicalOrganization#Subscription) level. What outages are affecting the [Region(s)](Azure-PhysicalOrganization#Region) in which this Subscription operates? What planned maintenance is coming up? What security advisories are active?
+A dashboard that conveys information at the [Subscription](Azure-LogicalOrganization#Subscription) level. What outages are affecting the [Region(s)](Azure-PhysicalImplementation#Region) in which this Subscription operates? What planned maintenance is coming up? What security advisories are active?
 
 Service Health can generate alerts, which appear in the [Azure Portal](Azure-MgmtGov-Tools-Portal).
 
