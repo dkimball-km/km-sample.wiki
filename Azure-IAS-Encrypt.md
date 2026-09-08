@@ -27,7 +27,7 @@ When you're using an Azure [storage service](Azure-StorageTypes), data is always
 
 But if you use your own database, running it on a [VM](Azure-Implement-VMs), encryption is only present if you enable it.
 
-Encryption at rest is extremely strongly recommended, as part of [defense in depth](Azure-IAS-NetworkSecurity-DefenseInDepth).
+Encryption at rest is extremely strongly recommended, as part of [defense in depth](Azure-IAS-IntraNetworkSecurity-DefenseInDepth).
 
 ## Encryption In Transit
 This is when data is being sent over [any network](Azure-Networking), whether within a [subnet](Azure-Networking-Subnets), or out of the Azure cloud into another part of a [hybrid](CloudPhilosophy-TypesAndEstates#hybrid-cloud) or [multi-cloud](CloudPhilosophy-TypesAndEstates#multi-cloud) [estate](CloudPhilosophy-TypesAndEstates#cloud-estates), or into or out of your cloud entirely.
