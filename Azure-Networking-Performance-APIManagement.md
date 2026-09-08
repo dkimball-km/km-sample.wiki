@@ -22,12 +22,12 @@ The following three subjects are out of scope for the AZ-900... mostly. But you 
 ### API Keys
 These are authentication credentials, which the outside system obtains and saves. When an API call is made, it presents its key, which the API Gateway inspects and accepts or rejects. These keys prove that the outside system has a right to use this particular API call.
 
-API Gateway also tracks its own API keys, for cases where your cloud estate calls a third-party API. These keys are normally stored in your estate's [Azure Key Vault](Azure-IAS-Encrpyt-KeyManagement#KeyVault).
+API Gateway also tracks its own API keys, for cases where your cloud estate calls a third-party API. These keys are normally stored in your estate's [Azure Key Vault](Azure-IAS-Encrypt-KeyManagement#KeyVault).
 
 ### JWT (JSON Web Tokens)
 These identity tokens confirm that the outside system is what it claims to be; they're part of [OAuth authentication](Azure-IAS-SecuringIDs-AuthMethods#OAuth). A call from an outside system must present a correct JWT credential before it can even attempt to present an API key.
 
-When calling an outside system, API Gateway gets a [JSON web token (JWT)](https://en.wikipedia.org/wiki/JSON_Web_Token) for your estate's [Key Vault](Azure-IAS-Encrpyt-KeyManagement#KeyVault) to prove its [OAuth credentials](Azure-IAS-SecuringIDs-AuthMethods#OAuth), and presents it as part of the API request.
+When calling an outside system, API Gateway gets a [JSON web token (JWT)](https://en.wikipedia.org/wiki/JSON_Web_Token) for your estate's [Key Vault](Azure-IAS-Encrypt-KeyManagement#KeyVault) to prove its [OAuth credentials](Azure-IAS-SecuringIDs-AuthMethods#OAuth), and presents it as part of the API request.
 
 ### Rate Limiting
 As a further security measure, and as a performance measure as well, the API Gateway limits how many API requests a given outside system can make in a given amount of time. This is called Rate Limiting.
