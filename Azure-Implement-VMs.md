@@ -71,7 +71,7 @@ HPC has many performance constraints not present even in ordinary GPU workloads;
 #### Regulatory Compliance
 Sometimes regulations will require data to never leave the borders of a particular country; or will require it to always be encrypted. Azure provides dedicated regulatory-compliance VMs, which, together with suitable choices for your [storage options](Azure-StorageTypes), can ensure that you'll meet these regulations.
 
-Azure provides software-level awareness of many compliance regimes, together with a [compliance view](Azure-MgmtGov-Policy-Compliance) in the [Azure Policy](Azure-MgmtGov-Policy) management package.
+Azure provides software-level awareness of many compliance regimes, together with a [compliance view](Azure-MgmtGov-Policy#compliance-view) in the [Azure Policy](Azure-MgmtGov-Policy) management package.
 
 ## When Not to Use VMs
 If you're a young organization doing greenfield development, not facing regulatory requirements, without any particular quantity of legacy code, VMs are the wrong solution, except for specialized tasks that only they can do. You're better off with a PaaS solution, designing for microservices or a serverless architecture from day one.
