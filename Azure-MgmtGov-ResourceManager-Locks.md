@@ -6,7 +6,7 @@ Both locks only take effect at the [control plane](Azure-MgmtGov-ControlAndDataP
 ## Effects of Locks
 When you apply a lock, it affects the operation of parent entities in the same [resource group](Azure-LogicalOrganization#Resource-Group) and further up the hierarchy. What this means in practice is that if any Resource in a Resource Group has a Delete or Read-only lock, you can't delete the Resource Group.
 
-You can still cancel a [Subscription](Azure-Azure-LogicalOrganization#Subscription) if resources under it are locked, but if you do, the resources under it will be deactivated rather than deleted immediately. They'll only be deleted after a waiting period.
+You can still cancel a [Subscription](Azure-LogicalOrganization#Subscription) if resources under it are locked, but if you do, the resources under it will be deactivated rather than deleted immediately. They'll only be deleted after a waiting period.
 
 ## Types of Locks
 ### Delete
