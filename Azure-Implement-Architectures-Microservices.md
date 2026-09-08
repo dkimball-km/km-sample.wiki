@@ -23,7 +23,7 @@ When microservices are in use, each team in the company can release software upd
 This administrative benefit was the original reason microservices were developed, and it remains a very important advantage, especially in large organizations. But microservices turned out to offer substantial software benefits as well.
 
 ## Microservices and Azure
-Azure's [containerized](Azure-Implement-Native-Containers) compute options, [Azure Container App](Azure-Implement-Native-Containers-ACA) and [Kubernetes](Azure-Implement-Native-Containers#azure-kubernetes-services-aks), are designed for microservice-based software architecture. Each microservice runs in its own containers, scaling independently, and can be deployed without affecting others.
+Azure's [containerized](Azure-Implement-Native-Containers) compute options, [Azure Container App](Azure-Implement-Native-Containers#azure-container-apps-aca) and [Kubernetes](Azure-Implement-Native-Containers#azure-kubernetes-services-aks), are designed for microservice-based software architecture. Each microservice runs in its own containers, scaling independently, and can be deployed without affecting others.
 
 ## Stylistic Note
 This wiki will routinely refer to "Azure services and your microservices," or to "your microservices" in general.
