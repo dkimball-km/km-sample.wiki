@@ -36,7 +36,7 @@ Azure services communicating across the estate boundary (or from your Azure part
 
 But this encryption isn't universal. Traffic that originates with one of your [microservices](Azure-Implement-Architectures-Microservices), or with one of your custom [APIs](Azure-Networking-Performance-APIManagement#what-are-apis), is not encrypted unless you encrypt it. And it's normally wise to do so, when crossing estate boundaries.
 
-Traffic within a [VNet](Azure-Networking-VNet) is not encrypted in transit by default, but encryption can be enabled.
+Traffic within a [VNet](Azure-Networking-VNets) is not encrypted in transit by default, but encryption can be enabled.
 
 Microsoft also provides other functionality to encrypt data being sent into or out from the Azure cloud, but this is outside the scope of the AZ-900.
 
