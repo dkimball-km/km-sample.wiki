@@ -5,7 +5,7 @@ Compute requires active CPU or GPU time. This is energy-intensive; and not only 
 
 Because of this, compute is expensive, whether it's purchased from a cloud provider, or generated onsite by a server your organization owns. Storage and networking can be scaled easily, with simpler devices built to looser tolerances. Compute can't be.
 
-And because of this, cloud architecture focuses on reducing the amount of compute needed to perform a given task. Azure's [Functions](Azure-Implement-Native-Functions), [Azure Logic Apps](Azure-Implement-Native-LogicApps), and [Spot VM pricing](CloudPhilosophy-ConsumptionBasedPricing#spot-vms) are all ways of using compute more efficiently.
+And because of this, cloud architecture focuses on reducing the amount of compute needed to perform a given task. Azure's [Functions](Azure-Implement-Native-Functions), [Azure Logic Apps](Azure-Integration-LogicApps), and [Spot VM pricing](CloudPhilosophy-ConsumptionBasedPricing#spot-vms) are all ways of using compute more efficiently.
 
 ## How is Compute Quantified?
 Workloads are the pieces of work that your compute carries out. When the task is completed, the workload ends -- although some workloads intentionally run indefinitely. (And others run indefinitely by mistake, but Azure offers [tools to catch that](CloudPhilosophy-Benefits-Manageability#monitoring-health-of-compute-instances).)
