@@ -2,7 +2,7 @@ This is my (David Kimball's) sample portfolio for technical writing and knowledg
 
 This wiki is complete as of 8/31/26, with all pages in place.
 
-# [Cloud Philosophy](CloudPhilosophy)
+# Cloud Philosophy
 * [Why and What is the Cloud?](CloudPhilosophy-Overview) 
     * [History of the Cloud](CloudPhilosophy-Overview-History)
 * [Cloud Deployment Models, Service Models, and Estates](CloudPhilosophy-TypesAndEstates)
