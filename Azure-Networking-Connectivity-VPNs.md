@@ -25,7 +25,7 @@ In all three cases, you can have any number of connections.
 Azure VPNs can authenticate by four methods:
 * Pre-shared keys (PSK), common for site-to-site connections
 * Certificates, common for point-to-site
-* [Azure AD authentication](Azure-IAS-Identity-AD), again common for point-to-site
+* [Azure AD authentication](Azure-IAS-IdentityTools-AD), again common for point-to-site
 * RADIUS authentication, again a point-to-site method
 
 # Policy-Based and Route-Based
