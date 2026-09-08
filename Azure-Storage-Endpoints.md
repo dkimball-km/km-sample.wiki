@@ -16,7 +16,7 @@ The resulting endpoints will have names like:
 * Table Storage: https://ourname.table.core.windows.net
 
 ## Security and Access
-Data in the Azure cloud is always encrypted when stored on disk ([Encrypted At Rest](Azure-IAS-Encrypt-AtRest)), and so endpoints are always HTTPS rather than HTTP.
+Data in the Azure cloud is always encrypted when stored on disk ([Encrypted At Rest](Azure-IAS-Encrypt#encryption-at-rest)), and so endpoints are always HTTPS rather than HTTP.
 
 Access to endpoints is controlled by [SAS tokens](Azure-IAS-SecuringIDs-AuthMethods#SAS-tokens) and [AD identity](Azure-IAS-SecuringIDs-AuthMethods#AD-Identity).
 
